@@ -1,0 +1,4214 @@
+[
+  {
+    "id": "strawberry",
+    "names": {
+      "en": "Strawberry sunrise",
+      "de": "Erdbeer-Sonnenaufgang",
+      "pt-BR": "Amanhecer de morango",
+      "fr": "Aurore de fraise",
+      "es": "Amanecer de fresa",
+      "it": "Alba alla fragola",
+      "nl": "Aardbeizonsopgang",
+      "ja": "いちごの朝焼け",
+      "ko": "딸기빛 아침",
+      "sv": "Jordgubbssoluppgång",
+      "da": "Jordbærsolopgang",
+      "nb": "Jordbærsoloppgang",
+      "fi": "Mansikkainen auringonnousu"
+    },
+    "items": [
+      {
+        "ingredient": "strawberry",
+        "amount": 120
+      },
+      {
+        "ingredient": "mango",
+        "amount": 80
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 100
+      },
+      {
+        "ingredient": "water",
+        "amount": 80
+      }
+    ],
+    "tone": "D7263D",
+    "season": "spring",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 375,
+    "picture": "result-strawberry"
+  },
+  {
+    "id": "mango",
+    "names": {
+      "en": "Golden mango",
+      "de": "Goldene Mango",
+      "pt-BR": "Manga dourada",
+      "fr": "Mangue dorée",
+      "es": "Mango dorado",
+      "it": "Mango dorato",
+      "nl": "Gouden mango",
+      "ja": "黄金マンゴー",
+      "ko": "황금빛 망고",
+      "sv": "Gyllene mango",
+      "da": "Gylden mango",
+      "nb": "Gyllen mango",
+      "fi": "Kultainen mango"
+    },
+    "items": [
+      {
+        "ingredient": "mango",
+        "amount": 150
+      },
+      {
+        "ingredient": "pineapple",
+        "amount": 100
+      },
+      {
+        "ingredient": "coconut",
+        "amount": 150
+      }
+    ],
+    "tone": "FFB703",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 390,
+    "picture": "result-mango"
+  },
+  {
+    "id": "banana",
+    "names": {
+      "en": "Banana oat cloud",
+      "de": "Bananen-Hafer-Wolke",
+      "pt-BR": "Nuvem de banana e aveia",
+      "fr": "Nuage banane-avoine",
+      "es": "Nube de plátano y avena",
+      "it": "Nuvola di banana e avena",
+      "nl": "Bananen-haverwolkje",
+      "ja": "バナナとオーツの雲",
+      "ko": "바나나 귀리 구름",
+      "sv": "Banan- och havremoln",
+      "da": "Banan- og havresky",
+      "nb": "Banan- og havresky",
+      "fi": "Banaani-kaurapilvi"
+    },
+    "items": [
+      {
+        "ingredient": "banana",
+        "amount": 100
+      },
+      {
+        "ingredient": "oats",
+        "amount": 30
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 120
+      },
+      {
+        "ingredient": "water",
+        "amount": 100
+      }
+    ],
+    "tone": "D5AB66",
+    "season": "all",
+    "minutes": 5,
+    "texture": "thick",
+    "yieldML": 350,
+    "picture": "result-banana"
+  },
+  {
+    "id": "green",
+    "names": {
+      "en": "Green garden",
+      "de": "Grüner Garten",
+      "pt-BR": "Jardim verde",
+      "fr": "Jardin vert",
+      "es": "Jardín verde",
+      "it": "Giardino verde",
+      "nl": "Groene tuin",
+      "ja": "緑の庭",
+      "ko": "초록 정원",
+      "sv": "Gröna trädgården",
+      "da": "Den grønne have",
+      "nb": "Den grønne hagen",
+      "fi": "Vihreä puutarha"
+    },
+    "items": [
+      {
+        "ingredient": "spinach",
+        "amount": 40
+      },
+      {
+        "ingredient": "banana",
+        "amount": 100
+      },
+      {
+        "ingredient": "apple",
+        "amount": 100
+      },
+      {
+        "ingredient": "water",
+        "amount": 150
+      }
+    ],
+    "tone": "6A9D4E",
+    "season": "spring",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 380,
+    "picture": "result-green"
+  },
+  {
+    "id": "blueberry",
+    "names": {
+      "en": "Blueberry velvet",
+      "de": "Heidelbeer-Samt",
+      "pt-BR": "Veludo de mirtilo",
+      "fr": "Velours de myrtille",
+      "es": "Terciopelo de arándanos",
+      "it": "Velluto ai mirtilli",
+      "nl": "Fluweel van blauwe bessen",
+      "ja": "ブルーベリーのベルベット",
+      "ko": "블루베리 벨벳",
+      "sv": "Blåbärssammet",
+      "da": "Blåbærfløjl",
+      "nb": "Blåbærfløyel",
+      "fi": "Mustikkasametti"
+    },
+    "items": [
+      {
+        "ingredient": "blueberry",
+        "amount": 120
+      },
+      {
+        "ingredient": "banana",
+        "amount": 80
+      },
+      {
+        "ingredient": "almond",
+        "amount": 180
+      }
+    ],
+    "tone": "7F65A6",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 375,
+    "picture": "result-blueberry"
+  },
+  {
+    "id": "cocoa",
+    "names": {
+      "en": "Cocoa comfort",
+      "de": "Kakao-Genuss",
+      "pt-BR": "Aconchego de cacau",
+      "fr": "Douceur cacao",
+      "es": "Dulzura de cacao",
+      "it": "Coccola al cacao",
+      "nl": "Troostrijke cacao",
+      "ja": "ほっとするココア",
+      "ko": "포근한 코코아",
+      "sv": "Värmande kakao",
+      "da": "Trøstende kakao",
+      "nb": "Lun kakao",
+      "fi": "Lohduttava kaakao"
+    },
+    "items": [
+      {
+        "ingredient": "cocoa",
+        "amount": 8
+      },
+      {
+        "ingredient": "banana",
+        "amount": 100
+      },
+      {
+        "ingredient": "peanut",
+        "amount": 20
+      },
+      {
+        "ingredient": "milk",
+        "amount": 180
+      }
+    ],
+    "tone": "8D6248",
+    "season": "winter",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 300,
+    "picture": "result-cocoa"
+  },
+  {
+    "id": "pineapple",
+    "names": {
+      "en": "Pineapple breeze",
+      "de": "Ananas-Brise",
+      "pt-BR": "Brisa de abacaxi",
+      "fr": "Brise d’ananas",
+      "es": "Brisa de piña",
+      "it": "Brezza d’ananas",
+      "nl": "Ananasbries",
+      "ja": "パイナップルのそよ風",
+      "ko": "파인애플 산들바람",
+      "sv": "Ananasbris",
+      "da": "Ananasbrise",
+      "nb": "Ananasbris",
+      "fi": "Ananastuulahdus"
+    },
+    "items": [
+      {
+        "ingredient": "pineapple",
+        "amount": 150
+      },
+      {
+        "ingredient": "cucumber",
+        "amount": 80
+      },
+      {
+        "ingredient": "lime",
+        "amount": 15
+      },
+      {
+        "ingredient": "water",
+        "amount": 120
+      }
+    ],
+    "tone": "C0B63C",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 350,
+    "picture": "result-pineapple"
+  },
+  {
+    "id": "apple",
+    "names": {
+      "en": "Apple pie sip",
+      "de": "Apfelkuchen im Glas",
+      "pt-BR": "Torta de maçã no copo",
+      "fr": "Tarte aux pommes à boire",
+      "es": "Tarta de manzana en vaso",
+      "it": "Torta di mele da bere",
+      "nl": "Appeltaart in een glas",
+      "ja": "飲むアップルパイ",
+      "ko": "한 모금의 애플파이",
+      "sv": "Äppelpaj i glas",
+      "da": "Æbletærte i glas",
+      "nb": "Eplepai på glass",
+      "fi": "Omenapiirakka lasissa"
+    },
+    "items": [
+      {
+        "ingredient": "apple",
+        "amount": 150
+      },
+      {
+        "ingredient": "oats",
+        "amount": 25
+      },
+      {
+        "ingredient": "cinnamon",
+        "amount": 1
+      },
+      {
+        "ingredient": "milk",
+        "amount": 180
+      }
+    ],
+    "tone": "C59D64",
+    "season": "autumn",
+    "minutes": 5,
+    "texture": "thick",
+    "yieldML": 380,
+    "picture": "result-apple"
+  },
+  {
+    "id": "pear",
+    "names": {
+      "en": "Pear & ginger",
+      "de": "Birne & Ingwer",
+      "pt-BR": "Pera e gengibre",
+      "fr": "Poire et gingembre",
+      "es": "Pera y jengibre",
+      "it": "Pera e zenzero",
+      "nl": "Peer en gember",
+      "ja": "洋梨としょうが",
+      "ko": "배와 생강",
+      "sv": "Päron och ingefära",
+      "da": "Pære og ingefær",
+      "nb": "Pære og ingefær",
+      "fi": "Päärynää ja inkivääriä"
+    },
+    "items": [
+      {
+        "ingredient": "pear",
+        "amount": 150
+      },
+      {
+        "ingredient": "spinach",
+        "amount": 30
+      },
+      {
+        "ingredient": "ginger",
+        "amount": 4
+      },
+      {
+        "ingredient": "water",
+        "amount": 150
+      }
+    ],
+    "tone": "91AA5B",
+    "season": "autumn",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 320,
+    "picture": "result-pear"
+  },
+  {
+    "id": "cherry",
+    "names": {
+      "en": "Cherry cream",
+      "de": "Kirschcreme",
+      "pt-BR": "Creme de cereja",
+      "fr": "Crème de cerise",
+      "es": "Crema de cereza",
+      "it": "Crema di ciliegie",
+      "nl": "Kersenroom",
+      "ja": "さくらんぼクリーム",
+      "ko": "체리 크림",
+      "sv": "Körsbärskräm",
+      "da": "Kirsebærcreme",
+      "nb": "Kirsebærkrem",
+      "fi": "Kirsikkavaahto"
+    },
+    "items": [
+      {
+        "ingredient": "cherry",
+        "amount": 130
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 120
+      },
+      {
+        "ingredient": "banana",
+        "amount": 70
+      },
+      {
+        "ingredient": "water",
+        "amount": 60
+      }
+    ],
+    "tone": "B64C68",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "thick",
+    "yieldML": 375,
+    "picture": "result-cherry"
+  },
+  {
+    "id": "carrot",
+    "names": {
+      "en": "Carrot glow",
+      "de": "Karotten-Glanz",
+      "pt-BR": "Brilho de cenoura",
+      "fr": "Éclat de carotte",
+      "es": "Brillo de zanahoria",
+      "it": "Luce di carota",
+      "nl": "Stralende wortel",
+      "ja": "にんじんの輝き",
+      "ko": "당근빛 한 잔",
+      "sv": "Morotsglöd",
+      "da": "Gulerodsglød",
+      "nb": "Gulrotglød",
+      "fi": "Porkkanan hehku"
+    },
+    "items": [
+      {
+        "ingredient": "carrot",
+        "amount": 80
+      },
+      {
+        "ingredient": "orange",
+        "amount": 160
+      },
+      {
+        "ingredient": "ginger",
+        "amount": 4
+      },
+      {
+        "ingredient": "water",
+        "amount": 100
+      }
+    ],
+    "tone": "E88D24",
+    "season": "winter",
+    "minutes": 7,
+    "texture": "light",
+    "yieldML": 335,
+    "picture": "result-carrot"
+  },
+  {
+    "id": "peach",
+    "names": {
+      "en": "Peach afternoon",
+      "de": "Pfirsich-Nachmittag",
+      "pt-BR": "Tarde de pêssego",
+      "fr": "Après-midi pêche",
+      "es": "Tarde de melocotón",
+      "it": "Pomeriggio alla pesca",
+      "nl": "Perzikmiddag",
+      "ja": "桃の午後",
+      "ko": "복숭아의 오후",
+      "sv": "Persikoeftermiddag",
+      "da": "Ferskeneftermiddag",
+      "nb": "Ferskenettermiddag",
+      "fi": "Persikka-iltapäivä"
+    },
+    "items": [
+      {
+        "ingredient": "peach",
+        "amount": 150
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 120
+      },
+      {
+        "ingredient": "oats",
+        "amount": 20
+      },
+      {
+        "ingredient": "water",
+        "amount": 100
+      }
+    ],
+    "tone": "EAA080",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "thick",
+    "yieldML": 385,
+    "picture": "result-peach"
+  },
+  {
+    "id": "strawberry-01",
+    "names": {
+      "en": "Strawberry peach nectar",
+      "de": "Erdbeeren · Pfirsich · leicht",
+      "es": "Fresas · Melocotón · ligero",
+      "fr": "Fraises · Pêche · léger",
+      "it": "Fragole · Pesca · leggero",
+      "pt-BR": "Morangos · Pêssego · leve",
+      "nl": "Frisse smoothie met aardbei en perzik",
+      "ja": "すっきりいちご・桃スムージー",
+      "ko": "딸기·복숭아 산뜻한 스무디",
+      "sv": "Lätt smoothie med jordgubbar och persika",
+      "da": "Let smoothie med jordbær og fersken",
+      "nb": "Lett smoothie med jordbær og fersken",
+      "fi": "Raikas smoothie — mansikka, persikka"
+    },
+    "items": [
+      {
+        "ingredient": "strawberry",
+        "amount": 140
+      },
+      {
+        "ingredient": "peach",
+        "amount": 90
+      },
+      {
+        "ingredient": "water",
+        "amount": 120
+      },
+      {
+        "ingredient": "lime",
+        "amount": 5
+      }
+    ],
+    "tone": "D7263D",
+    "season": "spring",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 350,
+    "picture": "result-strawberry-01"
+  },
+  {
+    "id": "strawberry-02",
+    "names": {
+      "en": "Strawberry banana yogurt",
+      "de": "Erdbeeren · Banane · cremig",
+      "es": "Fresas · Plátano · cremoso",
+      "fr": "Fraises · Banane · onctueux",
+      "it": "Fragole · Banana · cremoso",
+      "pt-BR": "Morangos · Banana · cremoso",
+      "nl": "Romige smoothie met aardbei, banaan en yoghurt",
+      "ja": "クリーミーいちご・バナナ・ヨーグルトスムージー",
+      "ko": "딸기·바나나·요거트 부드러운 스무디",
+      "sv": "Krämig smoothie med jordgubbar, banan och yoghurt",
+      "da": "Cremet smoothie med jordbær, banan og yoghurt",
+      "nb": "Kremet smoothie med jordbær, banan og yoghurt",
+      "fi": "Kermainen smoothie — mansikka, banaani, jogurtti"
+    },
+    "items": [
+      {
+        "ingredient": "strawberry",
+        "amount": 130
+      },
+      {
+        "ingredient": "banana",
+        "amount": 90
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 100
+      },
+      {
+        "ingredient": "water",
+        "amount": 50
+      }
+    ],
+    "tone": "D7263D",
+    "season": "spring",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 360,
+    "picture": "result-strawberry-02"
+  },
+  {
+    "id": "strawberry-03",
+    "names": {
+      "en": "Strawberry oat pudding",
+      "de": "Erdbeeren · Banane · Haferflocken · dickflüssig",
+      "es": "Fresas · Plátano · Copos de avena · espeso",
+      "fr": "Fraises · Banane · Flocons d’avoine · épais",
+      "it": "Fragole · Banana · Fiocchi d’avena · denso",
+      "pt-BR": "Morangos · Banana · Aveia em flocos · consistente",
+      "nl": "Dikke smoothie met aardbei en haver",
+      "ja": "濃厚いちご・オーツスムージー",
+      "ko": "딸기·귀리 진한 스무디",
+      "sv": "Tjock smoothie med jordgubbar och havre",
+      "da": "Tyk smoothie med jordbær og havre",
+      "nb": "Tykk smoothie med jordbær og havre",
+      "fi": "Paksu smoothie — mansikka, kaura"
+    },
+    "items": [
+      {
+        "ingredient": "strawberry",
+        "amount": 130
+      },
+      {
+        "ingredient": "banana",
+        "amount": 80
+      },
+      {
+        "ingredient": "oats",
+        "amount": 30
+      },
+      {
+        "ingredient": "almond",
+        "amount": 100
+      }
+    ],
+    "tone": "D7263D",
+    "season": "spring",
+    "minutes": 6,
+    "texture": "thick",
+    "yieldML": 330,
+    "picture": "result-strawberry-03"
+  },
+  {
+    "id": "strawberry-04",
+    "names": {
+      "en": "Strawberry pear yogurt",
+      "de": "Erdbeeren · Birne · cremig",
+      "es": "Fresas · Pera · cremoso",
+      "fr": "Fraises · Poire · onctueux",
+      "it": "Fragole · Pera · cremoso",
+      "pt-BR": "Morangos · Pera · cremoso",
+      "nl": "Romige smoothie met aardbei, peer en yoghurt",
+      "ja": "クリーミーいちご・洋梨・ヨーグルトスムージー",
+      "ko": "딸기·배·요거트 부드러운 스무디",
+      "sv": "Krämig smoothie med jordgubbar, päron och yoghurt",
+      "da": "Cremet smoothie med jordbær, pære og yoghurt",
+      "nb": "Kremet smoothie med jordbær, pære og yoghurt",
+      "fi": "Kermainen smoothie — mansikka, päärynä, jogurtti"
+    },
+    "items": [
+      {
+        "ingredient": "strawberry",
+        "amount": 130
+      },
+      {
+        "ingredient": "pear",
+        "amount": 100
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 90
+      },
+      {
+        "ingredient": "water",
+        "amount": 55
+      }
+    ],
+    "tone": "D7263D",
+    "season": "spring",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 365,
+    "picture": "result-strawberry-04"
+  },
+  {
+    "id": "strawberry-05",
+    "names": {
+      "en": "Strawberry blueberry cooler",
+      "de": "Erdbeeren · Heidelbeeren · leicht",
+      "es": "Fresas · Arándanos · ligero",
+      "fr": "Fraises · Myrtilles · léger",
+      "it": "Fragole · Mirtilli · leggero",
+      "pt-BR": "Morangos · Mirtilos · leve",
+      "nl": "Frisse smoothie met aardbei en blauwe bes",
+      "ja": "すっきりいちご・ブルーベリースムージー",
+      "ko": "딸기·블루베리 산뜻한 스무디",
+      "sv": "Lätt smoothie med jordgubbar och blåbär",
+      "da": "Let smoothie med jordbær og blåbær",
+      "nb": "Lett smoothie med jordbær og blåbær",
+      "fi": "Raikas smoothie — mansikka, mustikka"
+    },
+    "items": [
+      {
+        "ingredient": "strawberry",
+        "amount": 130
+      },
+      {
+        "ingredient": "blueberry",
+        "amount": 90
+      },
+      {
+        "ingredient": "water",
+        "amount": 155
+      },
+      {
+        "ingredient": "lime",
+        "amount": 5
+      }
+    ],
+    "tone": "D7263D",
+    "season": "spring",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 375,
+    "picture": "result-strawberry-05"
+  },
+  {
+    "id": "strawberry-06",
+    "names": {
+      "en": "Strawberry coconut whip",
+      "de": "Erdbeeren · Banane · dickflüssig",
+      "es": "Fresas · Plátano · espeso",
+      "fr": "Fraises · Banane · épais",
+      "it": "Fragole · Banana · denso",
+      "pt-BR": "Morangos · Banana · consistente",
+      "nl": "Dikke smoothie met aardbei en kokos",
+      "ja": "濃厚いちご・ココナッツスムージー",
+      "ko": "딸기·코코넛 진한 스무디",
+      "sv": "Tjock smoothie med jordgubbar och kokos",
+      "da": "Tyk smoothie med jordbær og kokos",
+      "nb": "Tykk smoothie med jordbær og kokos",
+      "fi": "Paksu smoothie — mansikka, kookos"
+    },
+    "items": [
+      {
+        "ingredient": "strawberry",
+        "amount": 140
+      },
+      {
+        "ingredient": "banana",
+        "amount": 120
+      },
+      {
+        "ingredient": "coconut",
+        "amount": 100
+      }
+    ],
+    "tone": "D7263D",
+    "season": "spring",
+    "minutes": 5,
+    "texture": "thick",
+    "yieldML": 350,
+    "picture": "result-strawberry-06"
+  },
+  {
+    "id": "strawberry-07",
+    "names": {
+      "en": "Strawberry orange cooler",
+      "de": "Erdbeeren · Orange · leicht",
+      "es": "Fresas · Naranja · ligero",
+      "fr": "Fraises · Orange · léger",
+      "it": "Fragole · Arancia · leggero",
+      "pt-BR": "Morangos · Laranja · leve",
+      "nl": "Frisse smoothie met aardbei en sinaasappel",
+      "ja": "すっきりいちご・オレンジスムージー",
+      "ko": "딸기·오렌지 산뜻한 스무디",
+      "sv": "Lätt smoothie med jordgubbar och apelsin",
+      "da": "Let smoothie med jordbær og appelsin",
+      "nb": "Lett smoothie med jordbær og appelsin",
+      "fi": "Raikas smoothie — mansikka, appelsiini"
+    },
+    "items": [
+      {
+        "ingredient": "strawberry",
+        "amount": 130
+      },
+      {
+        "ingredient": "orange",
+        "amount": 150
+      },
+      {
+        "ingredient": "water",
+        "amount": 100
+      },
+      {
+        "ingredient": "lime",
+        "amount": 5
+      }
+    ],
+    "tone": "D7263D",
+    "season": "spring",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 380,
+    "picture": "result-strawberry-07"
+  },
+  {
+    "id": "strawberry-08",
+    "names": {
+      "en": "Strawberry cocoa shake",
+      "de": "Erdbeeren · Banane · Ungesüßter Kakao · cremig",
+      "es": "Fresas · Plátano · Cacao sin azúcar · cremoso",
+      "fr": "Fraises · Banane · Cacao non sucré · onctueux",
+      "it": "Fragole · Banana · Cacao amaro · cremoso",
+      "pt-BR": "Morangos · Banana · Cacau sem açúcar · cremoso",
+      "nl": "Romige smoothie met aardbei en cacao",
+      "ja": "クリーミーいちご・ココアスムージー",
+      "ko": "딸기·코코아 부드러운 스무디",
+      "sv": "Krämig smoothie med jordgubbar och kakao",
+      "da": "Cremet smoothie med jordbær og kakao",
+      "nb": "Kremet smoothie med jordbær og kakao",
+      "fi": "Kermainen smoothie — mansikka, kaakao"
+    },
+    "items": [
+      {
+        "ingredient": "strawberry",
+        "amount": 130
+      },
+      {
+        "ingredient": "banana",
+        "amount": 60
+      },
+      {
+        "ingredient": "cocoa",
+        "amount": 6
+      },
+      {
+        "ingredient": "milk",
+        "amount": 155
+      }
+    ],
+    "tone": "D7263D",
+    "season": "spring",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 350,
+    "picture": "result-strawberry-08"
+  },
+  {
+    "id": "mango-01",
+    "names": {
+      "en": "Mango coconut cream",
+      "de": "Mango · cremig",
+      "es": "Mango · cremoso",
+      "fr": "Mangue · onctueux",
+      "it": "Mango · cremoso",
+      "pt-BR": "Manga · cremoso",
+      "nl": "Romige smoothie met mango en kokos",
+      "ja": "クリーミーマンゴー・ココナッツスムージー",
+      "ko": "망고·코코넛 부드러운 스무디",
+      "sv": "Krämig smoothie med mango och kokos",
+      "da": "Cremet smoothie med mango og kokos",
+      "nb": "Kremet smoothie med mango og kokos",
+      "fi": "Kermainen smoothie — mango, kookos"
+    },
+    "items": [
+      {
+        "ingredient": "mango",
+        "amount": 175
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 85
+      },
+      {
+        "ingredient": "coconut",
+        "amount": 100
+      }
+    ],
+    "tone": "FFB703",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 350,
+    "picture": "result-mango-01"
+  },
+  {
+    "id": "mango-02",
+    "names": {
+      "en": "Mango ginger cooler",
+      "de": "Mango · Orange · Frischer Ingwer · leicht",
+      "es": "Mango · Naranja · Jengibre fresco · ligero",
+      "fr": "Mangue · Orange · Gingembre frais · léger",
+      "it": "Mango · Arancia · Zenzero fresco · leggero",
+      "pt-BR": "Manga · Laranja · Gengibre fresco · leve",
+      "nl": "Frisse smoothie met mango en gember",
+      "ja": "すっきりマンゴー・しょうがスムージー",
+      "ko": "망고·생강 산뜻한 스무디",
+      "sv": "Lätt smoothie med mango och ingefära",
+      "da": "Let smoothie med mango og ingefær",
+      "nb": "Lett smoothie med mango og ingefær",
+      "fi": "Raikas smoothie — mango, inkivääri"
+    },
+    "items": [
+      {
+        "ingredient": "mango",
+        "amount": 145
+      },
+      {
+        "ingredient": "orange",
+        "amount": 90
+      },
+      {
+        "ingredient": "ginger",
+        "amount": 3
+      },
+      {
+        "ingredient": "water",
+        "amount": 130
+      }
+    ],
+    "tone": "FFB703",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 365,
+    "picture": "result-mango-02"
+  },
+  {
+    "id": "mango-03",
+    "names": {
+      "en": "Mango pear cooler",
+      "de": "Mango · Birne · leicht",
+      "es": "Mango · Pera · ligero",
+      "fr": "Mangue · Poire · léger",
+      "it": "Mango · Pera · leggero",
+      "pt-BR": "Manga · Pera · leve",
+      "nl": "Frisse smoothie met mango en peer",
+      "ja": "すっきりマンゴー・洋梨スムージー",
+      "ko": "망고·배 산뜻한 스무디",
+      "sv": "Lätt smoothie med mango och päron",
+      "da": "Let smoothie med mango og pære",
+      "nb": "Lett smoothie med mango og pære",
+      "fi": "Raikas smoothie — mango, päärynä"
+    },
+    "items": [
+      {
+        "ingredient": "mango",
+        "amount": 115
+      },
+      {
+        "ingredient": "pear",
+        "amount": 110
+      },
+      {
+        "ingredient": "lime",
+        "amount": 6
+      },
+      {
+        "ingredient": "water",
+        "amount": 140
+      }
+    ],
+    "tone": "FFB703",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 365,
+    "picture": "result-mango-03"
+  },
+  {
+    "id": "mango-04",
+    "names": {
+      "en": "Mango oats and almond",
+      "de": "Mango · Banane · Haferflocken · dickflüssig",
+      "es": "Mango · Plátano · Copos de avena · espeso",
+      "fr": "Mangue · Banane · Flocons d’avoine · épais",
+      "it": "Mango · Banana · Fiocchi d’avena · denso",
+      "pt-BR": "Manga · Banana · Aveia em flocos · consistente",
+      "nl": "Dikke smoothie met mango, haver en amandel",
+      "ja": "濃厚マンゴー・オーツ・アーモンドスムージー",
+      "ko": "망고·귀리·아몬드 진한 스무디",
+      "sv": "Tjock smoothie med mango, havre och mandel",
+      "da": "Tyk smoothie med mango, havre og mandel",
+      "nb": "Tykk smoothie med mango, havre og mandel",
+      "fi": "Paksu smoothie — mango, kaura, manteli"
+    },
+    "items": [
+      {
+        "ingredient": "mango",
+        "amount": 145
+      },
+      {
+        "ingredient": "banana",
+        "amount": 70
+      },
+      {
+        "ingredient": "oats",
+        "amount": 25
+      },
+      {
+        "ingredient": "almond",
+        "amount": 110
+      }
+    ],
+    "tone": "FFB703",
+    "season": "summer",
+    "minutes": 6,
+    "texture": "thick",
+    "yieldML": 340,
+    "picture": "result-mango-04"
+  },
+  {
+    "id": "mango-05",
+    "names": {
+      "en": "Mango peach lassi",
+      "de": "Mango · Pfirsich · cremig",
+      "es": "Mango · Melocotón · cremoso",
+      "fr": "Mangue · Pêche · onctueux",
+      "it": "Mango · Pesca · cremoso",
+      "pt-BR": "Manga · Pêssego · cremoso",
+      "nl": "Romige smoothie met mango, perzik en yoghurt",
+      "ja": "クリーミーマンゴー・桃・ヨーグルトスムージー",
+      "ko": "망고·복숭아·요거트 부드러운 스무디",
+      "sv": "Krämig smoothie med mango, persika och yoghurt",
+      "da": "Cremet smoothie med mango, fersken og yoghurt",
+      "nb": "Kremet smoothie med mango, fersken og yoghurt",
+      "fi": "Kermainen smoothie — mango, persikka, jogurtti"
+    },
+    "items": [
+      {
+        "ingredient": "mango",
+        "amount": 150
+      },
+      {
+        "ingredient": "peach",
+        "amount": 90
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 100
+      },
+      {
+        "ingredient": "water",
+        "amount": 65
+      }
+    ],
+    "tone": "FFB703",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 390,
+    "picture": "result-mango-05"
+  },
+  {
+    "id": "mango-06",
+    "names": {
+      "en": "Mango lime crush",
+      "de": "Mango · Gurke · leicht",
+      "es": "Mango · Pepino · ligero",
+      "fr": "Mangue · Concombre · léger",
+      "it": "Mango · Cetriolo · leggero",
+      "pt-BR": "Manga · Pepino · leve",
+      "nl": "Frisse smoothie met mango en limoen",
+      "ja": "すっきりマンゴー・ライムスムージー",
+      "ko": "망고·라임 산뜻한 스무디",
+      "sv": "Lätt smoothie med mango och lime",
+      "da": "Let smoothie med mango og lime",
+      "nb": "Lett smoothie med mango og lime",
+      "fi": "Raikas smoothie — mango, lime"
+    },
+    "items": [
+      {
+        "ingredient": "mango",
+        "amount": 150
+      },
+      {
+        "ingredient": "cucumber",
+        "amount": 70
+      },
+      {
+        "ingredient": "lime",
+        "amount": 12
+      },
+      {
+        "ingredient": "water",
+        "amount": 130
+      }
+    ],
+    "tone": "FFB703",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 360,
+    "picture": "result-mango-06"
+  },
+  {
+    "id": "mango-07",
+    "names": {
+      "en": "Mango banana spoon smoothie",
+      "de": "Mango · Banane · dickflüssig",
+      "es": "Mango · Plátano · espeso",
+      "fr": "Mangue · Banane · épais",
+      "it": "Mango · Banana · denso",
+      "pt-BR": "Manga · Banana · consistente",
+      "nl": "Dikke smoothie met mango en banaan",
+      "ja": "濃厚マンゴー・バナナスムージー",
+      "ko": "망고·바나나 진한 스무디",
+      "sv": "Tjock smoothie med mango och banan",
+      "da": "Tyk smoothie med mango og banan",
+      "nb": "Tykk smoothie med mango og banan",
+      "fi": "Paksu smoothie — mango, banaani"
+    },
+    "items": [
+      {
+        "ingredient": "mango",
+        "amount": 140
+      },
+      {
+        "ingredient": "banana",
+        "amount": 120
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 65
+      }
+    ],
+    "tone": "FFB703",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "thick",
+    "yieldML": 320,
+    "picture": "result-mango-07"
+  },
+  {
+    "id": "mango-08",
+    "names": {
+      "en": "Mango and carrot silk",
+      "de": "Mango · Karotte · Orange · cremig",
+      "es": "Mango · Zanahoria · Naranja · cremoso",
+      "fr": "Mangue · Carotte · Orange · onctueux",
+      "it": "Mango · Carota · Arancia · cremoso",
+      "pt-BR": "Manga · Cenoura · Laranja · cremoso",
+      "nl": "Romige smoothie met mango en wortel",
+      "ja": "クリーミーマンゴー・にんじんスムージー",
+      "ko": "망고·당근 부드러운 스무디",
+      "sv": "Krämig smoothie med mango och morot",
+      "da": "Cremet smoothie med mango og gulerod",
+      "nb": "Kremet smoothie med mango og gulrot",
+      "fi": "Kermainen smoothie — mango, porkkana"
+    },
+    "items": [
+      {
+        "ingredient": "mango",
+        "amount": 155
+      },
+      {
+        "ingredient": "carrot",
+        "amount": 60
+      },
+      {
+        "ingredient": "orange",
+        "amount": 85
+      },
+      {
+        "ingredient": "coconut",
+        "amount": 70
+      }
+    ],
+    "tone": "FFB703",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 365,
+    "picture": "result-mango-08"
+  },
+  {
+    "id": "banana-01",
+    "names": {
+      "en": "Banana almond custard",
+      "de": "Banane · Haferflocken · Zimt · dickflüssig",
+      "es": "Plátano · Copos de avena · Canela molida · espeso",
+      "fr": "Banane · Flocons d’avoine · Cannelle moulue · épais",
+      "it": "Banana · Fiocchi d’avena · Cannella in polvere · denso",
+      "pt-BR": "Banana · Aveia em flocos · Canela em pó · consistente",
+      "nl": "Dikke smoothie met banaan en amandel",
+      "ja": "濃厚バナナ・アーモンドスムージー",
+      "ko": "바나나·아몬드 진한 스무디",
+      "sv": "Tjock smoothie med banan och mandel",
+      "da": "Tyk smoothie med banan og mandel",
+      "nb": "Tykk smoothie med banan og mandel",
+      "fi": "Paksu smoothie — banaani, manteli"
+    },
+    "items": [
+      {
+        "ingredient": "banana",
+        "amount": 155
+      },
+      {
+        "ingredient": "almond",
+        "amount": 120
+      },
+      {
+        "ingredient": "oats",
+        "amount": 35
+      },
+      {
+        "ingredient": "cinnamon",
+        "amount": 1
+      }
+    ],
+    "tone": "D5AB66",
+    "season": "all",
+    "minutes": 6,
+    "texture": "thick",
+    "yieldML": 315,
+    "picture": "result-banana-01"
+  },
+  {
+    "id": "banana-02",
+    "names": {
+      "en": "Banana peach breakfast",
+      "de": "Banane · Pfirsich · Haferflocken · cremig",
+      "es": "Plátano · Melocotón · Copos de avena · cremoso",
+      "fr": "Banane · Pêche · Flocons d’avoine · onctueux",
+      "it": "Banana · Pesca · Fiocchi d’avena · cremoso",
+      "pt-BR": "Banana · Pêssego · Aveia em flocos · cremoso",
+      "nl": "Romige smoothie met banaan en perzik",
+      "ja": "クリーミーバナナ・桃スムージー",
+      "ko": "바나나·복숭아 부드러운 스무디",
+      "sv": "Krämig smoothie med banan och persika",
+      "da": "Cremet smoothie med banan og fersken",
+      "nb": "Kremet smoothie med banan og fersken",
+      "fi": "Kermainen smoothie — banaani, persikka"
+    },
+    "items": [
+      {
+        "ingredient": "banana",
+        "amount": 100
+      },
+      {
+        "ingredient": "peach",
+        "amount": 120
+      },
+      {
+        "ingredient": "oats",
+        "amount": 20
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 75
+      },
+      {
+        "ingredient": "water",
+        "amount": 60
+      }
+    ],
+    "tone": "D5AB66",
+    "season": "all",
+    "minutes": 6,
+    "texture": "creamy",
+    "yieldML": 365,
+    "picture": "result-banana-02"
+  },
+  {
+    "id": "banana-03",
+    "names": {
+      "en": "Banana pear milkshake",
+      "de": "Banane · Birne · Zimt · cremig",
+      "es": "Plátano · Pera · Canela molida · cremoso",
+      "fr": "Banane · Poire · Cannelle moulue · onctueux",
+      "it": "Banana · Pera · Cannella in polvere · cremoso",
+      "pt-BR": "Banana · Pera · Canela em pó · cremoso",
+      "nl": "Romige smoothie met banaan, peer en melk",
+      "ja": "クリーミーバナナ・洋梨・牛乳スムージー",
+      "ko": "바나나·배·우유 부드러운 스무디",
+      "sv": "Krämig smoothie med banan, päron och mjölk",
+      "da": "Cremet smoothie med banan, pære og mælk",
+      "nb": "Kremet smoothie med banan, pære og melk",
+      "fi": "Kermainen smoothie — banaani, päärynä, maito"
+    },
+    "items": [
+      {
+        "ingredient": "banana",
+        "amount": 100
+      },
+      {
+        "ingredient": "pear",
+        "amount": 120
+      },
+      {
+        "ingredient": "milk",
+        "amount": 155
+      },
+      {
+        "ingredient": "cinnamon",
+        "amount": 1
+      }
+    ],
+    "tone": "D5AB66",
+    "season": "all",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 365,
+    "picture": "result-banana-03"
+  },
+  {
+    "id": "banana-04",
+    "names": {
+      "en": "Banana coconut oats",
+      "de": "Banane · Haferflocken · dickflüssig",
+      "es": "Plátano · Copos de avena · espeso",
+      "fr": "Banane · Flocons d’avoine · épais",
+      "it": "Banana · Fiocchi d’avena · denso",
+      "pt-BR": "Banana · Aveia em flocos · consistente",
+      "nl": "Dikke smoothie met banaan, haver en kokos",
+      "ja": "濃厚バナナ・オーツ・ココナッツスムージー",
+      "ko": "바나나·귀리·코코넛 진한 스무디",
+      "sv": "Tjock smoothie med banan, havre och kokos",
+      "da": "Tyk smoothie med banan, havre og kokos",
+      "nb": "Tykk smoothie med banan, havre og kokos",
+      "fi": "Paksu smoothie — banaani, kaura, kookos"
+    },
+    "items": [
+      {
+        "ingredient": "banana",
+        "amount": 140
+      },
+      {
+        "ingredient": "oats",
+        "amount": 30
+      },
+      {
+        "ingredient": "coconut",
+        "amount": 130
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 30
+      }
+    ],
+    "tone": "D5AB66",
+    "season": "all",
+    "minutes": 6,
+    "texture": "thick",
+    "yieldML": 330,
+    "picture": "result-banana-04"
+  },
+  {
+    "id": "banana-05",
+    "names": {
+      "en": "Banana and pineapple",
+      "de": "Banane · Ananas · leicht",
+      "es": "Plátano · Piña · ligero",
+      "fr": "Banane · Ananas · léger",
+      "it": "Banana · Ananas · leggero",
+      "pt-BR": "Banana · Abacaxi · leve",
+      "nl": "Frisse smoothie met banaan en ananas",
+      "ja": "すっきりバナナ・パイナップルスムージー",
+      "ko": "바나나·파인애플 산뜻한 스무디",
+      "sv": "Lätt smoothie med banan och ananas",
+      "da": "Let smoothie med banan og ananas",
+      "nb": "Lett smoothie med banan og ananas",
+      "fi": "Raikas smoothie — banaani, ananas"
+    },
+    "items": [
+      {
+        "ingredient": "banana",
+        "amount": 75
+      },
+      {
+        "ingredient": "pineapple",
+        "amount": 135
+      },
+      {
+        "ingredient": "coconut",
+        "amount": 165
+      }
+    ],
+    "tone": "D5AB66",
+    "season": "all",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 370,
+    "picture": "result-banana-05"
+  },
+  {
+    "id": "banana-06",
+    "names": {
+      "en": "Banana cinnamon shake",
+      "de": "Banane · Zimt · cremig",
+      "es": "Plátano · Canela molida · cremoso",
+      "fr": "Banane · Cannelle moulue · onctueux",
+      "it": "Banana · Cannella in polvere · cremoso",
+      "pt-BR": "Banana · Canela em pó · cremoso",
+      "nl": "Romige smoothie met banaan en kaneel",
+      "ja": "クリーミーバナナ・シナモンスムージー",
+      "ko": "바나나·계피 부드러운 스무디",
+      "sv": "Krämig smoothie med banan och kanel",
+      "da": "Cremet smoothie med banan og kanel",
+      "nb": "Kremet smoothie med banan og kanel",
+      "fi": "Kermainen smoothie — banaani, kaneli"
+    },
+    "items": [
+      {
+        "ingredient": "banana",
+        "amount": 105
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 80
+      },
+      {
+        "ingredient": "milk",
+        "amount": 150
+      },
+      {
+        "ingredient": "cinnamon",
+        "amount": 1
+      }
+    ],
+    "tone": "D5AB66",
+    "season": "all",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 340,
+    "picture": "result-banana-06"
+  },
+  {
+    "id": "banana-07",
+    "names": {
+      "en": "Banana almond ginger",
+      "de": "Banane · Frischer Ingwer · Haferflocken · cremig",
+      "es": "Plátano · Jengibre fresco · Copos de avena · cremoso",
+      "fr": "Banane · Gingembre frais · Flocons d’avoine · onctueux",
+      "it": "Banana · Zenzero fresco · Fiocchi d’avena · cremoso",
+      "pt-BR": "Banana · Gengibre fresco · Aveia em flocos · cremoso",
+      "nl": "Romige smoothie met banaan, amandel en gember",
+      "ja": "クリーミーバナナ・アーモンド・しょうがスムージー",
+      "ko": "바나나·아몬드·생강 부드러운 스무디",
+      "sv": "Krämig smoothie med banan, mandel och ingefära",
+      "da": "Cremet smoothie med banan, mandel og ingefær",
+      "nb": "Kremet smoothie med banan, mandel og ingefær",
+      "fi": "Kermainen smoothie — banaani, manteli, inkivääri"
+    },
+    "items": [
+      {
+        "ingredient": "banana",
+        "amount": 125
+      },
+      {
+        "ingredient": "almond",
+        "amount": 200
+      },
+      {
+        "ingredient": "ginger",
+        "amount": 3
+      },
+      {
+        "ingredient": "oats",
+        "amount": 15
+      }
+    ],
+    "tone": "D5AB66",
+    "season": "all",
+    "minutes": 6,
+    "texture": "creamy",
+    "yieldML": 340,
+    "picture": "result-banana-07"
+  },
+  {
+    "id": "banana-08",
+    "names": {
+      "en": "Banana peanut oats",
+      "de": "Banane · Erdnussmus · Haferflocken · dickflüssig",
+      "es": "Plátano · Crema de cacahuete · Copos de avena · espeso",
+      "fr": "Banane · Purée de cacahuètes · Flocons d’avoine · épais",
+      "it": "Banana · Burro di arachidi · Fiocchi d’avena · denso",
+      "pt-BR": "Banana · Pasta de amendoim · Aveia em flocos · consistente",
+      "nl": "Dikke smoothie met banaan, pindakaas en haver",
+      "ja": "濃厚バナナ・ピーナッツバター・オーツスムージー",
+      "ko": "바나나·땅콩버터·귀리 진한 스무디",
+      "sv": "Tjock smoothie med banan, jordnötssmör och havre",
+      "da": "Tyk smoothie med banan, jordnøddesmør og havre",
+      "nb": "Tykk smoothie med banan, peanøttsmør og havre",
+      "fi": "Paksu smoothie — banaani, maapähkinävoi, kaura"
+    },
+    "items": [
+      {
+        "ingredient": "banana",
+        "amount": 125
+      },
+      {
+        "ingredient": "peanut",
+        "amount": 18
+      },
+      {
+        "ingredient": "oats",
+        "amount": 28
+      },
+      {
+        "ingredient": "milk",
+        "amount": 165
+      }
+    ],
+    "tone": "D5AB66",
+    "season": "all",
+    "minutes": 6,
+    "texture": "thick",
+    "yieldML": 330,
+    "picture": "result-banana-08"
+  },
+  {
+    "id": "green-01",
+    "names": {
+      "en": "Apple cucumber leaf",
+      "de": "Apfel · Gurke · Babyspinat · leicht",
+      "es": "Manzana · Pepino · Espinaca tierna · ligero",
+      "fr": "Pomme · Concombre · Pousses d’épinards · léger",
+      "it": "Mela · Cetriolo · Spinacino · leggero",
+      "pt-BR": "Maçã · Pepino · Espinafre · leve",
+      "nl": "Frisse smoothie met appel en komkommer",
+      "ja": "すっきりりんご・きゅうりスムージー",
+      "ko": "사과·오이 산뜻한 스무디",
+      "sv": "Lätt smoothie med äpple och gurka",
+      "da": "Let smoothie med æble og agurk",
+      "nb": "Lett smoothie med eple og agurk",
+      "fi": "Raikas smoothie — omena, kurkku"
+    },
+    "items": [
+      {
+        "ingredient": "apple",
+        "amount": 125
+      },
+      {
+        "ingredient": "cucumber",
+        "amount": 105
+      },
+      {
+        "ingredient": "spinach",
+        "amount": 25
+      },
+      {
+        "ingredient": "lime",
+        "amount": 8
+      },
+      {
+        "ingredient": "water",
+        "amount": 135
+      }
+    ],
+    "tone": "6A9D4E",
+    "season": "spring",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 385,
+    "picture": "result-green-01"
+  },
+  {
+    "id": "green-02",
+    "names": {
+      "en": "Green mango whip",
+      "de": "Babyspinat · Mango · Banane · dickflüssig",
+      "es": "Espinaca tierna · Mango · Plátano · espeso",
+      "fr": "Pousses d’épinards · Mangue · Banane · épais",
+      "it": "Spinacino · Mango · Banana · denso",
+      "pt-BR": "Espinafre · Manga · Banana · consistente",
+      "nl": "Dikke smoothie met spinazie en mango",
+      "ja": "濃厚ほうれん草・マンゴースムージー",
+      "ko": "시금치·망고 진한 스무디",
+      "sv": "Tjock smoothie med spenat och mango",
+      "da": "Tyk smoothie med spinat og mango",
+      "nb": "Tykk smoothie med spinat og mango",
+      "fi": "Paksu smoothie — pinaatti, mango"
+    },
+    "items": [
+      {
+        "ingredient": "spinach",
+        "amount": 35
+      },
+      {
+        "ingredient": "mango",
+        "amount": 145
+      },
+      {
+        "ingredient": "banana",
+        "amount": 90
+      },
+      {
+        "ingredient": "coconut",
+        "amount": 70
+      }
+    ],
+    "tone": "6A9D4E",
+    "season": "spring",
+    "minutes": 5,
+    "texture": "thick",
+    "yieldML": 330,
+    "picture": "result-green-02"
+  },
+  {
+    "id": "green-03",
+    "names": {
+      "en": "Spinach and orange pour",
+      "de": "Babyspinat · Orange · Apfel · leicht",
+      "es": "Espinaca tierna · Naranja · Manzana · ligero",
+      "fr": "Pousses d’épinards · Orange · Pomme · léger",
+      "it": "Spinacino · Arancia · Mela · leggero",
+      "pt-BR": "Espinafre · Laranja · Maçã · leve",
+      "nl": "Frisse smoothie met spinazie en sinaasappel",
+      "ja": "すっきりほうれん草・オレンジスムージー",
+      "ko": "시금치·오렌지 산뜻한 스무디",
+      "sv": "Lätt smoothie med spenat och apelsin",
+      "da": "Let smoothie med spinat og appelsin",
+      "nb": "Lett smoothie med spinat og appelsin",
+      "fi": "Raikas smoothie — pinaatti, appelsiini"
+    },
+    "items": [
+      {
+        "ingredient": "spinach",
+        "amount": 30
+      },
+      {
+        "ingredient": "orange",
+        "amount": 160
+      },
+      {
+        "ingredient": "apple",
+        "amount": 75
+      },
+      {
+        "ingredient": "water",
+        "amount": 105
+      }
+    ],
+    "tone": "6A9D4E",
+    "season": "spring",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 370,
+    "picture": "result-green-03"
+  },
+  {
+    "id": "green-04",
+    "names": {
+      "en": "Spinach apple oat shake",
+      "de": "Babyspinat · Apfel · Banane · dickflüssig",
+      "es": "Espinaca tierna · Manzana · Plátano · espeso",
+      "fr": "Pousses d’épinards · Pomme · Banane · épais",
+      "it": "Spinacino · Mela · Banana · denso",
+      "pt-BR": "Espinafre · Maçã · Banana · consistente",
+      "nl": "Dikke smoothie met spinazie, appel en haver",
+      "ja": "濃厚ほうれん草・りんご・オーツスムージー",
+      "ko": "시금치·사과·귀리 진한 스무디",
+      "sv": "Tjock smoothie med spenat, äpple och havre",
+      "da": "Tyk smoothie med spinat, æble og havre",
+      "nb": "Tykk smoothie med spinat, eple og havre",
+      "fi": "Paksu smoothie — pinaatti, omena, kaura"
+    },
+    "items": [
+      {
+        "ingredient": "spinach",
+        "amount": 28
+      },
+      {
+        "ingredient": "apple",
+        "amount": 115
+      },
+      {
+        "ingredient": "banana",
+        "amount": 80
+      },
+      {
+        "ingredient": "oats",
+        "amount": 25
+      },
+      {
+        "ingredient": "almond",
+        "amount": 120
+      }
+    ],
+    "tone": "6A9D4E",
+    "season": "spring",
+    "minutes": 6,
+    "texture": "thick",
+    "yieldML": 350,
+    "picture": "result-green-04"
+  },
+  {
+    "id": "green-05",
+    "names": {
+      "en": "Green banana yogurt",
+      "de": "Babyspinat · Banane · Apfel · cremig",
+      "es": "Espinaca tierna · Plátano · Manzana · cremoso",
+      "fr": "Pousses d’épinards · Banane · Pomme · onctueux",
+      "it": "Spinacino · Banana · Mela · cremoso",
+      "pt-BR": "Espinafre · Banana · Maçã · cremoso",
+      "nl": "Romige smoothie met spinazie, banaan en yoghurt",
+      "ja": "クリーミーほうれん草・バナナ・ヨーグルトスムージー",
+      "ko": "시금치·바나나·요거트 부드러운 스무디",
+      "sv": "Krämig smoothie med spenat, banan och yoghurt",
+      "da": "Cremet smoothie med spinat, banan og yoghurt",
+      "nb": "Kremet smoothie med spinat, banan og yoghurt",
+      "fi": "Kermainen smoothie — pinaatti, banaani, jogurtti"
+    },
+    "items": [
+      {
+        "ingredient": "spinach",
+        "amount": 25
+      },
+      {
+        "ingredient": "banana",
+        "amount": 110
+      },
+      {
+        "ingredient": "apple",
+        "amount": 90
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 100
+      },
+      {
+        "ingredient": "water",
+        "amount": 40
+      }
+    ],
+    "tone": "6A9D4E",
+    "season": "spring",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 355,
+    "picture": "result-green-05"
+  },
+  {
+    "id": "green-06",
+    "names": {
+      "en": "Ginger apple greens",
+      "de": "Babyspinat · Apfel · Gurke · leicht",
+      "es": "Espinaca tierna · Manzana · Pepino · ligero",
+      "fr": "Pousses d’épinards · Pomme · Concombre · léger",
+      "it": "Spinacino · Mela · Cetriolo · leggero",
+      "pt-BR": "Espinafre · Maçã · Pepino · leve",
+      "nl": "Frisse smoothie met spinazie, appel en gember",
+      "ja": "すっきりほうれん草・りんご・しょうがスムージー",
+      "ko": "시금치·사과·생강 산뜻한 스무디",
+      "sv": "Lätt smoothie med spenat, äpple och ingefära",
+      "da": "Let smoothie med spinat, æble og ingefær",
+      "nb": "Lett smoothie med spinat, eple og ingefær",
+      "fi": "Raikas smoothie — pinaatti, omena, inkivääri"
+    },
+    "items": [
+      {
+        "ingredient": "spinach",
+        "amount": 30
+      },
+      {
+        "ingredient": "apple",
+        "amount": 145
+      },
+      {
+        "ingredient": "cucumber",
+        "amount": 80
+      },
+      {
+        "ingredient": "ginger",
+        "amount": 4
+      },
+      {
+        "ingredient": "water",
+        "amount": 120
+      }
+    ],
+    "tone": "6A9D4E",
+    "season": "spring",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 370,
+    "picture": "result-green-06"
+  },
+  {
+    "id": "green-07",
+    "names": {
+      "en": "Green coconut pineapple",
+      "de": "Babyspinat · Ananas · Apfel · leicht",
+      "es": "Espinaca tierna · Piña · Manzana · ligero",
+      "fr": "Pousses d’épinards · Ananas · Pomme · léger",
+      "it": "Spinacino · Ananas · Mela · leggero",
+      "pt-BR": "Espinafre · Abacaxi · Maçã · leve",
+      "nl": "Frisse smoothie met spinazie, ananas, appel en kokos",
+      "ja": "すっきりほうれん草・パイナップル・りんご・ココナッツスムージー",
+      "ko": "시금치·파인애플·사과·코코넛 산뜻한 스무디",
+      "sv": "Lätt smoothie med spenat, ananas, äpple och kokos",
+      "da": "Let smoothie med spinat, ananas, æble og kokos",
+      "nb": "Lett smoothie med spinat, ananas, eple og kokos",
+      "fi": "Raikas smoothie — pinaatti, ananas, omena, kookos"
+    },
+    "items": [
+      {
+        "ingredient": "spinach",
+        "amount": 35
+      },
+      {
+        "ingredient": "pineapple",
+        "amount": 145
+      },
+      {
+        "ingredient": "apple",
+        "amount": 90
+      },
+      {
+        "ingredient": "coconut",
+        "amount": 120
+      }
+    ],
+    "tone": "6A9D4E",
+    "season": "spring",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 385,
+    "picture": "result-green-07"
+  },
+  {
+    "id": "blueberry-01",
+    "names": {
+      "en": "Blueberry pear pour",
+      "de": "Heidelbeeren · Birne · leicht",
+      "es": "Arándanos · Pera · ligero",
+      "fr": "Myrtilles · Poire · léger",
+      "it": "Mirtilli · Pera · leggero",
+      "pt-BR": "Mirtilos · Pera · leve",
+      "nl": "Frisse smoothie met blauwe bes en peer",
+      "ja": "すっきりブルーベリー・洋梨スムージー",
+      "ko": "블루베리·배 산뜻한 스무디",
+      "sv": "Lätt smoothie med blåbär och päron",
+      "da": "Let smoothie med blåbær og pære",
+      "nb": "Lett smoothie med blåbær og pære",
+      "fi": "Raikas smoothie — mustikka, päärynä"
+    },
+    "items": [
+      {
+        "ingredient": "blueberry",
+        "amount": 130
+      },
+      {
+        "ingredient": "pear",
+        "amount": 75
+      },
+      {
+        "ingredient": "lime",
+        "amount": 7
+      },
+      {
+        "ingredient": "water",
+        "amount": 140
+      }
+    ],
+    "tone": "7F65A6",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 345,
+    "picture": "result-blueberry-01"
+  },
+  {
+    "id": "blueberry-02",
+    "names": {
+      "en": "Blueberry cinnamon oats",
+      "de": "Heidelbeeren · Banane · Haferflocken · dickflüssig",
+      "es": "Arándanos · Plátano · Copos de avena · espeso",
+      "fr": "Myrtilles · Banane · Flocons d’avoine · épais",
+      "it": "Mirtilli · Banana · Fiocchi d’avena · denso",
+      "pt-BR": "Mirtilos · Banana · Aveia em flocos · consistente",
+      "nl": "Dikke smoothie met blauwe bes, haver en kaneel",
+      "ja": "濃厚ブルーベリー・オーツ・シナモンスムージー",
+      "ko": "블루베리·귀리·계피 진한 스무디",
+      "sv": "Tjock smoothie med blåbär, havre och kanel",
+      "da": "Tyk smoothie med blåbær, havre og kanel",
+      "nb": "Tykk smoothie med blåbær, havre og kanel",
+      "fi": "Paksu smoothie — mustikka, kaura, kaneli"
+    },
+    "items": [
+      {
+        "ingredient": "blueberry",
+        "amount": 130
+      },
+      {
+        "ingredient": "banana",
+        "amount": 70
+      },
+      {
+        "ingredient": "oats",
+        "amount": 25
+      },
+      {
+        "ingredient": "almond",
+        "amount": 110
+      },
+      {
+        "ingredient": "cinnamon",
+        "amount": 1
+      }
+    ],
+    "tone": "7F65A6",
+    "season": "summer",
+    "minutes": 6,
+    "texture": "thick",
+    "yieldML": 325,
+    "picture": "result-blueberry-02"
+  },
+  {
+    "id": "blueberry-03",
+    "names": {
+      "en": "Blueberry yogurt cream",
+      "de": "Heidelbeeren · Banane · cremig",
+      "es": "Arándanos · Plátano · cremoso",
+      "fr": "Myrtilles · Banane · onctueux",
+      "it": "Mirtilli · Banana · cremoso",
+      "pt-BR": "Mirtilos · Banana · cremoso",
+      "nl": "Romige smoothie met blauwe bes en yoghurt",
+      "ja": "クリーミーブルーベリー・ヨーグルトスムージー",
+      "ko": "블루베리·요거트 부드러운 스무디",
+      "sv": "Krämig smoothie med blåbär och yoghurt",
+      "da": "Cremet smoothie med blåbær og yoghurt",
+      "nb": "Kremet smoothie med blåbær og yoghurt",
+      "fi": "Kermainen smoothie — mustikka, jogurtti"
+    },
+    "items": [
+      {
+        "ingredient": "blueberry",
+        "amount": 160
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 100
+      },
+      {
+        "ingredient": "banana",
+        "amount": 50
+      },
+      {
+        "ingredient": "water",
+        "amount": 65
+      }
+    ],
+    "tone": "7F65A6",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 365,
+    "picture": "result-blueberry-03"
+  },
+  {
+    "id": "blueberry-04",
+    "names": {
+      "en": "Blueberry peach cooler",
+      "de": "Heidelbeeren · Pfirsich · leicht",
+      "es": "Arándanos · Melocotón · ligero",
+      "fr": "Myrtilles · Pêche · léger",
+      "it": "Mirtilli · Pesca · leggero",
+      "pt-BR": "Mirtilos · Pêssego · leve",
+      "nl": "Frisse smoothie met blauwe bes en perzik",
+      "ja": "すっきりブルーベリー・桃スムージー",
+      "ko": "블루베리·복숭아 산뜻한 스무디",
+      "sv": "Lätt smoothie med blåbär och persika",
+      "da": "Let smoothie med blåbær og fersken",
+      "nb": "Lett smoothie med blåbær og fersken",
+      "fi": "Raikas smoothie — mustikka, persikka"
+    },
+    "items": [
+      {
+        "ingredient": "blueberry",
+        "amount": 130
+      },
+      {
+        "ingredient": "peach",
+        "amount": 105
+      },
+      {
+        "ingredient": "lime",
+        "amount": 7
+      },
+      {
+        "ingredient": "water",
+        "amount": 148
+      }
+    ],
+    "tone": "7F65A6",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 380,
+    "picture": "result-blueberry-04"
+  },
+  {
+    "id": "blueberry-05",
+    "names": {
+      "en": "Blueberry cherry velvet",
+      "de": "Heidelbeeren · Entsteinte Kirschen · cremig",
+      "es": "Arándanos · Cerezas sin hueso · cremoso",
+      "fr": "Myrtilles · Cerises dénoyautées · onctueux",
+      "it": "Mirtilli · Ciliegie denocciolate · cremoso",
+      "pt-BR": "Mirtilos · Cerejas sem caroço · cremoso",
+      "nl": "Romige smoothie met blauwe bes en kers",
+      "ja": "クリーミーブルーベリー・さくらんぼスムージー",
+      "ko": "블루베리·체리 부드러운 스무디",
+      "sv": "Krämig smoothie med blåbär och körsbär",
+      "da": "Cremet smoothie med blåbær og kirsebær",
+      "nb": "Kremet smoothie med blåbær og kirsebær",
+      "fi": "Kermainen smoothie — mustikka, kirsikka"
+    },
+    "items": [
+      {
+        "ingredient": "blueberry",
+        "amount": 100
+      },
+      {
+        "ingredient": "cherry",
+        "amount": 110
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 105
+      },
+      {
+        "ingredient": "water",
+        "amount": 55
+      }
+    ],
+    "tone": "7F65A6",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 365,
+    "picture": "result-blueberry-05"
+  },
+  {
+    "id": "blueberry-06",
+    "names": {
+      "en": "Blueberry almond whip",
+      "de": "Heidelbeeren · Banane · Mandel · dickflüssig",
+      "es": "Arándanos · plátano · almendra · espeso",
+      "fr": "Myrtilles · banane · amande · épais",
+      "it": "Mirtilli · banana · mandorla · denso",
+      "pt-BR": "Mirtilo · banana · amêndoa · consistente",
+      "nl": "Dikke smoothie met blauwe bes en amandel",
+      "ja": "濃厚ブルーベリー・アーモンドスムージー",
+      "ko": "블루베리·아몬드 진한 스무디",
+      "sv": "Tjock smoothie med blåbär och mandel",
+      "da": "Tyk smoothie med blåbær og mandel",
+      "nb": "Tykk smoothie med blåbær og mandel",
+      "fi": "Paksu smoothie — mustikka, manteli"
+    },
+    "items": [
+      {
+        "ingredient": "blueberry",
+        "amount": 145
+      },
+      {
+        "ingredient": "banana",
+        "amount": 120
+      },
+      {
+        "ingredient": "almond",
+        "amount": 80
+      },
+      {
+        "ingredient": "oats",
+        "amount": 12
+      }
+    ],
+    "tone": "7F65A6",
+    "season": "summer",
+    "minutes": 6,
+    "texture": "thick",
+    "yieldML": 340,
+    "picture": "result-blueberry-06"
+  },
+  {
+    "id": "blueberry-07",
+    "names": {
+      "en": "Blueberry apple ginger",
+      "de": "Heidelbeeren · Apfel · Frischer Ingwer · leicht",
+      "es": "Arándanos · Manzana · Jengibre fresco · ligero",
+      "fr": "Myrtilles · Pomme · Gingembre frais · léger",
+      "it": "Mirtilli · Mela · Zenzero fresco · leggero",
+      "pt-BR": "Mirtilos · Maçã · Gengibre fresco · leve",
+      "nl": "Frisse smoothie met blauwe bes, appel en gember",
+      "ja": "すっきりブルーベリー・りんご・しょうがスムージー",
+      "ko": "블루베리·사과·생강 산뜻한 스무디",
+      "sv": "Lätt smoothie med blåbär, äpple och ingefära",
+      "da": "Let smoothie med blåbær, æble og ingefær",
+      "nb": "Lett smoothie med blåbær, eple og ingefær",
+      "fi": "Raikas smoothie — mustikka, omena, inkivääri"
+    },
+    "items": [
+      {
+        "ingredient": "blueberry",
+        "amount": 135
+      },
+      {
+        "ingredient": "apple",
+        "amount": 110
+      },
+      {
+        "ingredient": "ginger",
+        "amount": 3
+      },
+      {
+        "ingredient": "water",
+        "amount": 135
+      }
+    ],
+    "tone": "7F65A6",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 375,
+    "picture": "result-blueberry-07"
+  },
+  {
+    "id": "cocoa-01",
+    "names": {
+      "en": "Cocoa cherry shake",
+      "de": "Ungesüßter Kakao · Entsteinte Kirschen · Banane · cremig",
+      "es": "Cacao sin azúcar · Cerezas sin hueso · Plátano · cremoso",
+      "fr": "Cacao non sucré · Cerises dénoyautées · Banane · onctueux",
+      "it": "Cacao amaro · Ciliegie denocciolate · Banana · cremoso",
+      "pt-BR": "Cacau sem açúcar · Cerejas sem caroço · Banana · cremoso",
+      "nl": "Romige smoothie met cacao en kers",
+      "ja": "クリーミーココア・さくらんぼスムージー",
+      "ko": "코코아·체리 부드러운 스무디",
+      "sv": "Krämig smoothie med kakao och körsbär",
+      "da": "Cremet smoothie med kakao og kirsebær",
+      "nb": "Kremet smoothie med kakao og kirsebær",
+      "fi": "Kermainen smoothie — kaakao, kirsikka"
+    },
+    "items": [
+      {
+        "ingredient": "cocoa",
+        "amount": 8
+      },
+      {
+        "ingredient": "cherry",
+        "amount": 120
+      },
+      {
+        "ingredient": "banana",
+        "amount": 75
+      },
+      {
+        "ingredient": "milk",
+        "amount": 165
+      }
+    ],
+    "tone": "8D6248",
+    "season": "winter",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 360,
+    "picture": "result-cocoa-01"
+  },
+  {
+    "id": "cocoa-02",
+    "names": {
+      "en": "Cocoa coconut banana",
+      "de": "Ungesüßter Kakao · Banane · Zimt · cremig",
+      "es": "Cacao sin azúcar · Plátano · Canela molida · cremoso",
+      "fr": "Cacao non sucré · Banane · Cannelle moulue · onctueux",
+      "it": "Cacao amaro · Banana · Cannella in polvere · cremoso",
+      "pt-BR": "Cacau sem açúcar · Banana · Canela em pó · cremoso",
+      "nl": "Romige smoothie met cacao, banaan en kokos",
+      "ja": "クリーミーココア・バナナ・ココナッツスムージー",
+      "ko": "코코아·바나나·코코넛 부드러운 스무디",
+      "sv": "Krämig smoothie med kakao, banan och kokos",
+      "da": "Cremet smoothie med kakao, banan og kokos",
+      "nb": "Kremet smoothie med kakao, banan og kokos",
+      "fi": "Kermainen smoothie — kaakao, banaani, kookos"
+    },
+    "items": [
+      {
+        "ingredient": "cocoa",
+        "amount": 8
+      },
+      {
+        "ingredient": "banana",
+        "amount": 130
+      },
+      {
+        "ingredient": "coconut",
+        "amount": 190
+      },
+      {
+        "ingredient": "cinnamon",
+        "amount": 1
+      }
+    ],
+    "tone": "8D6248",
+    "season": "winter",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 345,
+    "picture": "result-cocoa-02"
+  },
+  {
+    "id": "cocoa-03",
+    "names": {
+      "en": "Chocolate oat pudding",
+      "de": "Ungesüßter Kakao · Banane · Haferflocken · dickflüssig",
+      "es": "Cacao sin azúcar · Plátano · Copos de avena · espeso",
+      "fr": "Cacao non sucré · Banane · Flocons d’avoine · épais",
+      "it": "Cacao amaro · Banana · Fiocchi d’avena · denso",
+      "pt-BR": "Cacau sem açúcar · Banana · Aveia em flocos · consistente",
+      "nl": "Dikke smoothie met cacao en haver",
+      "ja": "濃厚ココア・オーツスムージー",
+      "ko": "코코아·귀리 진한 스무디",
+      "sv": "Tjock smoothie med kakao och havre",
+      "da": "Tyk smoothie med kakao og havre",
+      "nb": "Tykk smoothie med kakao og havre",
+      "fi": "Paksu smoothie — kaakao, kaura"
+    },
+    "items": [
+      {
+        "ingredient": "cocoa",
+        "amount": 9
+      },
+      {
+        "ingredient": "banana",
+        "amount": 135
+      },
+      {
+        "ingredient": "oats",
+        "amount": 35
+      },
+      {
+        "ingredient": "almond",
+        "amount": 155
+      }
+    ],
+    "tone": "8D6248",
+    "season": "winter",
+    "minutes": 6,
+    "texture": "thick",
+    "yieldML": 335,
+    "picture": "result-cocoa-03"
+  },
+  {
+    "id": "cocoa-04",
+    "names": {
+      "en": "Chocolate pear shake",
+      "de": "Ungesüßter Kakao · Birne · Banane · cremig",
+      "es": "Cacao sin azúcar · Pera · Plátano · cremoso",
+      "fr": "Cacao non sucré · Poire · Banane · onctueux",
+      "it": "Cacao amaro · Pera · Banana · cremoso",
+      "pt-BR": "Cacau sem açúcar · Pera · Banana · cremoso",
+      "nl": "Romige smoothie met cacao en peer",
+      "ja": "クリーミーココア・洋梨スムージー",
+      "ko": "코코아·배 부드러운 스무디",
+      "sv": "Krämig smoothie med kakao och päron",
+      "da": "Cremet smoothie med kakao og pære",
+      "nb": "Kremet smoothie med kakao og pære",
+      "fi": "Kermainen smoothie — kaakao, päärynä"
+    },
+    "items": [
+      {
+        "ingredient": "cocoa",
+        "amount": 9
+      },
+      {
+        "ingredient": "pear",
+        "amount": 150
+      },
+      {
+        "ingredient": "banana",
+        "amount": 70
+      },
+      {
+        "ingredient": "milk",
+        "amount": 145
+      }
+    ],
+    "tone": "8D6248",
+    "season": "winter",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 365,
+    "picture": "result-cocoa-04"
+  },
+  {
+    "id": "cocoa-05",
+    "names": {
+      "en": "Cocoa peanut yogurt",
+      "de": "Ungesüßter Kakao · Erdnussmus · Banane · dickflüssig",
+      "es": "Cacao sin azúcar · Crema de cacahuete · Plátano · espeso",
+      "fr": "Cacao non sucré · Purée de cacahuètes · Banane · épais",
+      "it": "Cacao amaro · Burro di arachidi · Banana · denso",
+      "pt-BR": "Cacau sem açúcar · Pasta de amendoim · Banana · consistente",
+      "nl": "Dikke smoothie met cacao, pindakaas en yoghurt",
+      "ja": "濃厚ココア・ピーナッツバター・ヨーグルトスムージー",
+      "ko": "코코아·땅콩버터·요거트 진한 스무디",
+      "sv": "Tjock smoothie med kakao, jordnötssmör och yoghurt",
+      "da": "Tyk smoothie med kakao, jordnøddesmør og yoghurt",
+      "nb": "Tykk smoothie med kakao, peanøttsmør og yoghurt",
+      "fi": "Paksu smoothie — kaakao, maapähkinävoi, jogurtti"
+    },
+    "items": [
+      {
+        "ingredient": "cocoa",
+        "amount": 7
+      },
+      {
+        "ingredient": "peanut",
+        "amount": 18
+      },
+      {
+        "ingredient": "banana",
+        "amount": 125
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 115
+      },
+      {
+        "ingredient": "water",
+        "amount": 55
+      }
+    ],
+    "tone": "8D6248",
+    "season": "winter",
+    "minutes": 5,
+    "texture": "thick",
+    "yieldML": 315,
+    "picture": "result-cocoa-05"
+  },
+  {
+    "id": "cocoa-06",
+    "names": {
+      "en": "Cocoa almond strawberry",
+      "de": "Ungesüßter Kakao · Erdbeeren · Banane · cremig",
+      "es": "Cacao sin azúcar · Fresas · Plátano · cremoso",
+      "fr": "Cacao non sucré · Fraises · Banane · onctueux",
+      "it": "Cacao amaro · Fragole · Banana · cremoso",
+      "pt-BR": "Cacau sem açúcar · Morangos · Banana · cremoso",
+      "nl": "Romige smoothie met cacao, aardbei en amandel",
+      "ja": "クリーミーココア・いちご・アーモンドスムージー",
+      "ko": "코코아·딸기·아몬드 부드러운 스무디",
+      "sv": "Krämig smoothie med kakao, jordgubbar och mandel",
+      "da": "Cremet smoothie med kakao, jordbær og mandel",
+      "nb": "Kremet smoothie med kakao, jordbær og mandel",
+      "fi": "Kermainen smoothie — kaakao, mansikka, manteli"
+    },
+    "items": [
+      {
+        "ingredient": "cocoa",
+        "amount": 7
+      },
+      {
+        "ingredient": "strawberry",
+        "amount": 135
+      },
+      {
+        "ingredient": "banana",
+        "amount": 70
+      },
+      {
+        "ingredient": "almond",
+        "amount": 155
+      }
+    ],
+    "tone": "8D6248",
+    "season": "winter",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 365,
+    "picture": "result-cocoa-06"
+  },
+  {
+    "id": "cocoa-07",
+    "names": {
+      "en": "Cocoa cinnamon oat cream",
+      "de": "Ungesüßter Kakao · Haferflocken · Banane · dickflüssig",
+      "es": "Cacao sin azúcar · Copos de avena · Plátano · espeso",
+      "fr": "Cacao non sucré · Flocons d’avoine · Banane · épais",
+      "it": "Cacao amaro · Fiocchi d’avena · Banana · denso",
+      "pt-BR": "Cacau sem açúcar · Aveia em flocos · Banana · consistente",
+      "nl": "Dikke smoothie met cacao, haver en kaneel",
+      "ja": "濃厚ココア・オーツ・シナモンスムージー",
+      "ko": "코코아·귀리·계피 진한 스무디",
+      "sv": "Tjock smoothie med kakao, havre och kanel",
+      "da": "Tyk smoothie med kakao, havre og kanel",
+      "nb": "Tykk smoothie med kakao, havre og kanel",
+      "fi": "Paksu smoothie — kaakao, kaura, kaneli"
+    },
+    "items": [
+      {
+        "ingredient": "cocoa",
+        "amount": 9
+      },
+      {
+        "ingredient": "oats",
+        "amount": 32
+      },
+      {
+        "ingredient": "banana",
+        "amount": 105
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 75
+      },
+      {
+        "ingredient": "milk",
+        "amount": 135
+      },
+      {
+        "ingredient": "cinnamon",
+        "amount": 1
+      }
+    ],
+    "tone": "8D6248",
+    "season": "winter",
+    "minutes": 6,
+    "texture": "thick",
+    "yieldML": 350,
+    "picture": "result-cocoa-07"
+  },
+  {
+    "id": "pineapple-01",
+    "names": {
+      "en": "Pineapple orange cooler",
+      "de": "Ananas · Orange · leicht",
+      "es": "Piña · Naranja · ligero",
+      "fr": "Ananas · Orange · léger",
+      "it": "Ananas · Arancia · leggero",
+      "pt-BR": "Abacaxi · Laranja · leve",
+      "nl": "Frisse smoothie met ananas en sinaasappel",
+      "ja": "すっきりパイナップル・オレンジスムージー",
+      "ko": "파인애플·오렌지 산뜻한 스무디",
+      "sv": "Lätt smoothie med ananas och apelsin",
+      "da": "Let smoothie med ananas og appelsin",
+      "nb": "Lett smoothie med ananas og appelsin",
+      "fi": "Raikas smoothie — ananas, appelsiini"
+    },
+    "items": [
+      {
+        "ingredient": "pineapple",
+        "amount": 150
+      },
+      {
+        "ingredient": "orange",
+        "amount": 130
+      },
+      {
+        "ingredient": "lime",
+        "amount": 6
+      },
+      {
+        "ingredient": "water",
+        "amount": 95
+      }
+    ],
+    "tone": "C0B63C",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 375,
+    "picture": "result-pineapple-01"
+  },
+  {
+    "id": "pineapple-02",
+    "names": {
+      "en": "Pineapple coconut yogurt",
+      "de": "Ananas · Banane · cremig",
+      "es": "Piña · Plátano · cremoso",
+      "fr": "Ananas · Banane · onctueux",
+      "it": "Ananas · Banana · cremoso",
+      "pt-BR": "Abacaxi · Banana · cremoso",
+      "nl": "Romige smoothie met ananas, yoghurt en kokos",
+      "ja": "クリーミーパイナップル・ヨーグルト・ココナッツスムージー",
+      "ko": "파인애플·요거트·코코넛 부드러운 스무디",
+      "sv": "Krämig smoothie med ananas, yoghurt och kokos",
+      "da": "Cremet smoothie med ananas, yoghurt og kokos",
+      "nb": "Kremet smoothie med ananas, yoghurt og kokos",
+      "fi": "Kermainen smoothie — ananas, jogurtti, kookos"
+    },
+    "items": [
+      {
+        "ingredient": "pineapple",
+        "amount": 150
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 85
+      },
+      {
+        "ingredient": "banana",
+        "amount": 45
+      },
+      {
+        "ingredient": "coconut",
+        "amount": 85
+      }
+    ],
+    "tone": "C0B63C",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 360,
+    "picture": "result-pineapple-02"
+  },
+  {
+    "id": "pineapple-03",
+    "names": {
+      "en": "Pineapple ginger cooler",
+      "de": "Ananas · Gurke · Frischer Ingwer · leicht",
+      "es": "Piña · Pepino · Jengibre fresco · ligero",
+      "fr": "Ananas · Concombre · Gingembre frais · léger",
+      "it": "Ananas · Cetriolo · Zenzero fresco · leggero",
+      "pt-BR": "Abacaxi · Pepino · Gengibre fresco · leve",
+      "nl": "Frisse smoothie met ananas en gember",
+      "ja": "すっきりパイナップル・しょうがスムージー",
+      "ko": "파인애플·생강 산뜻한 스무디",
+      "sv": "Lätt smoothie med ananas och ingefära",
+      "da": "Let smoothie med ananas og ingefær",
+      "nb": "Lett smoothie med ananas og ingefær",
+      "fi": "Raikas smoothie — ananas, inkivääri"
+    },
+    "items": [
+      {
+        "ingredient": "pineapple",
+        "amount": 155
+      },
+      {
+        "ingredient": "cucumber",
+        "amount": 80
+      },
+      {
+        "ingredient": "ginger",
+        "amount": 4
+      },
+      {
+        "ingredient": "water",
+        "amount": 125
+      }
+    ],
+    "tone": "C0B63C",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 355,
+    "picture": "result-pineapple-03"
+  },
+  {
+    "id": "pineapple-04",
+    "names": {
+      "en": "Pineapple green apple",
+      "de": "Ananas · Apfel · leicht",
+      "es": "Piña · Manzana · ligero",
+      "fr": "Ananas · Pomme · léger",
+      "it": "Ananas · Mela · leggero",
+      "pt-BR": "Abacaxi · Maçã · leve",
+      "nl": "Frisse smoothie met ananas en appel",
+      "ja": "すっきりパイナップル・りんごスムージー",
+      "ko": "파인애플·사과 산뜻한 스무디",
+      "sv": "Lätt smoothie med ananas och äpple",
+      "da": "Let smoothie med ananas og æble",
+      "nb": "Lett smoothie med ananas og eple",
+      "fi": "Raikas smoothie — ananas, omena"
+    },
+    "items": [
+      {
+        "ingredient": "pineapple",
+        "amount": 135
+      },
+      {
+        "ingredient": "apple",
+        "amount": 110
+      },
+      {
+        "ingredient": "lime",
+        "amount": 7
+      },
+      {
+        "ingredient": "water",
+        "amount": 140
+      }
+    ],
+    "tone": "C0B63C",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 380,
+    "picture": "result-pineapple-04"
+  },
+  {
+    "id": "pineapple-05",
+    "names": {
+      "en": "Pineapple pear coconut",
+      "de": "Ananas · Birne · leicht",
+      "es": "Piña · Pera · ligero",
+      "fr": "Ananas · Poire · léger",
+      "it": "Ananas · Pera · leggero",
+      "pt-BR": "Abacaxi · Pera · leve",
+      "nl": "Frisse smoothie met ananas, peer en kokos",
+      "ja": "すっきりパイナップル・洋梨・ココナッツスムージー",
+      "ko": "파인애플·배·코코넛 산뜻한 스무디",
+      "sv": "Lätt smoothie med ananas, päron och kokos",
+      "da": "Let smoothie med ananas, pære og kokos",
+      "nb": "Lett smoothie med ananas, pære og kokos",
+      "fi": "Raikas smoothie — ananas, päärynä, kookos"
+    },
+    "items": [
+      {
+        "ingredient": "pineapple",
+        "amount": 135
+      },
+      {
+        "ingredient": "pear",
+        "amount": 90
+      },
+      {
+        "ingredient": "coconut",
+        "amount": 145
+      }
+    ],
+    "tone": "C0B63C",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 365,
+    "picture": "result-pineapple-05"
+  },
+  {
+    "id": "pineapple-06",
+    "names": {
+      "en": "Pineapple mango spoon smoothie",
+      "de": "Ananas · Mango · Banane · dickflüssig",
+      "es": "Piña · Mango · Plátano · espeso",
+      "fr": "Ananas · Mangue · Banane · épais",
+      "it": "Ananas · Mango · Banana · denso",
+      "pt-BR": "Abacaxi · Manga · Banana · consistente",
+      "nl": "Dikke smoothie met ananas en mango",
+      "ja": "濃厚パイナップル・マンゴースムージー",
+      "ko": "파인애플·망고 진한 스무디",
+      "sv": "Tjock smoothie med ananas och mango",
+      "da": "Tyk smoothie med ananas og mango",
+      "nb": "Tykk smoothie med ananas og mango",
+      "fi": "Paksu smoothie — ananas, mango"
+    },
+    "items": [
+      {
+        "ingredient": "pineapple",
+        "amount": 105
+      },
+      {
+        "ingredient": "mango",
+        "amount": 140
+      },
+      {
+        "ingredient": "banana",
+        "amount": 65
+      },
+      {
+        "ingredient": "coconut",
+        "amount": 40
+      }
+    ],
+    "tone": "C0B63C",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "thick",
+    "yieldML": 320,
+    "picture": "result-pineapple-06"
+  },
+  {
+    "id": "pineapple-07",
+    "names": {
+      "en": "Pineapple peach whip",
+      "de": "Ananas · Pfirsich · Banane · dickflüssig",
+      "es": "Piña · Melocotón · Plátano · espeso",
+      "fr": "Ananas · Pêche · Banane · épais",
+      "it": "Ananas · Pesca · Banana · denso",
+      "pt-BR": "Abacaxi · Pêssego · Banana · consistente",
+      "nl": "Dikke smoothie met ananas en perzik",
+      "ja": "濃厚パイナップル・桃スムージー",
+      "ko": "파인애플·복숭아 진한 스무디",
+      "sv": "Tjock smoothie med ananas och persika",
+      "da": "Tyk smoothie med ananas og fersken",
+      "nb": "Tykk smoothie med ananas og fersken",
+      "fi": "Paksu smoothie — ananas, persikka"
+    },
+    "items": [
+      {
+        "ingredient": "pineapple",
+        "amount": 100
+      },
+      {
+        "ingredient": "peach",
+        "amount": 125
+      },
+      {
+        "ingredient": "banana",
+        "amount": 100
+      },
+      {
+        "ingredient": "water",
+        "amount": 25
+      }
+    ],
+    "tone": "C0B63C",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "thick",
+    "yieldML": 335,
+    "picture": "result-pineapple-07"
+  },
+  {
+    "id": "apple-01",
+    "names": {
+      "en": "Apple carrot cooler",
+      "de": "Apfel · Karotte · Orange · leicht",
+      "es": "Manzana · Zanahoria · Naranja · ligero",
+      "fr": "Pomme · Carotte · Orange · léger",
+      "it": "Mela · Carota · Arancia · leggero",
+      "pt-BR": "Maçã · Cenoura · Laranja · leve",
+      "nl": "Frisse smoothie met appel en wortel",
+      "ja": "すっきりりんご・にんじんスムージー",
+      "ko": "사과·당근 산뜻한 스무디",
+      "sv": "Lätt smoothie med äpple och morot",
+      "da": "Let smoothie med æble og gulerod",
+      "nb": "Lett smoothie med eple og gulrot",
+      "fi": "Raikas smoothie — omena, porkkana"
+    },
+    "items": [
+      {
+        "ingredient": "apple",
+        "amount": 135
+      },
+      {
+        "ingredient": "carrot",
+        "amount": 65
+      },
+      {
+        "ingredient": "orange",
+        "amount": 80
+      },
+      {
+        "ingredient": "water",
+        "amount": 95
+      }
+    ],
+    "tone": "C59D64",
+    "season": "autumn",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 365,
+    "picture": "result-apple-01"
+  },
+  {
+    "id": "apple-02",
+    "names": {
+      "en": "Apple pear pie smoothie",
+      "de": "Apfel · Birne · Zimt · dickflüssig",
+      "es": "Manzana · Pera · Canela molida · espeso",
+      "fr": "Pomme · Poire · Cannelle moulue · épais",
+      "it": "Mela · Pera · Cannella in polvere · denso",
+      "pt-BR": "Maçã · Pera · Canela em pó · consistente",
+      "nl": "Dikke smoothie met appel en peer",
+      "ja": "濃厚りんご・洋梨スムージー",
+      "ko": "사과·배 진한 스무디",
+      "sv": "Tjock smoothie med äpple och päron",
+      "da": "Tyk smoothie med æble og pære",
+      "nb": "Tykk smoothie med eple og pære",
+      "fi": "Paksu smoothie — omena, päärynä"
+    },
+    "items": [
+      {
+        "ingredient": "apple",
+        "amount": 140
+      },
+      {
+        "ingredient": "pear",
+        "amount": 75
+      },
+      {
+        "ingredient": "cinnamon",
+        "amount": 1
+      },
+      {
+        "ingredient": "oats",
+        "amount": 25
+      },
+      {
+        "ingredient": "almond",
+        "amount": 120
+      }
+    ],
+    "tone": "C59D64",
+    "season": "autumn",
+    "minutes": 6,
+    "texture": "thick",
+    "yieldML": 350,
+    "picture": "result-apple-02"
+  },
+  {
+    "id": "apple-03",
+    "names": {
+      "en": "Apple yogurt cinnamon",
+      "de": "Apfel · Zimt · cremig",
+      "es": "Manzana · Canela molida · cremoso",
+      "fr": "Pomme · Cannelle moulue · onctueux",
+      "it": "Mela · Cannella in polvere · cremoso",
+      "pt-BR": "Maçã · Canela em pó · cremoso",
+      "nl": "Romige smoothie met appel, yoghurt en kaneel",
+      "ja": "クリーミーりんご・ヨーグルト・シナモンスムージー",
+      "ko": "사과·요거트·계피 부드러운 스무디",
+      "sv": "Krämig smoothie med äpple, yoghurt och kanel",
+      "da": "Cremet smoothie med æble, yoghurt og kanel",
+      "nb": "Kremet smoothie med eple, yoghurt og kanel",
+      "fi": "Kermainen smoothie — omena, jogurtti, kaneli"
+    },
+    "items": [
+      {
+        "ingredient": "apple",
+        "amount": 145
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 100
+      },
+      {
+        "ingredient": "cinnamon",
+        "amount": 1
+      },
+      {
+        "ingredient": "water",
+        "amount": 115
+      }
+    ],
+    "tone": "C59D64",
+    "season": "autumn",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 355,
+    "picture": "result-apple-03"
+  },
+  {
+    "id": "apple-04",
+    "names": {
+      "en": "Apple ginger cooler",
+      "de": "Apfel · Orange · Frischer Ingwer · leicht",
+      "es": "Manzana · Naranja · Jengibre fresco · ligero",
+      "fr": "Pomme · Orange · Gingembre frais · léger",
+      "it": "Mela · Arancia · Zenzero fresco · leggero",
+      "pt-BR": "Maçã · Laranja · Gengibre fresco · leve",
+      "nl": "Frisse smoothie met appel en gember",
+      "ja": "すっきりりんご・しょうがスムージー",
+      "ko": "사과·생강 산뜻한 스무디",
+      "sv": "Lätt smoothie med äpple och ingefära",
+      "da": "Let smoothie med æble og ingefær",
+      "nb": "Lett smoothie med eple og ingefær",
+      "fi": "Raikas smoothie — omena, inkivääri"
+    },
+    "items": [
+      {
+        "ingredient": "apple",
+        "amount": 160
+      },
+      {
+        "ingredient": "orange",
+        "amount": 100
+      },
+      {
+        "ingredient": "ginger",
+        "amount": 3
+      },
+      {
+        "ingredient": "water",
+        "amount": 125
+      }
+    ],
+    "tone": "C59D64",
+    "season": "autumn",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 380,
+    "picture": "result-apple-04"
+  },
+  {
+    "id": "apple-05",
+    "names": {
+      "en": "Apple peanut breakfast",
+      "de": "Apfel · Banane · Erdnussmus · dickflüssig",
+      "es": "Manzana · Plátano · Crema de cacahuete · espeso",
+      "fr": "Pomme · Banane · Purée de cacahuètes · épais",
+      "it": "Mela · Banana · Burro di arachidi · denso",
+      "pt-BR": "Maçã · Banana · Pasta de amendoim · consistente",
+      "nl": "Dikke smoothie met appel en pindakaas",
+      "ja": "濃厚りんご・ピーナッツバタースムージー",
+      "ko": "사과·땅콩버터 진한 스무디",
+      "sv": "Tjock smoothie med äpple och jordnötssmör",
+      "da": "Tyk smoothie med æble og jordnøddesmør",
+      "nb": "Tykk smoothie med eple og peanøttsmør",
+      "fi": "Paksu smoothie — omena, maapähkinävoi"
+    },
+    "items": [
+      {
+        "ingredient": "apple",
+        "amount": 130
+      },
+      {
+        "ingredient": "banana",
+        "amount": 85
+      },
+      {
+        "ingredient": "peanut",
+        "amount": 15
+      },
+      {
+        "ingredient": "oats",
+        "amount": 20
+      },
+      {
+        "ingredient": "milk",
+        "amount": 115
+      }
+    ],
+    "tone": "C59D64",
+    "season": "autumn",
+    "minutes": 6,
+    "texture": "thick",
+    "yieldML": 355,
+    "picture": "result-apple-05"
+  },
+  {
+    "id": "apple-06",
+    "names": {
+      "en": "Apple almond oat cream",
+      "de": "Apfel · Haferflocken · Zimt · dickflüssig",
+      "es": "Manzana · Copos de avena · Canela molida · espeso",
+      "fr": "Pomme · Flocons d’avoine · Cannelle moulue · épais",
+      "it": "Mela · Fiocchi d’avena · Cannella in polvere · denso",
+      "pt-BR": "Maçã · Aveia em flocos · Canela em pó · consistente",
+      "nl": "Dikke smoothie met appel, haver en amandel",
+      "ja": "濃厚りんご・オーツ・アーモンドスムージー",
+      "ko": "사과·귀리·아몬드 진한 스무디",
+      "sv": "Tjock smoothie med äpple, havre och mandel",
+      "da": "Tyk smoothie med æble, havre og mandel",
+      "nb": "Tykk smoothie med eple, havre og mandel",
+      "fi": "Paksu smoothie — omena, kaura, manteli"
+    },
+    "items": [
+      {
+        "ingredient": "apple",
+        "amount": 155
+      },
+      {
+        "ingredient": "oats",
+        "amount": 35
+      },
+      {
+        "ingredient": "almond",
+        "amount": 160
+      },
+      {
+        "ingredient": "cinnamon",
+        "amount": 1
+      }
+    ],
+    "tone": "C59D64",
+    "season": "autumn",
+    "minutes": 6,
+    "texture": "thick",
+    "yieldML": 350,
+    "picture": "result-apple-06"
+  },
+  {
+    "id": "apple-07",
+    "names": {
+      "en": "Apple peach yogurt",
+      "de": "Apfel · Pfirsich · cremig",
+      "es": "Manzana · Melocotón · cremoso",
+      "fr": "Pomme · Pêche · onctueux",
+      "it": "Mela · Pesca · cremoso",
+      "pt-BR": "Maçã · Pêssego · cremoso",
+      "nl": "Romige smoothie met appel, perzik en yoghurt",
+      "ja": "クリーミーりんご・桃・ヨーグルトスムージー",
+      "ko": "사과·복숭아·요거트 부드러운 스무디",
+      "sv": "Krämig smoothie med äpple, persika och yoghurt",
+      "da": "Cremet smoothie med æble, fersken og yoghurt",
+      "nb": "Kremet smoothie med eple, fersken og yoghurt",
+      "fi": "Kermainen smoothie — omena, persikka, jogurtti"
+    },
+    "items": [
+      {
+        "ingredient": "apple",
+        "amount": 130
+      },
+      {
+        "ingredient": "peach",
+        "amount": 95
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 90
+      },
+      {
+        "ingredient": "water",
+        "amount": 60
+      }
+    ],
+    "tone": "C59D64",
+    "season": "autumn",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 365,
+    "picture": "result-apple-07"
+  },
+  {
+    "id": "pear-01",
+    "names": {
+      "en": "Pear cucumber cooler",
+      "de": "Birne · Gurke · leicht",
+      "es": "Pera · Pepino · ligero",
+      "fr": "Poire · Concombre · léger",
+      "it": "Pera · Cetriolo · leggero",
+      "pt-BR": "Pera · Pepino · leve",
+      "nl": "Frisse smoothie met peer en komkommer",
+      "ja": "すっきり洋梨・きゅうりスムージー",
+      "ko": "배·오이 산뜻한 스무디",
+      "sv": "Lätt smoothie med päron och gurka",
+      "da": "Let smoothie med pære og agurk",
+      "nb": "Lett smoothie med pære og agurk",
+      "fi": "Raikas smoothie — päärynä, kurkku"
+    },
+    "items": [
+      {
+        "ingredient": "pear",
+        "amount": 145
+      },
+      {
+        "ingredient": "cucumber",
+        "amount": 115
+      },
+      {
+        "ingredient": "lime",
+        "amount": 7
+      },
+      {
+        "ingredient": "water",
+        "amount": 110
+      }
+    ],
+    "tone": "91AA5B",
+    "season": "autumn",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 370,
+    "picture": "result-pear-01"
+  },
+  {
+    "id": "pear-02",
+    "names": {
+      "en": "Pear almond cinnamon",
+      "de": "Birne · Banane · Zimt · cremig",
+      "es": "Pera · Plátano · Canela molida · cremoso",
+      "fr": "Poire · Banane · Cannelle moulue · onctueux",
+      "it": "Pera · Banana · Cannella in polvere · cremoso",
+      "pt-BR": "Pera · Banana · Canela em pó · cremoso",
+      "nl": "Romige smoothie met peer, amandel en kaneel",
+      "ja": "クリーミー洋梨・アーモンド・シナモンスムージー",
+      "ko": "배·아몬드·계피 부드러운 스무디",
+      "sv": "Krämig smoothie med päron, mandel och kanel",
+      "da": "Cremet smoothie med pære, mandel og kanel",
+      "nb": "Kremet smoothie med pære, mandel og kanel",
+      "fi": "Kermainen smoothie — päärynä, manteli, kaneli"
+    },
+    "items": [
+      {
+        "ingredient": "pear",
+        "amount": 155
+      },
+      {
+        "ingredient": "banana",
+        "amount": 65
+      },
+      {
+        "ingredient": "almond",
+        "amount": 145
+      },
+      {
+        "ingredient": "cinnamon",
+        "amount": 1
+      }
+    ],
+    "tone": "91AA5B",
+    "season": "autumn",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 360,
+    "picture": "result-pear-02"
+  },
+  {
+    "id": "pear-03",
+    "names": {
+      "en": "Pear oat whip",
+      "de": "Birne · Banane · Haferflocken · dickflüssig",
+      "es": "Pera · Plátano · Copos de avena · espeso",
+      "fr": "Poire · Banane · Flocons d’avoine · épais",
+      "it": "Pera · Banana · Fiocchi d’avena · denso",
+      "pt-BR": "Pera · Banana · Aveia em flocos · consistente",
+      "nl": "Dikke smoothie met peer en haver",
+      "ja": "濃厚洋梨・オーツスムージー",
+      "ko": "배·귀리 진한 스무디",
+      "sv": "Tjock smoothie med päron och havre",
+      "da": "Tyk smoothie med pære og havre",
+      "nb": "Tykk smoothie med pære og havre",
+      "fi": "Paksu smoothie — päärynä, kaura"
+    },
+    "items": [
+      {
+        "ingredient": "pear",
+        "amount": 140
+      },
+      {
+        "ingredient": "banana",
+        "amount": 90
+      },
+      {
+        "ingredient": "oats",
+        "amount": 25
+      },
+      {
+        "ingredient": "almond",
+        "amount": 105
+      }
+    ],
+    "tone": "91AA5B",
+    "season": "autumn",
+    "minutes": 6,
+    "texture": "thick",
+    "yieldML": 350,
+    "picture": "result-pear-03"
+  },
+  {
+    "id": "pear-04",
+    "names": {
+      "en": "Pear ginger yogurt",
+      "de": "Birne · Frischer Ingwer · cremig",
+      "es": "Pera · Jengibre fresco · cremoso",
+      "fr": "Poire · Gingembre frais · onctueux",
+      "it": "Pera · Zenzero fresco · cremoso",
+      "pt-BR": "Pera · Gengibre fresco · cremoso",
+      "nl": "Romige smoothie met peer, yoghurt en gember",
+      "ja": "クリーミー洋梨・ヨーグルト・しょうがスムージー",
+      "ko": "배·요거트·생강 부드러운 스무디",
+      "sv": "Krämig smoothie med päron, yoghurt och ingefära",
+      "da": "Cremet smoothie med pære, yoghurt og ingefær",
+      "nb": "Kremet smoothie med pære, yoghurt og ingefær",
+      "fi": "Kermainen smoothie — päärynä, jogurtti, inkivääri"
+    },
+    "items": [
+      {
+        "ingredient": "pear",
+        "amount": 155
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 105
+      },
+      {
+        "ingredient": "ginger",
+        "amount": 3
+      },
+      {
+        "ingredient": "water",
+        "amount": 105
+      }
+    ],
+    "tone": "91AA5B",
+    "season": "autumn",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 360,
+    "picture": "result-pear-04"
+  },
+  {
+    "id": "pear-05",
+    "names": {
+      "en": "Pear spinach coconut",
+      "de": "Birne · Babyspinat · Gurke · leicht",
+      "es": "Pera · Espinaca tierna · Pepino · ligero",
+      "fr": "Poire · Pousses d’épinards · Concombre · léger",
+      "it": "Pera · Spinacino · Cetriolo · leggero",
+      "pt-BR": "Pera · Espinafre · Pepino · leve",
+      "nl": "Frisse smoothie met peer, spinazie en kokos",
+      "ja": "すっきり洋梨・ほうれん草・ココナッツスムージー",
+      "ko": "배·시금치·코코넛 산뜻한 스무디",
+      "sv": "Lätt smoothie med päron, spenat och kokos",
+      "da": "Let smoothie med pære, spinat og kokos",
+      "nb": "Lett smoothie med pære, spinat og kokos",
+      "fi": "Raikas smoothie — päärynä, pinaatti, kookos"
+    },
+    "items": [
+      {
+        "ingredient": "pear",
+        "amount": 155
+      },
+      {
+        "ingredient": "spinach",
+        "amount": 35
+      },
+      {
+        "ingredient": "cucumber",
+        "amount": 60
+      },
+      {
+        "ingredient": "coconut",
+        "amount": 125
+      }
+    ],
+    "tone": "91AA5B",
+    "season": "autumn",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 370,
+    "picture": "result-pear-05"
+  },
+  {
+    "id": "pear-06",
+    "names": {
+      "en": "Pear lime and apple",
+      "de": "Birne · Apfel · leicht",
+      "es": "Pera · Manzana · ligero",
+      "fr": "Poire · Pomme · léger",
+      "it": "Pera · Mela · leggero",
+      "pt-BR": "Pera · Maçã · leve",
+      "nl": "Frisse smoothie met peer, appel en limoen",
+      "ja": "すっきり洋梨・りんご・ライムスムージー",
+      "ko": "배·사과·라임 산뜻한 스무디",
+      "sv": "Lätt smoothie med päron, äpple och lime",
+      "da": "Let smoothie med pære, æble og lime",
+      "nb": "Lett smoothie med pære, eple og lime",
+      "fi": "Raikas smoothie — päärynä, omena, lime"
+    },
+    "items": [
+      {
+        "ingredient": "pear",
+        "amount": 145
+      },
+      {
+        "ingredient": "apple",
+        "amount": 95
+      },
+      {
+        "ingredient": "lime",
+        "amount": 9
+      },
+      {
+        "ingredient": "water",
+        "amount": 145
+      }
+    ],
+    "tone": "91AA5B",
+    "season": "autumn",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 385,
+    "picture": "result-pear-06"
+  },
+  {
+    "id": "pear-07",
+    "names": {
+      "en": "Pear peanut banana",
+      "de": "Birne · Banane · Erdnussmus · dickflüssig",
+      "es": "Pera · Plátano · Crema de cacahuete · espeso",
+      "fr": "Poire · Banane · Purée de cacahuètes · épais",
+      "it": "Pera · Banana · Burro di arachidi · denso",
+      "pt-BR": "Pera · Banana · Pasta de amendoim · consistente",
+      "nl": "Dikke smoothie met peer, banaan en pindakaas",
+      "ja": "濃厚洋梨・バナナ・ピーナッツバタースムージー",
+      "ko": "배·바나나·땅콩버터 진한 스무디",
+      "sv": "Tjock smoothie med päron, banan och jordnötssmör",
+      "da": "Tyk smoothie med pære, banan og jordnøddesmør",
+      "nb": "Tykk smoothie med pære, banan og peanøttsmør",
+      "fi": "Paksu smoothie — päärynä, banaani, maapähkinävoi"
+    },
+    "items": [
+      {
+        "ingredient": "pear",
+        "amount": 130
+      },
+      {
+        "ingredient": "banana",
+        "amount": 95
+      },
+      {
+        "ingredient": "peanut",
+        "amount": 15
+      },
+      {
+        "ingredient": "milk",
+        "amount": 105
+      }
+    ],
+    "tone": "91AA5B",
+    "season": "autumn",
+    "minutes": 5,
+    "texture": "thick",
+    "yieldML": 335,
+    "picture": "result-pear-07"
+  },
+  {
+    "id": "cherry-01",
+    "names": {
+      "en": "Cherry pear milkshake",
+      "de": "Entsteinte Kirschen · Birne · cremig",
+      "es": "Cerezas sin hueso · Pera · cremoso",
+      "fr": "Cerises dénoyautées · Poire · onctueux",
+      "it": "Ciliegie denocciolate · Pera · cremoso",
+      "pt-BR": "Cerejas sem caroço · Pera · cremoso",
+      "nl": "Romige smoothie met kers, peer en melk",
+      "ja": "クリーミーさくらんぼ・洋梨・牛乳スムージー",
+      "ko": "체리·배·우유 부드러운 스무디",
+      "sv": "Krämig smoothie med körsbär, päron och mjölk",
+      "da": "Cremet smoothie med kirsebær, pære og mælk",
+      "nb": "Kremet smoothie med kirsebær, pære og melk",
+      "fi": "Kermainen smoothie — kirsikka, päärynä, maito"
+    },
+    "items": [
+      {
+        "ingredient": "cherry",
+        "amount": 125
+      },
+      {
+        "ingredient": "pear",
+        "amount": 110
+      },
+      {
+        "ingredient": "milk",
+        "amount": 135
+      }
+    ],
+    "tone": "B64C68",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 360,
+    "picture": "result-cherry-01"
+  },
+  {
+    "id": "cherry-02",
+    "names": {
+      "en": "Cherry lime cooler",
+      "de": "Entsteinte Kirschen · Apfel · leicht",
+      "es": "Cerezas sin hueso · Manzana · ligero",
+      "fr": "Cerises dénoyautées · Pomme · léger",
+      "it": "Ciliegie denocciolate · Mela · leggero",
+      "pt-BR": "Cerejas sem caroço · Maçã · leve",
+      "nl": "Frisse smoothie met kers en limoen",
+      "ja": "すっきりさくらんぼ・ライムスムージー",
+      "ko": "체리·라임 산뜻한 스무디",
+      "sv": "Lätt smoothie med körsbär och lime",
+      "da": "Let smoothie med kirsebær og lime",
+      "nb": "Lett smoothie med kirsebær og lime",
+      "fi": "Raikas smoothie — kirsikka, lime"
+    },
+    "items": [
+      {
+        "ingredient": "cherry",
+        "amount": 160
+      },
+      {
+        "ingredient": "apple",
+        "amount": 65
+      },
+      {
+        "ingredient": "lime",
+        "amount": 9
+      },
+      {
+        "ingredient": "water",
+        "amount": 135
+      }
+    ],
+    "tone": "B64C68",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 360,
+    "picture": "result-cherry-02"
+  },
+  {
+    "id": "cherry-03",
+    "names": {
+      "en": "Cherry almond oats",
+      "de": "Entsteinte Kirschen · Banane · Haferflocken · dickflüssig",
+      "es": "Cerezas sin hueso · Plátano · Copos de avena · espeso",
+      "fr": "Cerises dénoyautées · Banane · Flocons d’avoine · épais",
+      "it": "Ciliegie denocciolate · Banana · Fiocchi d’avena · denso",
+      "pt-BR": "Cerejas sem caroço · Banana · Aveia em flocos · consistente",
+      "nl": "Dikke smoothie met kers, haver en amandel",
+      "ja": "濃厚さくらんぼ・オーツ・アーモンドスムージー",
+      "ko": "체리·귀리·아몬드 진한 스무디",
+      "sv": "Tjock smoothie med körsbär, havre och mandel",
+      "da": "Tyk smoothie med kirsebær, havre og mandel",
+      "nb": "Tykk smoothie med kirsebær, havre og mandel",
+      "fi": "Paksu smoothie — kirsikka, kaura, manteli"
+    },
+    "items": [
+      {
+        "ingredient": "cherry",
+        "amount": 140
+      },
+      {
+        "ingredient": "banana",
+        "amount": 65
+      },
+      {
+        "ingredient": "oats",
+        "amount": 26
+      },
+      {
+        "ingredient": "almond",
+        "amount": 105
+      }
+    ],
+    "tone": "B64C68",
+    "season": "summer",
+    "minutes": 6,
+    "texture": "thick",
+    "yieldML": 330,
+    "picture": "result-cherry-03"
+  },
+  {
+    "id": "cherry-04",
+    "names": {
+      "en": "Cherry cocoa yogurt",
+      "de": "Entsteinte Kirschen · Banane · Ungesüßter Kakao · dickflüssig",
+      "es": "Cerezas sin hueso · Plátano · Cacao sin azúcar · espeso",
+      "fr": "Cerises dénoyautées · Banane · Cacao non sucré · épais",
+      "it": "Ciliegie denocciolate · Banana · Cacao amaro · denso",
+      "pt-BR": "Cerejas sem caroço · Banana · Cacau sem açúcar · consistente",
+      "nl": "Dikke smoothie met kers, yoghurt en cacao",
+      "ja": "濃厚さくらんぼ・ヨーグルト・ココアスムージー",
+      "ko": "체리·요거트·코코아 진한 스무디",
+      "sv": "Tjock smoothie med körsbär, yoghurt och kakao",
+      "da": "Tyk smoothie med kirsebær, yoghurt og kakao",
+      "nb": "Tykk smoothie med kirsebær, yoghurt og kakao",
+      "fi": "Paksu smoothie — kirsikka, jogurtti, kaakao"
+    },
+    "items": [
+      {
+        "ingredient": "cherry",
+        "amount": 135
+      },
+      {
+        "ingredient": "banana",
+        "amount": 70
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 95
+      },
+      {
+        "ingredient": "cocoa",
+        "amount": 7
+      },
+      {
+        "ingredient": "water",
+        "amount": 50
+      }
+    ],
+    "tone": "B64C68",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "thick",
+    "yieldML": 345,
+    "picture": "result-cherry-04"
+  },
+  {
+    "id": "cherry-05",
+    "names": {
+      "en": "Cherry orange ginger",
+      "de": "Entsteinte Kirschen · Orange · Frischer Ingwer · leicht",
+      "es": "Cerezas sin hueso · Naranja · Jengibre fresco · ligero",
+      "fr": "Cerises dénoyautées · Orange · Gingembre frais · léger",
+      "it": "Ciliegie denocciolate · Arancia · Zenzero fresco · leggero",
+      "pt-BR": "Cerejas sem caroço · Laranja · Gengibre fresco · leve",
+      "nl": "Frisse smoothie met kers, sinaasappel en gember",
+      "ja": "すっきりさくらんぼ・オレンジ・しょうがスムージー",
+      "ko": "체리·오렌지·생강 산뜻한 스무디",
+      "sv": "Lätt smoothie med körsbär, apelsin och ingefära",
+      "da": "Let smoothie med kirsebær, appelsin og ingefær",
+      "nb": "Lett smoothie med kirsebær, appelsin og ingefær",
+      "fi": "Raikas smoothie — kirsikka, appelsiini, inkivääri"
+    },
+    "items": [
+      {
+        "ingredient": "cherry",
+        "amount": 130
+      },
+      {
+        "ingredient": "orange",
+        "amount": 140
+      },
+      {
+        "ingredient": "ginger",
+        "amount": 3
+      },
+      {
+        "ingredient": "water",
+        "amount": 110
+      }
+    ],
+    "tone": "B64C68",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 375,
+    "picture": "result-cherry-05"
+  },
+  {
+    "id": "cherry-06",
+    "names": {
+      "en": "Cherry and peach yogurt",
+      "de": "Entsteinte Kirschen · Pfirsich · cremig",
+      "es": "Cerezas sin hueso · Melocotón · cremoso",
+      "fr": "Cerises dénoyautées · Pêche · onctueux",
+      "it": "Ciliegie denocciolate · Pesca · cremoso",
+      "pt-BR": "Cerejas sem caroço · Pêssego · cremoso",
+      "nl": "Romige smoothie met kers, perzik en yoghurt",
+      "ja": "クリーミーさくらんぼ・桃・ヨーグルトスムージー",
+      "ko": "체리·복숭아·요거트 부드러운 스무디",
+      "sv": "Krämig smoothie med körsbär, persika och yoghurt",
+      "da": "Cremet smoothie med kirsebær, fersken og yoghurt",
+      "nb": "Kremet smoothie med kirsebær, fersken og yoghurt",
+      "fi": "Kermainen smoothie — kirsikka, persikka, jogurtti"
+    },
+    "items": [
+      {
+        "ingredient": "cherry",
+        "amount": 125
+      },
+      {
+        "ingredient": "peach",
+        "amount": 115
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 90
+      },
+      {
+        "ingredient": "water",
+        "amount": 40
+      }
+    ],
+    "tone": "B64C68",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 365,
+    "picture": "result-cherry-06"
+  },
+  {
+    "id": "cherry-07",
+    "names": {
+      "en": "Cherry coconut whip",
+      "de": "Entsteinte Kirschen · Banane · dickflüssig",
+      "es": "Cerezas sin hueso · Plátano · espeso",
+      "fr": "Cerises dénoyautées · Banane · épais",
+      "it": "Ciliegie denocciolate · Banana · denso",
+      "pt-BR": "Cerejas sem caroço · Banana · consistente",
+      "nl": "Dikke smoothie met kers en kokos",
+      "ja": "濃厚さくらんぼ・ココナッツスムージー",
+      "ko": "체리·코코넛 진한 스무디",
+      "sv": "Tjock smoothie med körsbär och kokos",
+      "da": "Tyk smoothie med kirsebær og kokos",
+      "nb": "Tykk smoothie med kirsebær og kokos",
+      "fi": "Paksu smoothie — kirsikka, kookos"
+    },
+    "items": [
+      {
+        "ingredient": "cherry",
+        "amount": 150
+      },
+      {
+        "ingredient": "banana",
+        "amount": 105
+      },
+      {
+        "ingredient": "coconut",
+        "amount": 90
+      }
+    ],
+    "tone": "B64C68",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "thick",
+    "yieldML": 335,
+    "picture": "result-cherry-07"
+  },
+  {
+    "id": "carrot-01",
+    "names": {
+      "en": "Carrot mango cooler",
+      "de": "Karotte · Mango · Orange · leicht",
+      "es": "Zanahoria · Mango · Naranja · ligero",
+      "fr": "Carotte · Mangue · Orange · léger",
+      "it": "Carota · Mango · Arancia · leggero",
+      "pt-BR": "Cenoura · Manga · Laranja · leve",
+      "nl": "Frisse smoothie met wortel en mango",
+      "ja": "すっきりにんじん・マンゴースムージー",
+      "ko": "당근·망고 산뜻한 스무디",
+      "sv": "Lätt smoothie med morot och mango",
+      "da": "Let smoothie med gulerod og mango",
+      "nb": "Lett smoothie med gulrot og mango",
+      "fi": "Raikas smoothie — porkkana, mango"
+    },
+    "items": [
+      {
+        "ingredient": "carrot",
+        "amount": 75
+      },
+      {
+        "ingredient": "mango",
+        "amount": 120
+      },
+      {
+        "ingredient": "orange",
+        "amount": 80
+      },
+      {
+        "ingredient": "water",
+        "amount": 95
+      }
+    ],
+    "tone": "E88D24",
+    "season": "winter",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 365,
+    "picture": "result-carrot-01"
+  },
+  {
+    "id": "carrot-02",
+    "names": {
+      "en": "Orange coconut carrot",
+      "de": "Orange · Karotte · leicht",
+      "es": "Naranja · Zanahoria · ligero",
+      "fr": "Orange · Carotte · léger",
+      "it": "Arancia · Carota · leggero",
+      "pt-BR": "Laranja · Cenoura · leve",
+      "nl": "Frisse smoothie met sinaasappel, wortel en kokos",
+      "ja": "すっきりオレンジ・にんじん・ココナッツスムージー",
+      "ko": "오렌지·당근·코코넛 산뜻한 스무디",
+      "sv": "Lätt smoothie med apelsin, morot och kokos",
+      "da": "Let smoothie med appelsin, gulerod og kokos",
+      "nb": "Lett smoothie med appelsin, gulrot og kokos",
+      "fi": "Raikas smoothie — appelsiini, porkkana, kookos"
+    },
+    "items": [
+      {
+        "ingredient": "orange",
+        "amount": 140
+      },
+      {
+        "ingredient": "carrot",
+        "amount": 85
+      },
+      {
+        "ingredient": "coconut",
+        "amount": 140
+      }
+    ],
+    "tone": "E88D24",
+    "season": "winter",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 360,
+    "picture": "result-carrot-02"
+  },
+  {
+    "id": "carrot-03",
+    "names": {
+      "en": "Carrot apple ginger",
+      "de": "Karotte · Apfel · Frischer Ingwer · leicht",
+      "es": "Zanahoria · Manzana · Jengibre fresco · ligero",
+      "fr": "Carotte · Pomme · Gingembre frais · léger",
+      "it": "Carota · Mela · Zenzero fresco · leggero",
+      "pt-BR": "Cenoura · Maçã · Gengibre fresco · leve",
+      "nl": "Frisse smoothie met wortel, appel en gember",
+      "ja": "すっきりにんじん・りんご・しょうがスムージー",
+      "ko": "당근·사과·생강 산뜻한 스무디",
+      "sv": "Lätt smoothie med morot, äpple och ingefära",
+      "da": "Let smoothie med gulerod, æble og ingefær",
+      "nb": "Lett smoothie med gulrot, eple og ingefær",
+      "fi": "Raikas smoothie — porkkana, omena, inkivääri"
+    },
+    "items": [
+      {
+        "ingredient": "carrot",
+        "amount": 90
+      },
+      {
+        "ingredient": "apple",
+        "amount": 135
+      },
+      {
+        "ingredient": "ginger",
+        "amount": 4
+      },
+      {
+        "ingredient": "water",
+        "amount": 145
+      }
+    ],
+    "tone": "E88D24",
+    "season": "winter",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 365,
+    "picture": "result-carrot-03"
+  },
+  {
+    "id": "carrot-04",
+    "names": {
+      "en": "Orange banana cream",
+      "de": "Orange · Banane · Karotte · cremig",
+      "es": "Naranja · Plátano · Zanahoria · cremoso",
+      "fr": "Orange · Banane · Carotte · onctueux",
+      "it": "Arancia · Banana · Carota · cremoso",
+      "pt-BR": "Laranja · Banana · Cenoura · cremoso",
+      "nl": "Romige smoothie met sinaasappel en banaan",
+      "ja": "クリーミーオレンジ・バナナスムージー",
+      "ko": "오렌지·바나나 부드러운 스무디",
+      "sv": "Krämig smoothie med apelsin och banan",
+      "da": "Cremet smoothie med appelsin og banan",
+      "nb": "Kremet smoothie med appelsin og banan",
+      "fi": "Kermainen smoothie — appelsiini, banaani"
+    },
+    "items": [
+      {
+        "ingredient": "orange",
+        "amount": 145
+      },
+      {
+        "ingredient": "banana",
+        "amount": 100
+      },
+      {
+        "ingredient": "carrot",
+        "amount": 50
+      },
+      {
+        "ingredient": "coconut",
+        "amount": 65
+      }
+    ],
+    "tone": "E88D24",
+    "season": "winter",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 350,
+    "picture": "result-carrot-04"
+  },
+  {
+    "id": "carrot-05",
+    "names": {
+      "en": "Carrot cinnamon oat",
+      "de": "Karotte · Banane · Haferflocken · dickflüssig",
+      "es": "Zanahoria · Plátano · Copos de avena · espeso",
+      "fr": "Carotte · Banane · Flocons d’avoine · épais",
+      "it": "Carota · Banana · Fiocchi d’avena · denso",
+      "pt-BR": "Cenoura · Banana · Aveia em flocos · consistente",
+      "nl": "Dikke smoothie met wortel, haver en kaneel",
+      "ja": "濃厚にんじん・オーツ・シナモンスムージー",
+      "ko": "당근·귀리·계피 진한 스무디",
+      "sv": "Tjock smoothie med morot, havre och kanel",
+      "da": "Tyk smoothie med gulerod, havre og kanel",
+      "nb": "Tykk smoothie med gulrot, havre og kanel",
+      "fi": "Paksu smoothie — porkkana, kaura, kaneli"
+    },
+    "items": [
+      {
+        "ingredient": "carrot",
+        "amount": 70
+      },
+      {
+        "ingredient": "banana",
+        "amount": 105
+      },
+      {
+        "ingredient": "oats",
+        "amount": 25
+      },
+      {
+        "ingredient": "almond",
+        "amount": 150
+      },
+      {
+        "ingredient": "cinnamon",
+        "amount": 1
+      }
+    ],
+    "tone": "E88D24",
+    "season": "winter",
+    "minutes": 6,
+    "texture": "thick",
+    "yieldML": 350,
+    "picture": "result-carrot-05"
+  },
+  {
+    "id": "carrot-06",
+    "names": {
+      "en": "Carrot peach yogurt",
+      "de": "Karotte · Pfirsich · cremig",
+      "es": "Zanahoria · Melocotón · cremoso",
+      "fr": "Carotte · Pêche · onctueux",
+      "it": "Carota · Pesca · cremoso",
+      "pt-BR": "Cenoura · Pêssego · cremoso",
+      "nl": "Romige smoothie met wortel, perzik en yoghurt",
+      "ja": "クリーミーにんじん・桃・ヨーグルトスムージー",
+      "ko": "당근·복숭아·요거트 부드러운 스무디",
+      "sv": "Krämig smoothie med morot, persika och yoghurt",
+      "da": "Cremet smoothie med gulerod, fersken og yoghurt",
+      "nb": "Kremet smoothie med gulrot, fersken og yoghurt",
+      "fi": "Kermainen smoothie — porkkana, persikka, jogurtti"
+    },
+    "items": [
+      {
+        "ingredient": "carrot",
+        "amount": 70
+      },
+      {
+        "ingredient": "peach",
+        "amount": 155
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 90
+      },
+      {
+        "ingredient": "water",
+        "amount": 55
+      }
+    ],
+    "tone": "E88D24",
+    "season": "winter",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 365,
+    "picture": "result-carrot-06"
+  },
+  {
+    "id": "carrot-07",
+    "names": {
+      "en": "Carrot pineapple lime",
+      "de": "Karotte · Ananas · leicht",
+      "es": "Zanahoria · Piña · ligero",
+      "fr": "Carotte · Ananas · léger",
+      "it": "Carota · Ananas · leggero",
+      "pt-BR": "Cenoura · Abacaxi · leve",
+      "nl": "Frisse smoothie met wortel, ananas en limoen",
+      "ja": "すっきりにんじん・パイナップル・ライムスムージー",
+      "ko": "당근·파인애플·라임 산뜻한 스무디",
+      "sv": "Lätt smoothie med morot, ananas och lime",
+      "da": "Let smoothie med gulerod, ananas og lime",
+      "nb": "Lett smoothie med gulrot, ananas og lime",
+      "fi": "Raikas smoothie — porkkana, ananas, lime"
+    },
+    "items": [
+      {
+        "ingredient": "carrot",
+        "amount": 75
+      },
+      {
+        "ingredient": "pineapple",
+        "amount": 145
+      },
+      {
+        "ingredient": "lime",
+        "amount": 8
+      },
+      {
+        "ingredient": "water",
+        "amount": 140
+      }
+    ],
+    "tone": "E88D24",
+    "season": "winter",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 360,
+    "picture": "result-carrot-07"
+  },
+  {
+    "id": "peach-01",
+    "names": {
+      "en": "Peach ginger cooler",
+      "de": "Pfirsich · Orange · Frischer Ingwer · leicht",
+      "es": "Melocotón · Naranja · Jengibre fresco · ligero",
+      "fr": "Pêche · Orange · Gingembre frais · léger",
+      "it": "Pesca · Arancia · Zenzero fresco · leggero",
+      "pt-BR": "Pêssego · Laranja · Gengibre fresco · leve",
+      "nl": "Frisse smoothie met perzik en gember",
+      "ja": "すっきり桃・しょうがスムージー",
+      "ko": "복숭아·생강 산뜻한 스무디",
+      "sv": "Lätt smoothie med persika och ingefära",
+      "da": "Let smoothie med fersken og ingefær",
+      "nb": "Lett smoothie med fersken og ingefær",
+      "fi": "Raikas smoothie — persikka, inkivääri"
+    },
+    "items": [
+      {
+        "ingredient": "peach",
+        "amount": 175
+      },
+      {
+        "ingredient": "orange",
+        "amount": 75
+      },
+      {
+        "ingredient": "ginger",
+        "amount": 3
+      },
+      {
+        "ingredient": "water",
+        "amount": 130
+      }
+    ],
+    "tone": "EAA080",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 375,
+    "picture": "result-peach-01"
+  },
+  {
+    "id": "peach-02",
+    "names": {
+      "en": "Peach almond oats",
+      "de": "Pfirsich · Banane · Haferflocken · dickflüssig",
+      "es": "Melocotón · Plátano · Copos de avena · espeso",
+      "fr": "Pêche · Banane · Flocons d’avoine · épais",
+      "it": "Pesca · Banana · Fiocchi d’avena · denso",
+      "pt-BR": "Pêssego · Banana · Aveia em flocos · consistente",
+      "nl": "Dikke smoothie met perzik, haver en amandel",
+      "ja": "濃厚桃・オーツ・アーモンドスムージー",
+      "ko": "복숭아·귀리·아몬드 진한 스무디",
+      "sv": "Tjock smoothie med persika, havre och mandel",
+      "da": "Tyk smoothie med fersken, havre og mandel",
+      "nb": "Tykk smoothie med fersken, havre og mandel",
+      "fi": "Paksu smoothie — persikka, kaura, manteli"
+    },
+    "items": [
+      {
+        "ingredient": "peach",
+        "amount": 150
+      },
+      {
+        "ingredient": "banana",
+        "amount": 65
+      },
+      {
+        "ingredient": "oats",
+        "amount": 25
+      },
+      {
+        "ingredient": "almond",
+        "amount": 120
+      }
+    ],
+    "tone": "EAA080",
+    "season": "summer",
+    "minutes": 6,
+    "texture": "thick",
+    "yieldML": 350,
+    "picture": "result-peach-02"
+  },
+  {
+    "id": "peach-03",
+    "names": {
+      "en": "Peach banana silk",
+      "de": "Pfirsich · Banane · cremig",
+      "es": "Melocotón · Plátano · cremoso",
+      "fr": "Pêche · Banane · onctueux",
+      "it": "Pesca · Banana · cremoso",
+      "pt-BR": "Pêssego · Banana · cremoso",
+      "nl": "Romige smoothie met perzik en banaan",
+      "ja": "クリーミー桃・バナナスムージー",
+      "ko": "복숭아·바나나 부드러운 스무디",
+      "sv": "Krämig smoothie med persika och banan",
+      "da": "Cremet smoothie med fersken og banan",
+      "nb": "Kremet smoothie med fersken og banan",
+      "fi": "Kermainen smoothie — persikka, banaani"
+    },
+    "items": [
+      {
+        "ingredient": "peach",
+        "amount": 150
+      },
+      {
+        "ingredient": "banana",
+        "amount": 90
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 85
+      },
+      {
+        "ingredient": "water",
+        "amount": 50
+      }
+    ],
+    "tone": "EAA080",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 365,
+    "picture": "result-peach-03"
+  },
+  {
+    "id": "peach-04",
+    "names": {
+      "en": "Peach pear cooler",
+      "de": "Pfirsich · Birne · leicht",
+      "es": "Melocotón · Pera · ligero",
+      "fr": "Pêche · Poire · léger",
+      "it": "Pesca · Pera · leggero",
+      "pt-BR": "Pêssego · Pera · leve",
+      "nl": "Frisse smoothie met perzik en peer",
+      "ja": "すっきり桃・洋梨スムージー",
+      "ko": "복숭아·배 산뜻한 스무디",
+      "sv": "Lätt smoothie med persika och päron",
+      "da": "Let smoothie med fersken og pære",
+      "nb": "Lett smoothie med fersken og pære",
+      "fi": "Raikas smoothie — persikka, päärynä"
+    },
+    "items": [
+      {
+        "ingredient": "peach",
+        "amount": 155
+      },
+      {
+        "ingredient": "pear",
+        "amount": 105
+      },
+      {
+        "ingredient": "lime",
+        "amount": 7
+      },
+      {
+        "ingredient": "water",
+        "amount": 115
+      }
+    ],
+    "tone": "EAA080",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 375,
+    "picture": "result-peach-04"
+  },
+  {
+    "id": "peach-05",
+    "names": {
+      "en": "Peach coconut lassi",
+      "de": "Pfirsich · cremig",
+      "es": "Melocotón · cremoso",
+      "fr": "Pêche · onctueux",
+      "it": "Pesca · cremoso",
+      "pt-BR": "Pêssego · cremoso",
+      "nl": "Romige smoothie met perzik, yoghurt en kokos",
+      "ja": "クリーミー桃・ヨーグルト・ココナッツスムージー",
+      "ko": "복숭아·요거트·코코넛 부드러운 스무디",
+      "sv": "Krämig smoothie med persika, yoghurt och kokos",
+      "da": "Cremet smoothie med fersken, yoghurt og kokos",
+      "nb": "Kremet smoothie med fersken, yoghurt og kokos",
+      "fi": "Kermainen smoothie — persikka, jogurtti, kookos"
+    },
+    "items": [
+      {
+        "ingredient": "peach",
+        "amount": 170
+      },
+      {
+        "ingredient": "yogurt",
+        "amount": 95
+      },
+      {
+        "ingredient": "coconut",
+        "amount": 105
+      }
+    ],
+    "tone": "EAA080",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "creamy",
+    "yieldML": 365,
+    "picture": "result-peach-05"
+  },
+  {
+    "id": "peach-06",
+    "names": {
+      "en": "Peach apple cinnamon oats",
+      "de": "Pfirsich · Apfel · Haferflocken · dickflüssig",
+      "es": "Melocotón · Manzana · Copos de avena · espeso",
+      "fr": "Pêche · Pomme · Flocons d’avoine · épais",
+      "it": "Pesca · Mela · Fiocchi d’avena · denso",
+      "pt-BR": "Pêssego · Maçã · Aveia em flocos · consistente",
+      "nl": "Dikke smoothie met perzik, appel, haver en kaneel",
+      "ja": "濃厚桃・りんご・オーツ・シナモンスムージー",
+      "ko": "복숭아·사과·귀리·계피 진한 스무디",
+      "sv": "Tjock smoothie med persika, äpple, havre och kanel",
+      "da": "Tyk smoothie med fersken, æble, havre og kanel",
+      "nb": "Tykk smoothie med fersken, eple, havre og kanel",
+      "fi": "Paksu smoothie — persikka, omena, kaura, kaneli"
+    },
+    "items": [
+      {
+        "ingredient": "peach",
+        "amount": 145
+      },
+      {
+        "ingredient": "apple",
+        "amount": 90
+      },
+      {
+        "ingredient": "oats",
+        "amount": 24
+      },
+      {
+        "ingredient": "almond",
+        "amount": 105
+      },
+      {
+        "ingredient": "cinnamon",
+        "amount": 1
+      }
+    ],
+    "tone": "EAA080",
+    "season": "summer",
+    "minutes": 6,
+    "texture": "thick",
+    "yieldML": 355,
+    "picture": "result-peach-06"
+  },
+  {
+    "id": "peach-07",
+    "names": {
+      "en": "Peach cucumber lime",
+      "de": "Pfirsich · Gurke · leicht",
+      "es": "Melocotón · Pepino · ligero",
+      "fr": "Pêche · Concombre · léger",
+      "it": "Pesca · Cetriolo · leggero",
+      "pt-BR": "Pêssego · Pepino · leve",
+      "nl": "Frisse smoothie met perzik, komkommer en limoen",
+      "ja": "すっきり桃・きゅうり・ライムスムージー",
+      "ko": "복숭아·오이·라임 산뜻한 스무디",
+      "sv": "Lätt smoothie med persika, gurka och lime",
+      "da": "Let smoothie med fersken, agurk og lime",
+      "nb": "Lett smoothie med fersken, agurk og lime",
+      "fi": "Raikas smoothie — persikka, kurkku, lime"
+    },
+    "items": [
+      {
+        "ingredient": "peach",
+        "amount": 155
+      },
+      {
+        "ingredient": "cucumber",
+        "amount": 105
+      },
+      {
+        "ingredient": "lime",
+        "amount": 8
+      },
+      {
+        "ingredient": "water",
+        "amount": 105
+      }
+    ],
+    "tone": "EAA080",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 365,
+    "picture": "result-peach-07"
+  },
+  {
+    "id": "peach-08",
+    "names": {
+      "en": "Peach orange carrot mist",
+      "de": "Pfirsich · Orange · Karotte · leicht",
+      "es": "Melocotón · Naranja · Zanahoria · ligero",
+      "fr": "Pêche · Orange · Carotte · léger",
+      "it": "Pesca · Arancia · Carota · leggero",
+      "pt-BR": "Pêssego · Laranja · Cenoura · leve",
+      "nl": "Frisse smoothie met perzik, sinaasappel en wortel",
+      "ja": "すっきり桃・オレンジ・にんじんスムージー",
+      "ko": "복숭아·오렌지·당근 산뜻한 스무디",
+      "sv": "Lätt smoothie med persika, apelsin och morot",
+      "da": "Let smoothie med fersken, appelsin og gulerod",
+      "nb": "Lett smoothie med fersken, appelsin og gulrot",
+      "fi": "Raikas smoothie — persikka, appelsiini, porkkana"
+    },
+    "items": [
+      {
+        "ingredient": "peach",
+        "amount": 145
+      },
+      {
+        "ingredient": "orange",
+        "amount": 115
+      },
+      {
+        "ingredient": "carrot",
+        "amount": 45
+      },
+      {
+        "ingredient": "water",
+        "amount": 80
+      }
+    ],
+    "tone": "EAA080",
+    "season": "summer",
+    "minutes": 5,
+    "texture": "light",
+    "yieldML": 375,
+    "picture": "result-peach-08"
+  }
+]

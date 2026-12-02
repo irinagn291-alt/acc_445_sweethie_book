@@ -1,0 +1,323 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "84C4C484-3477-4412-9C6D-5CB7577CA0B2.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "intro-opens-working-recipe_0_6063FE7D-B227-4023-BFCD-6B277A254B06.png",
+        "timestamp" : 1796166143.058
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "4550ED4E-D8B4-45E1-BB09-D94CDDC2C52E.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "intro-glass_0_AAA0054E-AE93-4CAA-8383-77FD83718E20.png",
+        "timestamp" : 1796166138.644
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "E608E159-8E18-4C9E-84C2-4BE4248C368B.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "intro-swirl_0_6C40227B-3B5F-4E57-A9E2-E4F8A99F0A8D.png",
+        "timestamp" : 1796166134.463
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "8919A5F7-7293-437F-B9BA-BED890C4E479.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "intro-fruit_0_BD0B42F0-E40B-4B0B-A6C9-198211E32FF1.png",
+        "timestamp" : 1796166132.631
+      }
+    ],
+    "testIdentifier" : "QaK7/testIntroCarouselAndSkip()",
+    "testIdentifierURL" : "test://com.apple.xcode/SmoothieBook/OrchardChecks/QaK7/testIntroCarouselAndSkip"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "EC9502F2-5510-42F1-9580-1ABC27DE03CC.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "adaptive-landscape_0_86FE293B-DDBB-4D59-AFD7-C5FCFDD77BF9.png",
+        "timestamp" : 1796166168.394
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "6EEC38A7-8CB7-4DE3-8D82-079653F59EDF.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "accessibility-large-text_0_0630081F-4CBD-4E8F-9304-2203D7DA589F.png",
+        "timestamp" : 1796166167.176
+      }
+    ],
+    "testIdentifier" : "QaK7/testLandscapeAndLargeText()",
+    "testIdentifierURL" : "test://com.apple.xcode/SmoothieBook/OrchardChecks/QaK7/testLandscapeAndLargeText"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "920A96A6-C761-45DE-95C8-4CBF24EB02B2.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "locale-it_0_91950FE1-8E9E-4CB5-A2C4-FE3BD19BA866.png",
+        "timestamp" : 1796166206.301
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "BC05E8E1-0949-4ABA-9C43-FC9E473168E2.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "locale-es_0_581B68B5-0F23-4A46-AB76-9A56D8EA58F8.png",
+        "timestamp" : 1796166199.027
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "31AADEC3-EF7B-474A-8C89-1E1E4E49EA8B.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "locale-fr_0_113487A3-0406-48EB-896A-F5EDEDD4E952.png",
+        "timestamp" : 1796166191.814
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "48D81ACB-9CCE-4BAB-B653-3A16D5236BA8.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "locale-pt-BR_0_2A22EC70-83D4-48CA-976A-DDFEB28B37AC.png",
+        "timestamp" : 1796166184.419
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "4A020B5B-1D24-4D06-B145-745465E92F7A.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "locale-de_0_16BE8D11-E127-44AE-A614-45122A9A77F2.png",
+        "timestamp" : 1796166176.078
+      }
+    ],
+    "testIdentifier" : "QaK7/testLocalizedLaunches()",
+    "testIdentifierURL" : "test://com.apple.xcode/SmoothieBook/OrchardChecks/QaK7/testLocalizedLaunches"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "9A8AD6DB-0A39-4A4C-B83F-E34E0575B318.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "09-widget-large-lock_0_72CADD4E-FC0B-474C-BB48-E3511CE3FF98.png",
+        "timestamp" : 1796166262.514
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "D4E6A70A-F5AD-4DE8-AEC5-63824DF28A10.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "08-widget-previews_0_A49DCB92-C630-43EB-B8EA-12C59D78FD0E.png",
+        "timestamp" : 1796166261.332
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "276008A5-5D3D-4730-BC9D-E8646A4E1CC6.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "07-preferences_0_FAE94D5F-E286-432E-A955-877A11CE6D39.png",
+        "timestamp" : 1796166256.751
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "D39B824D-874D-41A1-987F-8BA750B24CCE.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "06-favorites_0_FECDB7A5-E565-4792-9CB5-7744B701FF23.png",
+        "timestamp" : 1796166243.944
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "FBFC0C98-EDAE-4907-97EE-2804AF8E1873.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "05-fridge_0_0B6DBACD-06F5-4EF3-84B1-053211631350.png",
+        "timestamp" : 1796166240.674
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "A4C6047E-5E7C-4965-AFC2-0DF243BB08BE.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "04-shopping_0_B8073E09-1A39-4E36-A0FC-3755C4D8CF16.png",
+        "timestamp" : 1796166234.868
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "39C0BC73-6238-40CA-B306-63B76A00E8EE.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "03-plan_0_7723546A-7A61-4919-BB97-0CB5F3DA5B3A.png",
+        "timestamp" : 1796166231.13
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "321046FC-8D8D-4ED1-ACD6-1F5965886C3F.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "02-recipe-detail_0_52B9E732-C83E-421D-BFEF-484BCBDBD48F.png",
+        "timestamp" : 1796166219.06
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "12DCD301-DC0B-47F9-AE8D-9B7CB76998E9.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "01-recipes_0_063DDE19-F9CD-4BCF-ADDE-F74E2961B197.png",
+        "timestamp" : 1796166212.328
+      }
+    ],
+    "testIdentifier" : "QaK7/testMainJourneyAndRelaunch()",
+    "testIdentifierURL" : "test://com.apple.xcode/SmoothieBook/OrchardChecks/QaK7/testMainJourneyAndRelaunch"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "76905009-9B9C-4743-8A94-3C1F74A23DE5.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "bar-journal_0_65AAD607-55C4-4432-9EB2-3471EC4DF43D.png",
+        "timestamp" : 1796166304.796
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "E5AD220D-74B1-44D5-ACE2-063440EB71C5.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "bar-comparison_0_A5B78A9C-F808-4381-9926-C7EE011769A4.png",
+        "timestamp" : 1796166296.311
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "9BAAA8AD-62EA-4E02-853B-925D74957B68.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "bar-750_0_4778204B-3E0D-4BE9-8155-88655B61032C.png",
+        "timestamp" : 1796166288.062
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "DD36A35D-095F-49E1-BDC3-F2D5B144F034.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "bar-250_0_1453272A-0CB7-42E6-A29B-ED94209B076A.png",
+        "timestamp" : 1796166287.303
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "F040596F-2265-4CD2-AD12-D398633256F1.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "bar-pantry_0_BD386BC7-C731-4536-B69D-A08E9D7B10CD.png",
+        "timestamp" : 1796166282.347
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "A669EDF0-44D6-4ED4-9387-A7588DDA5B64.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "bar-entry_0_FCC24B35-E8C2-4D31-B1B7-D4862ADECCED.png",
+        "timestamp" : 1796166268.639
+      }
+    ],
+    "testIdentifier" : "QaK7/testPantryBlendAtTwoVolumesAndJournal()",
+    "testIdentifierURL" : "test://com.apple.xcode/SmoothieBook/OrchardChecks/QaK7/testPantryBlendAtTwoVolumesAndJournal"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "77D6564F-F634-4042-B64D-FC5E623D9E0F.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "permissions-notifications-denied_0_1ACF0CF6-C013-48E6-AD8B-7BDBD3F72939.png",
+        "timestamp" : 1796166326.728
+      }
+    ],
+    "testIdentifier" : "QaK7/testPermissionsDeniedAndOfflineUse()",
+    "testIdentifierURL" : "test://com.apple.xcode/SmoothieBook/OrchardChecks/QaK7/testPermissionsDeniedAndOfflineUse"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "EA7D632B-C015-4C57-8746-5875EA08BEA6.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "installed-home-widget_0_77DAB438-053D-4661-95A2-FF82D7AAC2DC.png",
+        "timestamp" : 1796166494.666
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "BAD7F571-883F-41B4-87A7-B79A99244CAD.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "widget-gallery-preview_0_230906C1-1175-45B4-A152-46C178A66CD4.png",
+        "timestamp" : 1796166488.983
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "DE2A6F0A-FAC5-4D86-B922-DFEA256CBF7C.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "widget-context-menu_0_3732EC38-E546-4594-AB95-DB2C8505E044.png",
+        "timestamp" : 1796166415.567
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "520ADB07-9DEC-415C-8BDF-CB83F09BE6AC",
+        "deviceName" : "GF isolated manual-qa 9e5433a51c2948859e08b241a423255b iPhone 18 Pro",
+        "exportedFileName" : "F8DB97CB-9277-4AE1-B7B9-2768E31D2A81.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "widget-context-accessibility_0_495BF208-728E-4085-8ECF-F21566D3A9A6.txt",
+        "timestamp" : 1796166415.434
+      }
+    ],
+    "testIdentifier" : "QaK7/testWidgetsInHomeGallery()",
+    "testIdentifierURL" : "test://com.apple.xcode/SmoothieBook/OrchardChecks/QaK7/testWidgetsInHomeGallery"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5E34BEFE-FD5A-4AB8-AC04-0A27D227F748",
+        "deviceName" : "GF isolated manual-qa 699fdd8626704132a834425ad71eae71 iPhone 18 Pro",
+        "exportedFileName" : "C48FF404-D453-4309-A5CA-273433B52DF1.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "sweethie-journal_0_66D864D5-4E27-4A5F-8C19-5F8D5738C19A.png",
+        "timestamp" : 1796161985.506
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5E34BEFE-FD5A-4AB8-AC04-0A27D227F748",
+        "deviceName" : "GF isolated manual-qa 699fdd8626704132a834425ad71eae71 iPhone 18 Pro",
+        "exportedFileName" : "F1E5263C-259B-4286-8491-33F2E3269895.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "sweethie-swapped-amounts_0_F56B9985-09B4-4183-BC33-7111AAD20E12.png",
+        "timestamp" : 1796161975.527
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5E34BEFE-FD5A-4AB8-AC04-0A27D227F748",
+        "deviceName" : "GF isolated manual-qa 699fdd8626704132a834425ad71eae71 iPhone 18 Pro",
+        "exportedFileName" : "16C3D104-631A-4A19-B24B-E5F3519C09DC.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "sweethie-comparison_0_636BC442-7700-47CA-B64B-D58171C51126.png",
+        "timestamp" : 1796161972.539
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5E34BEFE-FD5A-4AB8-AC04-0A27D227F748",
+        "deviceName" : "GF isolated manual-qa 699fdd8626704132a834425ad71eae71 iPhone 18 Pro",
+        "exportedFileName" : "DE25B9EF-2D18-4011-97AC-EFA8A5F7E35B.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "sweethie-250ml_0_BE0DA65A-F64C-4657-9B2E-05FA417F4F74.png",
+        "timestamp" : 1796161963.593
+      }
+    ],
+    "testIdentifier" : "QaK7/testPantryBlendAtTwoVolumesAndJournal()",
+    "testIdentifierURL" : "test://com.apple.xcode/SmoothieBook/OrchardChecks/QaK7/testPantryBlendAtTwoVolumesAndJournal"
+  }
+]

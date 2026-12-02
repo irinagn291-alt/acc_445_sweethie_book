@@ -1,0 +1,8 @@
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to boot device in current state: Booted
+Monitoring boot status for GF isolated manual-qa 9f8f842841cb4886942c7c27225716a1 iPhone 18 Pro (41C7E320-4DDE-4D66-A4CF-4195E8830F97).
+Device already booted, nothing to do.
+
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4811770F-5E7C-438D-ADEB-2862EB8FC6AA (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/QA/iPhone-sweethie-quality-final.png

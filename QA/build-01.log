@@ -1,0 +1,957 @@
+2026-11-15 12:29:04.024 xcodebuild[32007:6150148]  DVTFilePathFSEvents: Failed to start fs event stream.
+2026-11-15 12:29:04.039 xcodebuild[32007:6150148]  DVTFilePathFSEvents: Failed to start fs event stream.
+2026-11-15 12:29:06.492 xcodebuild[32007:6150102] [MT] DVTDeveloperPaths: Failed to get length of DARWIN_USER_CACHE_DIR from confstr(3), error = Error Domain=NSPOSIXErrorDomain Code=5 "Input/output error". Using NSCachesDirectory instead.
+2026-11-15 12:29:11.026 xcodebuild[32007:6150149] CoreSimulatorService connection became invalid.  Simulator services will no longer be available.
+2026-11-15 12:29:11.031 xcodebuild[32007:6152792] Logging connecton invalid: <OS_xpc_error: <dictionary: 0x1eacd6600> { count = 1, transaction: 0, voucher = 0x0, contents =
+	"XPCErrorDescription" => <string: 0x1eacd6740> { string cache = 0x0, length = 18, contents = "Connection invalid" }
+}>
+2026-11-15 12:29:11.034 xcodebuild[32007:6152792] Error opening log file (./Library/Logs/CoreSimulator/CoreSimulator.com.apple.dt.xcodebuild.log): Operation not permitted
+[-[SimServiceContext sendRequest:]:2131] ERROR : Unable to deliver request ({
+    "developer_dir" = "/Applications/Xcode.app/Contents/Developer";
+    request = "set_developer_dir";
+}) because we are not connected to CoreSimulatorService.
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project SmoothieBook.xcodeproj -scheme SmoothieBook -configuration Debug -sdk iphonesimulator -destination "generic/platform=iOS Simulator" -derivedDataPath Artifacts/DerivedData -resultBundlePath QA/Build-01.xcresult CODE_SIGNING_ALLOWED=NO build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    SDKROOT = iphonesimulator27.2
+
+2026-11-15 12:29:12.377 xcodebuild[32007:6150102] [MT] DVTAssertions: Warning in DVTFrameworks/DVTFoundation/FileTypes/DVTFileDataTypeDetection.m:80
+Details:  detectedTypeIdentifier (com.apple.binary-property-list) does not conform to matchedTypeIdentifier in MagicFileDataTypeDetector extenson com.apple.property-list. When both are specified, this conformance is required unless overridden by setting allowNonInheritance. extension.identifier:Xcode.MagicFileDataTypeDetector.BinaryPlist
+Object:   <DVTFileDataTypeDetectionMagicCache: 0x756fdb6940>
+Method:   -initWithExtension:
+Thread:   <_NSMainThread: 0x100b693f0>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-11-15 12:29:12.377 xcodebuild[32007:6150102] [MT] DVTAssertions: Warning in DVTFrameworks/DVTFoundation/FileTypes/DVTFileDataTypeDetection.m:80
+Details:  detectedTypeIdentifier (com.apple.xml-property-list) does not conform to matchedTypeIdentifier in MagicFileDataTypeDetector extenson com.apple.property-list. When both are specified, this conformance is required unless overridden by setting allowNonInheritance. extension.identifier:Xcode.MagicFileDataTypeDetector.XMLPlist
+Object:   <DVTFileDataTypeDetectionMagicCache: 0x7570302ca0>
+Method:   -initWithExtension:
+Thread:   <_NSMainThread: 0x100b693f0>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+[-[SimServiceContext initWithDeveloperDir:connectionType:error:]:504] WARN  : Unable to discover any Simulator runtimes. Developer Directory is /Applications/Xcode.app/Contents/Developer.
+[-[SimDiskImageManager init]:226] ERROR : Could not kickstart simdiskimaged; SimDiskImageManager services will not be available: Error Domain=NSPOSIXErrorDomain Code=53 "Software caused connection abort" UserInfo={NSLocalizedDescription=Error returned in reply from CoreSimulatorService: Connection invalid}
+[-[SimDiskImageManager _onQueue_checkConnection:]:290] ERROR : simdiskimaged returned error (invalid), marking disconnected.
+[-[SimDiskImageManager _onQueue_checkConnection:]:290] ERROR : simdiskimaged returned error (invalid), marking disconnected.
+[-[SimServiceContext initWithDeveloperDir:connectionType:error:]_block_invoke:561] ERROR : Could not get list of trusted mount directories: Error Domain=com.apple.CoreSimulator.SimError Code=410 "The service used to manage runtime disk images (simdiskimaged) crashed or is not responding" UserInfo={NSLocalizedDescription=The service used to manage runtime disk images (simdiskimaged) crashed or is not responding}
+2026-11-15 12:29:12.498 xcodebuild[32007:6150148] Error Domain=NSPOSIXErrorDomain Code=61 "Connection refused" UserInfo={NSLocalizedDescription=CoreSimulatorService connection became invalid.  Simulator services will no longer be available.}
+[-[SimServiceContext sendRequest:reply:error:]:2152] ERROR : Unable to deliver request ({
+    request = "notification_subscription";
+    "set_path" = "./Library/Developer/CoreSimulator/Devices";
+}) because we are not connected to CoreSimulatorService.
+2026-11-15 12:29:12.502 xcodebuild[32007:6152792] Error Domain=NSPOSIXErrorDomain Code=61 "Connection refused" UserInfo={NSLocalizedDescription=CoreSimulatorService connection became invalid.  Simulator services will no longer be available.}
+[-[SimServiceContext sendRequest:reply:error:]:2152] ERROR : Unable to deliver request ({
+    request = "notification_subscription";
+    "set_path" = "./Library/Developer/CoreSimulator/Devices";
+}) because we are not connected to CoreSimulatorService.
+2026-11-15 12:29:12.502 xcodebuild[32007:6150148]  IDESimulatorAvailability: startObservingSimulatorUpdates() FAILED to register SimDeviceSet observer
+2026-11-15 12:29:12.502 xcodebuild[32007:6152792]  iOSSimulator: [SimServiceContext defaultDeviceSetWithError:] returned nil (Error Domain=NSPOSIXErrorDomain Code=61 "Connection refused" UserInfo={NSLocalizedFailureReason=Failed to subscribe to notifications from CoreSimulatorService., NSLocalizedDescription=Failed to initialize simulator device set., NSUnderlyingError=0x7570328510 {Error Domain=NSPOSIXErrorDomain Code=61 "Connection refused" UserInfo={NSLocalizedDescription=CoreSimulatorService connection became invalid.  Simulator services will no longer be available.}}}). Simulator device support disabled.
+2026-11-15 12:29:13.766 xcodebuild[32007:6153571]  DVTProvisioningProfileManager: Failed to load profile "./Library/Developer/Xcode/UserData/Provisioning Profiles/d04328ca-6dfd-4c23-8fd0-67c5314b8dc1.mobileprovision" (Error Domain=DVTProvisioningProfileProviderErrorDomain Code=1 "Failed to load profile." UserInfo={NSLocalizedDescription=Failed to load profile., NSLocalizedRecoverySuggestion=Profile is missing the required UUID property.})
+2026-11-15 12:29:13.766 xcodebuild[32007:6152956]  DVTProvisioningProfileManager: Failed to load profile "./Library/Developer/Xcode/UserData/Provisioning Profiles/faf72c4c-24a9-4a18-8bf6-d8859612b9d0.mobileprovision" (Error Domain=DVTProvisioningProfileProviderErrorDomain Code=1 "Failed to load profile." UserInfo={NSLocalizedDescription=Failed to load profile., NSLocalizedRecoverySuggestion=Profile is missing the required UUID property.})
+2026-11-15 12:29:13.766 xcodebuild[32007:6152957]  DVTProvisioningProfileManager: Failed to load profile "./Library/Developer/Xcode/UserData/Provisioning Profiles/61981395-4af3-4dbd-8bb6-47a0631491ec.mobileprovision" (Error Domain=DVTProvisioningProfileProviderErrorDomain Code=1 "Failed to load profile." UserInfo={NSLocalizedDescription=Failed to load profile., NSLocalizedRecoverySuggestion=Profile is missing the required UUID property.})
+2026-11-15 12:29:13.767 xcodebuild[32007:6153569]  DVTProvisioningProfileManager: Failed to load profile "./Library/Developer/Xcode/UserData/Provisioning Profiles/fc5e20c2-c7be-42f4-99cf-20fc818e731c.mobileprovision" (Error Domain=DVTProvisioningProfileProviderErrorDomain Code=1 "Failed to load profile." UserInfo={NSLocalizedDescription=Failed to load profile., NSLocalizedRecoverySuggestion=Profile is missing the required UUID property.})
+2026-11-15 12:29:13.769 xcodebuild[32007:6150148]  DVTProvisioningProfileManager: Failed to load profile "./Library/Developer/Xcode/UserData/Provisioning Profiles/10e68d61-67bf-4f7c-8bed-6cfbce7b11cd.mobileprovision" (Error Domain=DVTProvisioningProfileProviderErrorDomain Code=1 "Failed to load profile." UserInfo={NSLocalizedDescription=Failed to load profile., NSLocalizedRecoverySuggestion=Profile is missing the required UUID property.})
+2026-11-15 12:29:13.773 xcodebuild[32007:6153570]  DVTProvisioningProfileManager: Failed to load profile "./Library/Developer/Xcode/UserData/Provisioning Profiles/78bde976-29a4-4a55-89a8-9b1cf3b75654.mobileprovision" (Error Domain=DVTProvisioningProfileProviderErrorDomain Code=1 "Failed to load profile." UserInfo={NSLocalizedDescription=Failed to load profile., NSLocalizedRecoverySuggestion=Profile is missing the required UUID property.})
+2026-11-15 12:29:13.773 xcodebuild[32007:6150149]  DVTProvisioningProfileManager: Failed to load profile "./Library/Developer/Xcode/UserData/Provisioning Profiles/b434ee58-9805-4a80-91fb-67dacdff85c8.mobileprovision" (Error Domain=DVTProvisioningProfileProviderErrorDomain Code=1 "Failed to load profile." UserInfo={NSLocalizedDescription=Failed to load profile., NSLocalizedRecoverySuggestion=Profile is missing the required UUID property.})
+2026-11-15 12:29:13.774 xcodebuild[32007:6152791]  DVTProvisioningProfileManager: Failed to load profile "./Library/Developer/Xcode/UserData/Provisioning Profiles/6a462ab5-c198-4756-b57a-1277b5dfc224.mobileprovision" (Error Domain=DVTProvisioningProfileProviderErrorDomain Code=1 "Failed to load profile." UserInfo={NSLocalizedDescription=Failed to load profile., NSLocalizedRecoverySuggestion=Profile is missing the required UUID property.})
+2026-11-15 12:29:13.775 xcodebuild[32007:6152951]  DVTProvisioningProfileManager: Failed to load profile "./Library/Developer/Xcode/UserData/Provisioning Profiles/bd79422c-a73d-413d-b0c9-422110ea5f26.mobileprovision" (Error Domain=DVTProvisioningProfileProviderErrorDomain Code=1 "Failed to load profile." UserInfo={NSLocalizedDescription=Failed to load profile., NSLocalizedRecoverySuggestion=Profile is missing the required UUID property.})
+Writing result bundle at path:
+	./output/concepts15nov/03_slots/03_smoothie_book/QA/Build-01.xcresult
+
+2026-11-15 12:29:16.187 xcodebuild[32007:6150102] [MT] IDESchemeActionsInvocationRecord: Device <DVTLocalComputer: 0x757165f100 (My Mac | arm64e)> is missing modelName.
+2026-11-15 12:29:16.433 xcodebuild[32007:6150102] [MT] IDESchemeActionsInvocationRecord: Device <DVTiOSDeviceSimulatorPlaceholder: 0x7571939e00 (Any iOS Simulator Device | undefined_arch)> is missing operatingSystemVersion, operatingSystemVersionWithBuildNumber.
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'OrchardLeaf' in project 'SmoothieBook'
+        ➜ Explicit dependency on target 'GlassNote' in project 'SmoothieBook'
+    Target 'GlassNote' in project 'SmoothieBook' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/xcstringstool compile --dry-run --output-directory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build ./output/concepts15nov/03_slots/03_smoothie_book/Resources/InfoPlist.xcstrings
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 ./output/concepts15nov/03_slots/03_smoothie_book/Resources/Palette.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/xcstringstool compile --dry-run --output-directory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build ./output/concepts15nov/03_slots/03_smoothie_book/Resources/InfoPlist.xcstrings
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 7893a8c0cc91ea35a9fce4b903f6bcaf
+Build description path: ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/XCBuildData/7893a8c0cc91ea35a9fce4b903f6bcaf.xcbuilddata
+CreateBuildDirectory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules
+    cd ./output/concepts15nov/03_slots/03_smoothie_book/SmoothieBook.xcodeproj
+    builtin-create-build-directory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules
+
+CreateBuildDirectory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex
+    cd ./output/concepts15nov/03_slots/03_smoothie_book/SmoothieBook.xcodeproj
+    builtin-create-build-directory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex
+
+CreateBuildDirectory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/CompilationCache.noindex
+    cd ./output/concepts15nov/03_slots/03_smoothie_book/SmoothieBook.xcodeproj
+    builtin-create-build-directory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/CompilationCache.noindex
+
+CreateBuildDirectory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/ModuleCache.noindex
+    cd ./output/concepts15nov/03_slots/03_smoothie_book/SmoothieBook.xcodeproj
+    builtin-create-build-directory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/ModuleCache.noindex
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+    cd ./output/concepts15nov/03_slots/03_smoothie_book/SmoothieBook.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -o ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+
+CreateBuildDirectory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products
+    cd ./output/concepts15nov/03_slots/03_smoothie_book/SmoothieBook.xcodeproj
+    builtin-create-build-directory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products
+
+CreateBuildDirectory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders
+    cd ./output/concepts15nov/03_slots/03_smoothie_book/SmoothieBook.xcodeproj
+    builtin-create-build-directory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders
+
+CreateBuildDirectory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd ./output/concepts15nov/03_slots/03_smoothie_book/SmoothieBook.xcodeproj
+    builtin-create-build-directory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd ./output/concepts15nov/03_slots/03_smoothie_book/SmoothieBook.xcodeproj
+    builtin-create-build-directory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd ./output/concepts15nov/03_slots/03_smoothie_book/SmoothieBook.xcodeproj
+    builtin-create-build-directory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/SmoothieBook-d68ec0ea6e0e91d5086628be013bffc6-VFS-iphonesimulator/all-product-headers.yaml
+    cd ./output/concepts15nov/03_slots/03_smoothie_book/SmoothieBook.xcodeproj
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/SmoothieBook-d68ec0ea6e0e91d5086628be013bffc6-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator
+    cd ./output/concepts15nov/03_slots/03_smoothie_book/SmoothieBook.xcodeproj
+    builtin-create-build-directory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf.hmap (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf.hmap
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf.DependencyMetadataFileList (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf.DependencyMetadataFileList
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf-project-headers.hmap (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf-project-headers.hmap
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf-own-target-headers.hmap (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf-own-target-headers.hmap
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf-generated-files.hmap (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf-generated-files.hmap
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf-all-target-headers.hmap (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf-all-target-headers.hmap
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf-all-non-framework-target-headers.hmap (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf-DebugDylibPath-normal-arm64.txt (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf-DebugDylibInstallName-normal-x86_64.txt (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf-DebugDylibInstallName-normal-x86_64.txt
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf-DebugDylibInstallName-normal-arm64.txt (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf-DebugDylibInstallName-normal-arm64.txt
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf-DebugDylibPath-normal-x86_64.txt (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/x86_64/OrchardLeaf.LinkFileList (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/x86_64/OrchardLeaf.LinkFileList
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/x86_64/OrchardLeaf.SwiftFileList (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/x86_64/OrchardLeaf.SwiftFileList
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/x86_64/OrchardLeaf-OutputFileMap.json (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/x86_64/OrchardLeaf-OutputFileMap.json
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/x86_64/OrchardLeaf_const_extract_protocols.json (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/x86_64/OrchardLeaf_const_extract_protocols.json
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf.DependencyStaticMetadataFileList (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/OrchardLeaf.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/x86_64/OrchardLeaf.SwiftConstValuesFileList (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/x86_64/OrchardLeaf.SwiftConstValuesFileList
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/arm64/OrchardLeaf_const_extract_protocols.json (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/arm64/OrchardLeaf_const_extract_protocols.json
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/arm64/OrchardLeaf.SwiftFileList (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/arm64/OrchardLeaf.SwiftFileList
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/arm64/OrchardLeaf.SwiftConstValuesFileList (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/arm64/OrchardLeaf.SwiftConstValuesFileList
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/arm64/OrchardLeaf.LinkFileList (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/arm64/OrchardLeaf.LinkFileList
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/arm64/OrchardLeaf-OutputFileMap.json (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/Objects-normal/arm64/OrchardLeaf-OutputFileMap.json
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote_const_extract_protocols.json (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote_const_extract_protocols.json
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote.SwiftFileList (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote.SwiftFileList
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote.SwiftConstValuesFileList (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote.SwiftConstValuesFileList
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote.LinkFileList (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote.LinkFileList
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote-OutputFileMap.json (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote-OutputFileMap.json
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote.SwiftConstValuesFileList (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote.SwiftConstValuesFileList
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote_const_extract_protocols.json (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote_const_extract_protocols.json
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote.SwiftFileList (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote.SwiftFileList
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote.LinkFileList (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote.LinkFileList
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote-OutputFileMap.json (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote-OutputFileMap.json
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote.hmap (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote.hmap
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote.DependencyStaticMetadataFileList (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote.DependencyMetadataFileList (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote.DependencyMetadataFileList
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-own-target-headers.hmap (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-own-target-headers.hmap
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-project-headers.hmap (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-project-headers.hmap
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-generated-files.hmap (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-generated-files.hmap
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-all-target-headers.hmap (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-all-target-headers.hmap
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-all-non-framework-target-headers.hmap (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-DebugEntryPoint-normal-x86_64.txt (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-DebugEntryPoint-normal-x86_64.txt
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-DebugEntryPoint-normal-arm64.txt (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-DebugEntryPoint-normal-arm64.txt
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-DebugDylibPath-normal-x86_64.txt (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-DebugDylibPath-normal-arm64.txt (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-DebugDylibInstallName-normal-x86_64.txt (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-DebugDylibInstallName-normal-x86_64.txt
+
+WriteAuxiliaryFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-DebugDylibInstallName-normal-arm64.txt (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    write-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-DebugDylibInstallName-normal-arm64.txt
+
+MkDir ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/OrchardLeaf.app/PlugIns (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    /bin/mkdir -p ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/OrchardLeaf.app/PlugIns
+
+MkDir ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/OrchardLeaf.app (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    /bin/mkdir -p ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/OrchardLeaf.app
+
+MkDir ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    /bin/mkdir -p ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex
+
+CpResource ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/PrivacyInfo.xcprivacy ./output/concepts15nov/03_slots/03_smoothie_book/Resources/PrivacyInfo.xcprivacy (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks ./output/concepts15nov/03_slots/03_smoothie_book/Resources/PrivacyInfo.xcprivacy ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex
+
+CpResource ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/Pantry.json ./output/concepts15nov/03_slots/03_smoothie_book/Resources/Pantry.json (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks ./output/concepts15nov/03_slots/03_smoothie_book/Resources/Pantry.json ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex
+
+CpResource ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/Drinks.json ./output/concepts15nov/03_slots/03_smoothie_book/Resources/Drinks.json (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks ./output/concepts15nov/03_slots/03_smoothie_book/Resources/Drinks.json ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex
+
+MkDir ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/assetcatalog_output/unthinned (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    /bin/mkdir -p ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/assetcatalog_output/unthinned
+
+Ld ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/Binary/__preview.dylib normal x86_64 (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios17.4-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -Os -Xlinker -no_warn_duplicate_libraries -L./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator -F./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator -install_name @rpath/GlassNote.debug.dylib -Xlinker -dead_strip -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote_dependency_info.dat -o ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/Binary/__preview.dylib
+
+Ld ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/Binary/__preview.dylib normal arm64 (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.4-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -Os -Xlinker -no_warn_duplicate_libraries -L./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator -F./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator -install_name @rpath/GlassNote.debug.dylib -Xlinker -dead_strip -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote_dependency_info.dat -o ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/Binary/__preview.dylib
+
+CopyStringsFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/pt-BR.lproj/Localizable.strings ./output/concepts15nov/03_slots/03_smoothie_book/Resources/pt-BR.lproj/Localizable.strings (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copyStrings --validate --outputencoding binary --outfilename Localizable.strings --outdir ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/pt-BR.lproj -- ./output/concepts15nov/03_slots/03_smoothie_book/Resources/pt-BR.lproj/Localizable.strings
+./output/concepts15nov/03_slots/03_smoothie_book/Resources/pt-BR.lproj/Localizable.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'GlassNote' from project 'SmoothieBook')
+
+CopyStringsFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/fr.lproj/Localizable.strings ./output/concepts15nov/03_slots/03_smoothie_book/Resources/fr.lproj/Localizable.strings (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copyStrings --validate --outputencoding binary --outfilename Localizable.strings --outdir ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/fr.lproj -- ./output/concepts15nov/03_slots/03_smoothie_book/Resources/fr.lproj/Localizable.strings
+./output/concepts15nov/03_slots/03_smoothie_book/Resources/fr.lproj/Localizable.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'GlassNote' from project 'SmoothieBook')
+
+CopyStringsFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/de.lproj/Localizable.strings ./output/concepts15nov/03_slots/03_smoothie_book/Resources/de.lproj/Localizable.strings (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copyStrings --validate --outputencoding binary --outfilename Localizable.strings --outdir ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/de.lproj -- ./output/concepts15nov/03_slots/03_smoothie_book/Resources/de.lproj/Localizable.strings
+./output/concepts15nov/03_slots/03_smoothie_book/Resources/de.lproj/Localizable.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'GlassNote' from project 'SmoothieBook')
+
+CopyStringsFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/es.lproj/Localizable.strings ./output/concepts15nov/03_slots/03_smoothie_book/Resources/es.lproj/Localizable.strings (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copyStrings --validate --outputencoding binary --outfilename Localizable.strings --outdir ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/es.lproj -- ./output/concepts15nov/03_slots/03_smoothie_book/Resources/es.lproj/Localizable.strings
+./output/concepts15nov/03_slots/03_smoothie_book/Resources/es.lproj/Localizable.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'GlassNote' from project 'SmoothieBook')
+
+CopyStringsFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/en.lproj/Localizable.strings ./output/concepts15nov/03_slots/03_smoothie_book/Resources/en.lproj/Localizable.strings (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copyStrings --validate --outputencoding binary --outfilename Localizable.strings --outdir ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/en.lproj -- ./output/concepts15nov/03_slots/03_smoothie_book/Resources/en.lproj/Localizable.strings
+./output/concepts15nov/03_slots/03_smoothie_book/Resources/en.lproj/Localizable.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'GlassNote' from project 'SmoothieBook')
+
+MkDir ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/assetcatalog_output/thinned (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    /bin/mkdir -p ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/assetcatalog_output/thinned
+
+CopyStringsFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/it.lproj/Localizable.strings ./output/concepts15nov/03_slots/03_smoothie_book/Resources/it.lproj/Localizable.strings (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copyStrings --validate --outputencoding binary --outfilename Localizable.strings --outdir ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/it.lproj -- ./output/concepts15nov/03_slots/03_smoothie_book/Resources/it.lproj/Localizable.strings
+./output/concepts15nov/03_slots/03_smoothie_book/Resources/it.lproj/Localizable.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'GlassNote' from project 'SmoothieBook')
+
+GenerateAssetSymbols ./output/concepts15nov/03_slots/03_smoothie_book/Resources/Palette.xcassets (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool ./output/concepts15nov/03_slots/03_smoothie_book/Resources/Palette.xcassets --compile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex --output-format human-readable-text --notices --warnings --export-dependency-info ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/assetcatalog_dependencies --output-partial-info-plist ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/assetcatalog_generated_info.plist --accent-color AccentColor --compress-pngs --enable-on-demand-resources NO --standalone-icon-behavior all --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 17.4 --platform iphonesimulator --bundle-identifier app.orchardledger.c53f81.glassnote --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+2026-11-15 12:30:04.012 ibtoold[34310:6167501] CoreSimulatorService connection became invalid.  Simulator services will no longer be available.
+2026-11-15 12:30:04.610 ibtoold[34310:6167714] Logging connecton invalid: <OS_xpc_error: <dictionary: 0x1eacd6600> { count = 1, transaction: 0, voucher = 0x0, contents =
+	"XPCErrorDescription" => <string: 0x1eacd6740> { string cache = 0x0, length = 18, contents = "Connection invalid" }
+}>
+2026-11-15 12:30:04.611 ibtoold[34310:6167714] Error opening log file (./Library/Logs/CoreSimulator/CoreSimulator.com.apple.ibtool.log): Operation not permitted
+[-[SimServiceContext initWithDeveloperDir:connectionType:error:]:504] WARN  : Unable to discover any Simulator runtimes. Developer Directory is /Applications/Xcode.app/Contents/Developer.
+[-[SimDiskImageManager _onQueue_checkConnection:]:270] ERROR : simdiskimaged connection is currently unavailable because connection became invalid
+[-[SimServiceContext initWithDeveloperDir:connectionType:error:]_block_invoke:561] ERROR : Could not get list of trusted mount directories: Error Domain=com.apple.CoreSimulator.SimError Code=409 "Cannot talk to the service used to manage runtime disk images (simdiskimaged) because its launchd job is not registered or was unloaded" UserInfo={NSLocalizedDescription=Cannot talk to the service used to manage runtime disk images (simdiskimaged) because its launchd job is not registered or was unloaded}
+2026-11-15 12:30:04.612 ibtoold[34310:6166948] Error Domain=NSPOSIXErrorDomain Code=61 "Connection refused" UserInfo={NSLocalizedDescription=CoreSimulatorService connection became invalid.  Simulator services will no longer be available.}
+[-[SimDiskImageManager init]:226] ERROR : Could not kickstart simdiskimaged; SimDiskImageManager services will not be available: Error Domain=NSPOSIXErrorDomain Code=53 "Software caused connection abort" UserInfo={NSLocalizedDescription=Error returned in reply from CoreSimulatorService: Connection invalid}
+[-[SimDiskImageManager _onQueue_checkConnection:]:270] ERROR : simdiskimaged connection is currently unavailable because connection became invalid
+[-[SimServiceContext sendRequest:reply:error:]:2152] ERROR : Unable to deliver request ({
+    request = "notification_subscription";
+    "set_path" = "./Library/Developer/CoreSimulator/Devices";
+}) because we are not connected to CoreSimulatorService.
+/* com.apple.actool.compilation-results */
+./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources/GeneratedAssetSymbols.h
+./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CompileXCStrings ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/ ./output/concepts15nov/03_slots/03_smoothie_book/Resources/InfoPlist.xcstrings (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcstringstool compile --output-directory ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build ./output/concepts15nov/03_slots/03_smoothie_book/Resources/InfoPlist.xcstrings
+
+CompileAssetCatalogVariant thinned ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex ./output/concepts15nov/03_slots/03_smoothie_book/Resources/Palette.xcassets (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool ./output/concepts15nov/03_slots/03_smoothie_book/Resources/Palette.xcassets --compile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/assetcatalog_dependencies_thinned --output-partial-info-plist ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/assetcatalog_generated_info.plist_thinned --accent-color AccentColor --compress-pngs --enable-on-demand-resources NO --standalone-icon-behavior all --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 17.4 --platform iphonesimulator
+2026-11-15 12:29:59.485 ibtoold[34314:6162097] CoreSimulatorService connection became invalid.  Simulator services will no longer be available.
+2026-11-15 12:30:00.130 ibtoold[34314:6166502] Logging connecton invalid: <OS_xpc_error: <dictionary: 0x1eacd6600> { count = 1, transaction: 0, voucher = 0x0, contents =
+	"XPCErrorDescription" => <string: 0x1eacd6740> { string cache = 0x0, length = 18, contents = "Connection invalid" }
+}>
+2026-11-15 12:30:00.140 ibtoold[34314:6162097] Error opening log file (./Library/Logs/CoreSimulator/CoreSimulator.com.apple.ibtool.log): Operation not permitted
+[-[SimServiceContext sendRequest:]:2131] ERROR : Unable to deliver request ({
+    "developer_dir" = "/Applications/Xcode.app/Contents/Developer";
+    request = "set_developer_dir";
+}) because we are not connected to CoreSimulatorService.
+[-[SimServiceContext initWithDeveloperDir:connectionType:error:]:504] WARN  : Unable to discover any Simulator runtimes. Developer Directory is /Applications/Xcode.app/Contents/Developer.
+[-[SimDiskImageManager init]:226] ERROR : Could not kickstart simdiskimaged; SimDiskImageManager services will not be available: Error Domain=NSPOSIXErrorDomain Code=53 "Software caused connection abort" UserInfo={NSLocalizedDescription=Error returned in reply from CoreSimulatorService: Connection invalid}
+[-[SimDiskImageManager _onQueue_checkConnection:]:270] ERROR : simdiskimaged connection is currently unavailable because connection became invalid
+[-[SimDiskImageManager _onQueue_checkConnection:]:290] ERROR : simdiskimaged returned error (invalid), marking disconnected.
+[-[SimServiceContext initWithDeveloperDir:connectionType:error:]_block_invoke:561] ERROR : Could not get list of trusted mount directories: Error Domain=com.apple.CoreSimulator.SimError Code=409 "Cannot talk to the service used to manage runtime disk images (simdiskimaged) because its launchd job is not registered or was unloaded" UserInfo={NSLocalizedDescription=Cannot talk to the service used to manage runtime disk images (simdiskimaged) because its launchd job is not registered or was unloaded}
+[-[SimServiceContext sendRequest:reply:error:]:2152] ERROR : Unable to deliver request ({
+    request = "notification_subscription";
+    "set_path" = "./Library/Developer/CoreSimulator/Devices";
+}) because we are not connected to CoreSimulatorService.
+2026-11-15 12:30:02.564 ibtoold[34314:6166335] Error Domain=NSPOSIXErrorDomain Code=61 "Connection refused" UserInfo={NSLocalizedDescription=CoreSimulatorService connection became invalid.  Simulator services will no longer be available.}
+/* com.apple.actool.compilation-results */
+./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/assetcatalog_generated_info.plist_thinned
+./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/assetcatalog_output/thinned/Assets.car
+
+
+CopyStringsFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/it.lproj/InfoPlist.strings ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/it.lproj/InfoPlist.strings (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copyStrings --validate --outputencoding binary --outfilename InfoPlist.strings --outdir ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/it.lproj -- ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/it.lproj/InfoPlist.strings
+./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/it.lproj/InfoPlist.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'GlassNote' from project 'SmoothieBook')
+
+CopyStringsFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/pt-BR.lproj/InfoPlist.strings ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/pt-BR.lproj/InfoPlist.strings (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copyStrings --validate --outputencoding binary --outfilename InfoPlist.strings --outdir ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/pt-BR.lproj -- ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/pt-BR.lproj/InfoPlist.strings
+./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/pt-BR.lproj/InfoPlist.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'GlassNote' from project 'SmoothieBook')
+
+CopyStringsFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/fr.lproj/InfoPlist.strings ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/fr.lproj/InfoPlist.strings (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copyStrings --validate --outputencoding binary --outfilename InfoPlist.strings --outdir ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/fr.lproj -- ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/fr.lproj/InfoPlist.strings
+./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/fr.lproj/InfoPlist.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'GlassNote' from project 'SmoothieBook')
+
+CopyStringsFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/es.lproj/InfoPlist.strings ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/es.lproj/InfoPlist.strings (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copyStrings --validate --outputencoding binary --outfilename InfoPlist.strings --outdir ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/es.lproj -- ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/es.lproj/InfoPlist.strings
+./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/es.lproj/InfoPlist.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'GlassNote' from project 'SmoothieBook')
+
+CopyStringsFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/en.lproj/InfoPlist.strings ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/en.lproj/InfoPlist.strings (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copyStrings --validate --outputencoding binary --outfilename InfoPlist.strings --outdir ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/en.lproj -- ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/en.lproj/InfoPlist.strings
+./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/en.lproj/InfoPlist.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'GlassNote' from project 'SmoothieBook')
+
+CopyStringsFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/de.lproj/InfoPlist.strings ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/de.lproj/InfoPlist.strings (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copyStrings --validate --outputencoding binary --outfilename InfoPlist.strings --outdir ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/de.lproj -- ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/de.lproj/InfoPlist.strings
+./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/de.lproj/InfoPlist.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'GlassNote' from project 'SmoothieBook')
+
+CreateUniversalBinary ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/__preview.dylib normal arm64\ x86_64 (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/Binary/__preview.dylib ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/Binary/__preview.dylib -output ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/__preview.dylib
+
+SwiftDriver GlassNote normal arm64 com.apple.xcode.tools.swift.compiler (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name GlassNote -Onone @./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote.SwiftFileList -DORCHARD_EXTENSION -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.4-simulator -g -module-cache-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -index-store-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Index.noindex/DataStore -swift-version 5 -I ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator -F ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64 -c -j18 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/ModuleCache.noindex -sdk-module-cache-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote_const_extract_protocols.json -Xcc -iquote -Xcc ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-generated-files.hmap -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-own-target-headers.hmap -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-all-target-headers.hmap -Xcc -iquote -Xcc ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-project-headers.hmap -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources-normal/arm64 -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources/arm64 -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources -emit-objc-header -emit-objc-header-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote-Swift.h -working-directory ./output/concepts15nov/03_slots/03_smoothie_book -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver GlassNote normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name GlassNote -Onone @./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote.SwiftFileList -DORCHARD_EXTENSION -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target x86_64-apple-ios17.4-simulator -g -module-cache-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -index-store-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Index.noindex/DataStore -swift-version 5 -I ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator -F ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64 -c -j18 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/ModuleCache.noindex -sdk-module-cache-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote_const_extract_protocols.json -Xcc -iquote -Xcc ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-generated-files.hmap -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-own-target-headers.hmap -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-all-target-headers.hmap -Xcc -iquote -Xcc ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-project-headers.hmap -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources-normal/x86_64 -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources/x86_64 -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources -emit-objc-header -emit-objc-header-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote-Swift.h -working-directory ./output/concepts15nov/03_slots/03_smoothie_book -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_AvailabilityInternal-7Q9HJNNPY71LJRHGEPQZ4CBE2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stddef-A1NP1NZQ0M6NPOBT1T3T7PEXG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/ptrcheck-E20ZVSKFAV09V1KKLQ4BHFC7P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/ActivityKit-13GI20Z1OX80VESTXX69WLQCM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_float-2PH7VXOTV2IRRYGDMWFWA0RJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdarg-BY64XPYCPMAGNJL7TF04DBHY4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/SwiftShims-1J4E0A3CHLE3D5SBC7WC7OS9P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/ptrauth-5OJUXLF8W832G7P0BVLJQV0GW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-DJK1A712R7LLB59RLQP3OP8XW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/DeveloperToolsSupport-6ZB8IUF8WVM31QXTG2XTTLY6O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdbool-5HUM7NCF9B2IT8SG3QQP6MD1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/DeveloperToolsSupport-6I5A3Q439DE5OM0859RXSFZSP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-70FXDU6LWOC3BGBL2CKG58RBG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stddef-CAQFJ5SLIBZIBM81SKDPQGOF5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/ActivityKit-2WFW2QUVFDKHZULWZTZWKU4AP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/SwiftShims-CPSZRORXIH075VAS5QZ8FL0GA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_AvailabilityInternal-8Q82NPMIVPCKRZLBKNZI5ZJGX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/ptrcheck-9ZUHHZ0HB9K0U8C99LZRKU13E.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdarg-79PJ872SK6XBMFZI9LG5PPCMK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_float-23Y3NKPEG9QYBWYP7G88FM6PR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdbool-EP2NE0U6CEWGXDS1ZIMOJG65G.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/ptrauth-3Q9U4S5UQ2CYFI0TXFXY3DXDQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation1-823OF5FUMKUK3AAGPE8HMLS8J.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation1-27VNTK43L989I0JSB2BU4CY7Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/ExtensionFoundation-20U7BYZJYN35MI5S1H55SX1C0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_limits-4OR7KWCD2FCIJJQPL5U9Q1QYE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation2-7Y1P4ZON5ZV5UMQ0RD9YF7JMM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/ExtensionFoundation-5QCI0O9MUYHKJGBU7PPPLHY7A.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation2-812NXK0WQF72PCJQ7PKB1XU34.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_limits-BVF6X5KQF6O09N6YBIJYZDIZ5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_tgmath-2JFWI8ZPQ9WFYCZ3NKD8UE5GM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/sys_types-5ID59DX6TXK2CP4Q2C1QSSI4Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/string_h-DLXUH728KRQD5AJ26PQ799133.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdint-23YSCQA2KH4AYRL3QRLPDNNCT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdint-AKPNA03SF9LFEUKLGKZ9GBZR1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_tgmath-7PITW6NDKO6AR7Z2BHHS7EYH9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/sys_types-CMKPC41XZ3QUJ9MHOV215SG3B.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/string_h-CUHI6O3KMZBBU9678BCF77IXW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation3-6FGRWMWOLFMG3Y09B3WDEAQMT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdatomic-4650IPSYXE5SUX9MH3LWDEJJ9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdatomic-DZBMMVHQT27NTPJ12D1L46QXI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation3-DZLSGQDNEOT0M1N7O83HFED91.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_intrinsics-BEWIZWGZYGKP5H8SDGE9HDC8X.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_intrinsics-D4MQPAS2R3YFGA2DSPI2VN1KB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_inttypes-EDF9L369RHOQ3DFH3NL8PGNS7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Darwin-8SC6F37839L47MX1AT9KLYRBL.pcm
+
+LinkAssetCatalog ./output/concepts15nov/03_slots/03_smoothie_book/Resources/Palette.xcassets (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-linkAssetCatalog --thinned ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/assetcatalog_output/thinned --thinned-dependencies ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/assetcatalog_dependencies_thinned --thinned-info-plist-content ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/assetcatalog_generated_info.plist_thinned --unthinned ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/assetcatalog_output/unthinned --unthinned-dependencies ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/assetcatalog_generated_info.plist_unthinned --output ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex --plist-output ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/assetcatalog_generated_info.plist
+note: Emplaced ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/Assets.car (in target 'GlassNote' from project 'SmoothieBook')
+
+ProcessInfoPlistFile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/Info.plist ./output/concepts15nov/03_slots/03_smoothie_book/Resources/Widget.plist (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-infoPlistUtility ./output/concepts15nov/03_slots/03_smoothie_book/Resources/Widget.plist -producttype com.apple.product-type.app-extension -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/assetcatalog_generated_info.plist -o ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.appex/Info.plist
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_Builtin_inttypes-3TH2KM7D65P5U9J4XP7YD8F5Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Darwin-4RG3XC52PX5VPFQCQ52Y5ESED.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/simd-7Y8B35NT2ETP4A6HY58X4W1VB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/MachO-2BW6CIGNXBVSUIC9VQF7KP7TW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/ObjectiveC-AD7AAMCMNVS2G084BLX9PD278.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/os_object-2FO9W01DSQZ8LLUXAWM6U5QQS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/os_workgroup-E0SC4A7DGLSFUCU57Q6NKQXV3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Dispatch-V0GMC2S7DXV10M0KH73QXAAB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/XPC-B3Z2I5JO2U5H8YZ7X5IPC9O6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/dnssd-F5PPWCX54BTZLJHRFH8GY3SP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreFoundation-B31E9G5KFWNDK9ZN7CQDPKDGD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/simd-C2P7ADL8A429DXRSOKHAKP8EH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/ObjectiveC-6GYMJLSKIAIQBT0W1VZGMTWVA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/MachO-5QYWSLMU9806NNLC0L80BWG3L.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/os-5I9V15UI8GF2Z3YJV7BF21S8K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/os_object-8V4J7PQREJSTX36SEHNNN61M7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreAudioTypes-24U5U8T3PENE5UTW8RLVTI4WT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreGraphics-2DJ3F05Q7MW6KYQEQA0D2THCG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Security-8HPUFZB390L904NHC87DLNLSZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CFNetwork-9FDO0ZNW2RXF5WRY95XXZA6BA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreAudio-9VED52GXBI1TMCN4THHFE4HLL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/os_workgroup-68H7RF9CNPY671G5RXMXZAKH1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Foundation-5B36K1RN2LS6WN1XV92QHV7VV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/ImageIO-ABL467QSG9K2W5JS4X34YNVLQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreText-7SIKB2Q0A5NQQIF4JE3H1D56Q.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Dispatch-7JNN6NO440L19O98PBBKR6TCP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/XPC-AVHSA4PPCW3L4143ZHHSDNGEL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreFoundation-5GEF6GX8U9G84LMHWF9JM0J1I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/dnssd-5L8F5A5ISBU9LI9KERASNHBWI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Spatial-7AJJJQJFXGXJTQAQVT1S0UEZ7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Security-4KYIHT7HK36Z68FK429MJMITU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreAudioTypes-B7V7QTW0CKQHEHTRE5APV6M2O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreGraphics-40NFMBTMU345EAFF3896QDT65.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CFNetwork-EZXFV890ESH0YFV5GZUGJJ5V5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/ImageIO-45SMIBSJTTJTOVZ8UXD90915S.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreText-F5J7JJ49R1IFFIL0MXO60D0AK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/os-JGKWAYH0W98RY7L9AN4ZPJF4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreAudio-6VTYK5M57HBYGWD924ZP3B9KB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Foundation-DOBH6GQHAYTSNW97ZCZ5JJUHR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Spatial-8SI97EIZH5DJGX2VGQVQLX9ZN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/AppIntents-EI4RM5FS0SFLYVN500FBCNK0K.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_LocationEssentials-3VCJDAMBKAURNM92XV4LN1EJE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Symbols-DFGM9YEHA1DFQS63GS8SN6XX4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/OpenGLES-9BDR8ZVRN13NME3WPAZZ97M1R.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/AppIntentsTypeSupport-6HXZBEV6UJXK8SO6I8WPU7C4Z.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/DataDetection-ALEF6OIPTTAU33DGZDKXU3WTW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/UIUtilities-B4AR6ZBVI820M9OP5EPKWK1NQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/WidgetKit-A7O8B3QKHUUCOHV1KYRO6VSY3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreData-B0IFKRAHL475RZ3548ZBTFCHT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/RelevanceKit-9CRMS0OE9T34KRIGU51S6Z4CT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Network-69DYEGMST1CY0174QL13L3SFK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-A8Y28KU1JCXF81ER2DWDRDMTF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/IOSurface-12NDJFWDCG8694XJ7ILJ5FXYO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Accessibility-CU50R9OFPW3PJ710QILMBFTYG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/OSLog-EB2DZDL1V3VYUDL67SAZ55Z66.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreTransferable-C026UYJL9GKZDYNDQUYWU273X.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/FileProvider-BG09BMC6OPYVSALSEIXZRKYU7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreLocation-1N6XDXUWPWOVXVLPCDL461F5U.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/UserNotifications-1Y70SJC1RC19KNCQTLF6DNV0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreSpotlight-EL21NOW6I3KQDG1CS8TVCJZRM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Metal-CHHJEP8SSWNSH9K9CF8OSD32Z.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Intents-5G6OIGNUF72MBXTKX29R2THZ5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreMotion-AXA5RMEMN1YBQ33O3CEWHR45C.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreVideo-6VAW02AETD3AG8GQJCG07B0WE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/DataDetection-5NB2RWBVOV2VYH9WI2D95E6RC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/AppIntents-9JINAO6BGVEKVPUHYVKNWNSVS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-BJDICXD8GTETJR0CMKINKDLIW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/FileProvider-CWB4ZA0URSDN4NH5KPW2TYL5J.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Symbols-1QF3P57WPIC5FBW42BPU1OLM2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreData-7MM5YA04ZGCDY5T8ENTI5AHP8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/OSLog-L8JK9KE69LMPN7BJL4DGUZAR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/RelevanceKit-191R1I3N8O0ZM14K03U2D3RZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/IOSurface-3TWR47CZJMSSIIB66K5J65TVE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/_LocationEssentials-COJ78MQYABGT6KIFUTLY0EY56.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/AppIntentsTypeSupport-AMJIPGCFRWFP201YS8XSSAO8U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Accessibility-7C9LJLBHTU39UTW1913GEYAR5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreTransferable-9BJNYIHTXPZ5VIQF0H4JQIHXV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/UIUtilities-6Y3IR9FLIZ6C81A8OOCVU4HP9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/WidgetKit-CM8FQB13RQN4MXNY66P7UANSC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Network-DQ14XK3I77350EBQ76SWKHPMD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/OpenGLES-5570PLOQIX3UWWU8W7KYKQTYC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreSpotlight-A75AP24LBEMA5HP470EASWP70.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/UserNotifications-4FS0ESMLOO0ONEO3BHCCKQ3PR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreImage-EAMF1DPKJU16JQGXRRZTS64M.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/QuartzCore-EM51SF0Q9BNXBF7WV2PHM20YM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreMedia-2PVAEFUT56HXDEEG50BEGX199.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreLocation-5Z5SEVDVP0XH19QIE2K1BWAUG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Metal-26MXONSA8RFMZ3WV1PIDYOWIL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/Intents-A4Q2W1JRWYLNA9DVNGNRL04AW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreMotion-2XQ31FPE4X632JXNSIWRCAFWV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/SwiftUICore-DHRCO4DOSHPZF3NMAI4ODMSNB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/UIKit-4SLMZEYHA6VG9JKQH4NKTR6EG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreVideo-91LWUZ2TL6F1D9E8XPIU5E1U6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreMedia-BUI1QWOIDVCELMHH714GU7RJU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/QuartzCore-9MPTXJ7DTSCFSZ2QXDJABKCHQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/CoreImage-2FMATX633J6OJISXDXO1O4KJW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/SwiftUICore-EDITTYA3CQMM5ONYT1S77IRYU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/UIKit-CFOZW4JF68PQAZPBW3TGALG7H.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/SwiftUI-BKE2T8RSXE4YZDVDYT9BUGWRQ.pcm
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ GlassNote (in target 'GlassNote' from project 'SmoothieBook')
+
+SwiftCompile normal x86_64 (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    
+
+SwiftCompile normal x86_64 Compiling\ Sprig.swift ./output/concepts15nov/03_slots/03_smoothie_book/Sources/Sprig.swift (in target 'GlassNote' from project 'SmoothieBook')
+
+SwiftCompile normal x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Sources/Sprig.swift (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-SwiftPerFileCompile Sprig.swift
+
+SwiftCompile normal x86_64 Compiling\ GeneratedAssetSymbols.swift ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'GlassNote' from project 'SmoothieBook')
+
+SwiftCompile normal x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-SwiftPerFileCompile GeneratedAssetSymbols.swift
+
+SwiftCompile normal x86_64 Compiling\ Koru.swift ./output/concepts15nov/03_slots/03_smoothie_book/Sources/Koru.swift (in target 'GlassNote' from project 'SmoothieBook')
+./output/concepts15nov/03_slots/03_smoothie_book/Sources/Koru.swift:68:198: error: '==' is not a postfix unary operator
+66 |   for (k,n) in basket {add(k,n)}
+67 |   for d in dates {for s in 0..<2 {if let (id,n)=planned(d,s){add(id,n)}}}
+68 |   return sums.compactMap {k,v in guard let i=B7.ingredients.first(where:{$0.id==k}),!missingOnly || !fridge.contains(k) else{return nil};return (i,v)}.sorted{$0.0.n.localizedStandardCompare($1.0.n)== .orderedAscending}
+   |                                                                                                                                                                                                      `- error: '==' is not a postfix unary operator
+69 |  }
+70 | }
+Failed frontend command:
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c -primary-file ./output/concepts15nov/03_slots/03_smoothie_book/Sources/Koru.swift ./output/concepts15nov/03_slots/03_smoothie_book/Sources/Sprig.swift ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources/GeneratedAssetSymbols.swift -emit-dependencies-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/Koru.d -emit-const-values-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/Koru.swiftconstvalues -emit-reference-dependencies-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/Koru.swiftdeps -serialize-diagnostics-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/Koru.dia -emit-localized-strings -emit-localized-strings-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64 -target x86_64-apple-ios17.4-simulator -module-can-import-version DeveloperToolsSupport 24.20.2 24.20.2 -disable-cross-import-overlay-search -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libAppIntentsMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#AppIntentsMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libPreviewsMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#PreviewsMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libSwiftUIMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#SwiftUIMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote-dependencies-2.json -enable-objc-interop -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -I ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator -F ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator -module-cache-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -no-color-diagnostics -Xcc -fno-color-diagnostics -application-extension -g -debug-info-format\=dwarf -dwarf-version\=4 -swift-version 5 -Onone -D ORCHARD_EXTENSION -D DEBUG -serialize-debugging-options -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc ./output/concepts15nov/03_slots/03_smoothie_book -enable-anonymous-context-mangled-names -file-compilation-dir ./output/concepts15nov/03_slots/03_smoothie_book -Xcc -ivfsstatcache -Xcc ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -iquote -Xcc ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-generated-files.hmap -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-own-target-headers.hmap -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-all-target-headers.hmap -Xcc -iquote -Xcc ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-project-headers.hmap -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources-normal/x86_64 -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources/x86_64 -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources -no-auto-bridging-header-chaining -module-name GlassNote -const-gather-protocols-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote_const_extract_protocols.json -disable-clang-spi -clang-target x86_64-apple-ios27.2-simulator -target-sdk-version 27.2 -target-sdk-name iphonesimulator27.2 -in-process-plugin-server-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -o ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/Koru.o -debug-module-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote.swiftmodule -index-unit-output-path /SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/Koru.o -index-store-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Index.noindex/DataStore -index-system-modules
+
+SwiftCompile normal x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Sources/Koru.swift (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-SwiftPerFileCompile Koru.swift
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for GlassNote (in target 'GlassNote' from project 'SmoothieBook')
+
+SwiftDriver\ Compilation\ Requirements GlassNote normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name GlassNote -Onone @./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote.SwiftFileList -DORCHARD_EXTENSION -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target x86_64-apple-ios17.4-simulator -g -module-cache-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -index-store-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Index.noindex/DataStore -swift-version 5 -I ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator -F ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64 -c -j18 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/ModuleCache.noindex -sdk-module-cache-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote_const_extract_protocols.json -Xcc -iquote -Xcc ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-generated-files.hmap -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-own-target-headers.hmap -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-all-target-headers.hmap -Xcc -iquote -Xcc ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-project-headers.hmap -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources-normal/x86_64 -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources/x86_64 -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources -emit-objc-header -emit-objc-header-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote-Swift.h -working-directory ./output/concepts15nov/03_slots/03_smoothie_book -experimental-emit-module-separately -disable-cmo
+
+Copy ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.swiftmodule/x86_64-apple-ios-simulator.swiftmodule ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote.swiftmodule (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote.swiftmodule ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.swiftmodule/x86_64-apple-ios-simulator.abi.json ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote.abi.json (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote.abi.json ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.swiftmodule/x86_64-apple-ios-simulator.swiftdoc ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote.swiftdoc (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote.swiftdoc ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote.swiftsourceinfo (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote.swiftsourceinfo ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+SwiftExplicitDependencyGeneratePcm arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules/SwiftUI-CYAW8UY0FSW7UW8Q5W8V0XFUS.pcm
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ GlassNote (in target 'GlassNote' from project 'SmoothieBook')
+
+SwiftCompile normal arm64 (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    
+
+SwiftCompile normal arm64 Compiling\ GeneratedAssetSymbols.swift ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'GlassNote' from project 'SmoothieBook')
+
+SwiftCompile normal arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-SwiftPerFileCompile GeneratedAssetSymbols.swift
+
+SwiftCompile normal arm64 Compiling\ Koru.swift ./output/concepts15nov/03_slots/03_smoothie_book/Sources/Koru.swift (in target 'GlassNote' from project 'SmoothieBook')
+
+SwiftCompile normal arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Sources/Koru.swift (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-SwiftPerFileCompile Koru.swift
+
+./output/concepts15nov/03_slots/03_smoothie_book/Sources/Koru.swift:68:198: error: '==' is not a postfix unary operator
+66 |   for (k,n) in basket {add(k,n)}
+67 |   for d in dates {for s in 0..<2 {if let (id,n)=planned(d,s){add(id,n)}}}
+68 |   return sums.compactMap {k,v in guard let i=B7.ingredients.first(where:{$0.id==k}),!missingOnly || !fridge.contains(k) else{return nil};return (i,v)}.sorted{$0.0.n.localizedStandardCompare($1.0.n)== .orderedAscending}
+   |                                                                                                                                                                                                      `- error: '==' is not a postfix unary operator
+69 |  }
+70 | }
+SwiftCompile normal arm64 Compiling\ Sprig.swift ./output/concepts15nov/03_slots/03_smoothie_book/Sources/Sprig.swift (in target 'GlassNote' from project 'SmoothieBook')
+
+SwiftCompile normal arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Sources/Sprig.swift (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-SwiftPerFileCompile Sprig.swift
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for GlassNote (in target 'GlassNote' from project 'SmoothieBook')
+
+SwiftDriver\ Compilation\ Requirements GlassNote normal arm64 com.apple.xcode.tools.swift.compiler (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name GlassNote -Onone @./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote.SwiftFileList -DORCHARD_EXTENSION -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.4-simulator -g -module-cache-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -index-store-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Index.noindex/DataStore -swift-version 5 -I ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator -F ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64 -c -j18 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/ModuleCache.noindex -sdk-module-cache-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote_const_extract_protocols.json -Xcc -iquote -Xcc ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-generated-files.hmap -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-own-target-headers.hmap -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-all-target-headers.hmap -Xcc -iquote -Xcc ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/GlassNote-project-headers.hmap -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources-normal/arm64 -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources/arm64 -Xcc -I./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources -emit-objc-header -emit-objc-header-path ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote-Swift.h -working-directory ./output/concepts15nov/03_slots/03_smoothie_book -experimental-emit-module-separately -disable-cmo
+
+Copy ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.swiftmodule/arm64-apple-ios-simulator.swiftmodule ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote.swiftmodule (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote.swiftmodule ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+SwiftMergeGeneratedHeaders ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources/GlassNote-Swift.h ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote-Swift.h ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote-Swift.h (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-swiftHeaderTool -arch arm64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote-Swift.h -arch x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/x86_64/GlassNote-Swift.h -o ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/DerivedSources/GlassNote-Swift.h
+
+Copy ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.swiftmodule/arm64-apple-ios-simulator.swiftdoc ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote.swiftdoc (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote.swiftdoc ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.swiftmodule/arm64-apple-ios-simulator.abi.json ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote.abi.json (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote.abi.json ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote.swiftsourceinfo (in target 'GlassNote' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/GlassNote.build/Objects-normal/arm64/GlassNote.swiftsourceinfo ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/GlassNote.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+MkDir ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/assetcatalog_output/thinned (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    /bin/mkdir -p ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/assetcatalog_output/thinned
+
+MkDir ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/assetcatalog_output/unthinned (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    /bin/mkdir -p ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/assetcatalog_output/unthinned
+
+GenerateAssetSymbols ./output/concepts15nov/03_slots/03_smoothie_book/Resources/Palette.xcassets (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool ./output/concepts15nov/03_slots/03_smoothie_book/Resources/Palette.xcassets --compile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/OrchardLeaf.app --output-format human-readable-text --notices --warnings --export-dependency-info ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/assetcatalog_dependencies --output-partial-info-plist ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 17.4 --platform iphonesimulator --bundle-identifier app.orchardledger.c53f81 --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+2026-11-15 12:30:44.769 ibtoold[37624:6180808] CoreSimulatorService connection became invalid.  Simulator services will no longer be available.
+2026-11-15 12:30:44.905 ibtoold[37624:6182155] Logging connecton invalid: <OS_xpc_error: <dictionary: 0x1eacd6600> { count = 1, transaction: 0, voucher = 0x0, contents =
+	"XPCErrorDescription" => <string: 0x1eacd6740> { string cache = 0x0, length = 18, contents = "Connection invalid" }
+}>
+2026-11-15 12:30:44.905 ibtoold[37624:6181822] Error opening log file (./Library/Logs/CoreSimulator/CoreSimulator.com.apple.ibtool.log): Operation not permitted
+[-[SimServiceContext sendRequest:]:2131] ERROR : Unable to deliver request ({
+    "developer_dir" = "/Applications/Xcode.app/Contents/Developer";
+    request = "set_developer_dir";
+}) because we are not connected to CoreSimulatorService.
+
+CompileAssetCatalogVariant thinned ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Products/Debug-iphonesimulator/OrchardLeaf.app ./output/concepts15nov/03_slots/03_smoothie_book/Resources/Palette.xcassets (in target 'OrchardLeaf' from project 'SmoothieBook')
+    cd ./output/concepts15nov/03_slots/03_smoothie_book
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool ./output/concepts15nov/03_slots/03_smoothie_book/Resources/Palette.xcassets --compile ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/assetcatalog_dependencies_thinned --output-partial-info-plist ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardLeaf.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 17.4 --platform iphonesimulator
+2026-11-15 12:30:43.660 ibtoold[37625:6181444] CoreSimulatorService connection became invalid.  Simulator services will no longer be available.
+
+SwiftDriverJobDiscovery normal x86_64 Compiling GeneratedAssetSymbols.swift (in target 'GlassNote' from project 'SmoothieBook')
+
+PruneExplicitPrecompiledModules ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules ./output/concepts15nov/03_slots/03_smoothie_book/Artifacts/DerivedData/SDKExplicitPrecompiledModules
+
+
+Result bundle written to path:
+	./output/concepts15nov/03_slots/03_smoothie_book/QA/Build-01.xcresult
+
+** BUILD FAILED **
+
+
+The following build commands failed:
+	SwiftCompile normal x86_64 Compiling\ Koru.swift ./output/concepts15nov/03_slots/03_smoothie_book/Sources/Koru.swift (in target 'GlassNote' from project 'SmoothieBook')
+	SwiftCompile normal x86_64 ./output/concepts15nov/03_slots/03_smoothie_book/Sources/Koru.swift (in target 'GlassNote' from project 'SmoothieBook')
+	Building project SmoothieBook with scheme SmoothieBook and configuration Debug
+(3 failures)

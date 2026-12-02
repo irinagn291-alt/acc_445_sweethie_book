@@ -1,0 +1,86 @@
+{
+  "phase": "finished_iPad-sweethie-quality-retry2",
+  "productImplemented": true,
+  "debugBuild": "passed",
+  "testBundleBuild": "passed",
+  "deviceArchive": "passed",
+  "hostModelTests": {
+    "executed": 4,
+    "failures": 0
+  },
+  "uiTests": "pantry_scenario_passed",
+  "updatedAt": "2026-12-02T02:44:22.934625+00:00",
+  "iPhone-sweethie-01": {
+    "testExitCode": 0
+  },
+  "iPad-sweethie-01": {
+    "testExitCode": 65
+  },
+  "iPad-sweethie-01-retry2": {
+    "testExitCode": 0
+  },
+  "iPad-sweethie-01-scheduled": {
+    "testExitCode": 0
+  },
+  "iPhone-sweethie-02": {
+    "testExitCode": 0
+  },
+  "iPad-sweethie-02": {
+    "testExitCode": 0
+  },
+  "baselineReason": "Execution interrupted while waiting for the shared factory simulator queue; no simulator was assigned.",
+  "acceptedUIRuns": {
+    "iPhone 18 Pro": "iPhone-sweethie-02",
+    "iPad Pro 13\u2033": "iPad-sweethie-02"
+  },
+  "iPhone-sweethie-bar-01": {
+    "testExitCode": 65
+  },
+  "iPhone-sweethie-bar-01-retry2": {
+    "testExitCode": 65
+  },
+  "iPhone-sweethie-bar-01-retry3": {
+    "testExitCode": 0
+  },
+  "iPad-sweethie-bar-01": {
+    "testExitCode": 65
+  },
+  "iPhone-sweethie-bar-brand": {
+    "testExitCode": 65
+  },
+  "iPhone-sweethie-bar-brand-retry2": {
+    "testExitCode": 0
+  },
+  "iPad-sweethie-bar-brand": {
+    "testExitCode": 0
+  },
+  "iPad-sweethie-bar-widget": {
+    "testExitCode": 0
+  },
+  "visualQA": {
+    "iPhoneFull": "iPhone-sweethie-bar-01-retry3",
+    "iPadRegression": "iPad-sweethie-bar-01",
+    "acceptedMainAndBrand": {
+      "iPhone": "iPhone-sweethie-bar-brand-retry2",
+      "iPad": "iPad-sweethie-bar-brand"
+    },
+    "widgetInstallation": {
+      "iPhone": "iPhone-sweethie-bar-01-retry3",
+      "iPad": "iPad-sweethie-bar-widget2"
+    },
+    "overview": "VisualReview/overview.png",
+    "bundleBrandAudit": "visual-brand-bundle-audit.json"
+  },
+  "iPad-sweethie-bar-widget2": {
+    "testExitCode": 0
+  },
+  "iPhone-sweethie-quality": {
+    "testExitCode": 0
+  },
+  "iPad-sweethie-quality": {
+    "testExitCode": 65
+  },
+  "iPad-sweethie-quality-retry2": {
+    "testExitCode": 0
+  }
+}

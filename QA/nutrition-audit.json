@@ -1,0 +1,110 @@
+[
+  {
+    "id": "strawberry",
+    "estimatedNutrition": {
+      "kcal": 159.4,
+      "protein": 11.38,
+      "carbs": 25.14,
+      "fat": 2.58
+    }
+  },
+  {
+    "id": "mango",
+    "estimatedNutrition": {
+      "kcal": 168.5,
+      "protein": 2.75,
+      "carbs": 41.05,
+      "fat": 1.0
+    }
+  },
+  {
+    "id": "banana",
+    "estimatedNutrition": {
+      "kcal": 290.3,
+      "protein": 16.94,
+      "carbs": 47.99,
+      "fat": 4.53
+    }
+  },
+  {
+    "id": "green",
+    "estimatedNutrition": {
+      "kcal": 150.2,
+      "protein": 2.56,
+      "carbs": 38.44,
+      "fat": 0.66
+    }
+  },
+  {
+    "id": "blueberry",
+    "estimatedNutrition": {
+      "kcal": 166.6,
+      "protein": 2.8,
+      "carbs": 36.34,
+      "fat": 2.76
+    }
+  },
+  {
+    "id": "cocoa",
+    "estimatedNutrition": {
+      "kcal": 314.84,
+      "protein": 13.79,
+      "carbs": 40.27,
+      "fat": 15.0
+    }
+  },
+  {
+    "id": "pineapple",
+    "estimatedNutrition": {
+      "kcal": 90.75,
+      "protein": 1.37,
+      "carbs": 23.64,
+      "fat": 0.24
+    }
+  },
+  {
+    "id": "apple",
+    "estimatedNutrition": {
+      "kcal": 265.22,
+      "protein": 9.91,
+      "carbs": 47.38,
+      "fat": 5.54
+    }
+  },
+  {
+    "id": "pear",
+    "estimatedNutrition": {
+      "kcal": 95.6,
+      "protein": 1.54,
+      "carbs": 24.3,
+      "fat": 0.3
+    }
+  },
+  {
+    "id": "cherry",
+    "estimatedNutrition": {
+      "kcal": 231.8,
+      "protein": 14.08,
+      "carbs": 41.58,
+      "fat": 2.75
+    }
+  },
+  {
+    "id": "carrot",
+    "estimatedNutrition": {
+      "kcal": 111.2,
+      "protein": 2.23,
+      "carbs": 27.28,
+      "fat": 0.35
+    }
+  },
+  {
+    "id": "peach",
+    "estimatedNutrition": {
+      "kcal": 221.9,
+      "protein": 15.87,
+      "carbs": 32.47,
+      "fat": 4.03
+    }
+  }
+]

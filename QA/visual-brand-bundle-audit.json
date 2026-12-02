@@ -1,0 +1,56 @@
+{
+  "bundle": "Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardLeaf.app",
+  "CFBundleDisplayName": "Sweethie Book",
+  "bundleID": "com.smoothiebook.app",
+  "nameCodePoints": [
+    "U+0053",
+    "U+0077",
+    "U+0065",
+    "U+0065",
+    "U+0074",
+    "U+0068",
+    "U+0069",
+    "U+0065",
+    "U+0020",
+    "U+0042",
+    "U+006F",
+    "U+006F",
+    "U+006B"
+  ],
+  "launchStoryboard": "LaunchScreen",
+  "compiledLaunchWordmark": "Sweethie Book",
+  "widgetCFBundleDisplayName": "Sweethie Book",
+  "embeddedWatchApp": false,
+  "locales": {
+    "en": {
+      "CFBundleDisplayName": "Sweethie Book",
+      "WidgetKit display name": "Sweethie Book",
+      "Reminders note": "A drink planned in Sweethie Book."
+    },
+    "de": {
+      "CFBundleDisplayName": "Sweethie Book",
+      "WidgetKit display name": "Sweethie Book",
+      "Reminders note": "Ein in Sweethie Book geplantes Getränk."
+    },
+    "pt-BR": {
+      "CFBundleDisplayName": "Sweethie Book",
+      "WidgetKit display name": "Sweethie Book",
+      "Reminders note": "Uma bebida planejada no Sweethie Book."
+    },
+    "fr": {
+      "CFBundleDisplayName": "Sweethie Book",
+      "WidgetKit display name": "Sweethie Book",
+      "Reminders note": "Une boisson prévue dans Sweethie Book."
+    },
+    "es": {
+      "CFBundleDisplayName": "Sweethie Book",
+      "WidgetKit display name": "Sweethie Book",
+      "Reminders note": "Una bebida prevista en Sweethie Book."
+    },
+    "it": {
+      "CFBundleDisplayName": "Sweethie Book",
+      "WidgetKit display name": "Sweethie Book",
+      "Reminders note": "Una bevanda pianificata in Sweethie Book."
+    }
+  }
+}

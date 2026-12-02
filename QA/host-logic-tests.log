@@ -1,0 +1,13 @@
+Test Suite 'QaK7' started at 2026-12-02 03:23:23.002.
+Test Case '-[LogicChecks.QaK7 testCatalogArithmeticAndCalendar]' started.
+Test Case '-[LogicChecks.QaK7 testCatalogArithmeticAndCalendar]' passed (1.211 seconds).
+Test Case '-[LogicChecks.QaK7 testJournalMigrationStockAndRewards]' started.
+Test Case '-[LogicChecks.QaK7 testJournalMigrationStockAndRewards]' passed (0.002 seconds).
+Test Case '-[LogicChecks.QaK7 testMergePreservesNewerEditsAndDeletion]' started.
+Test Case '-[LogicChecks.QaK7 testMergePreservesNewerEditsAndDeletion]' passed (0.000 seconds).
+Test Case '-[LogicChecks.QaK7 testTier1LanguageResolutionAndRegionalFormatting]' started.
+Test Case '-[LogicChecks.QaK7 testTier1LanguageResolutionAndRegionalFormatting]' passed (0.016 seconds).
+Test Case '-[LogicChecks.QaK7 testVolumeExclusionsAndCatalog]' started.
+Test Case '-[LogicChecks.QaK7 testVolumeExclusionsAndCatalog]' passed (0.005 seconds).
+Test Suite 'QaK7' passed at 2026-12-02 03:23:24.257.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 1.234 (1.255) seconds

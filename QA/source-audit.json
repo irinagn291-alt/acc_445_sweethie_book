@@ -1,0 +1,42 @@
+{
+  "concepts15nov/README.md": false,
+  "concepts15nov/03_slots/03_smoothie_book.md": true,
+  "swiftFiles": 6,
+  "swiftBudget": true,
+  "machinePathsInSource": [],
+  "otherProjectsCompared": 83,
+  "identityCollisions": [],
+  "missingLiteralLocalizations": {
+    "da": [],
+    "de": [],
+    "en": [],
+    "es": [],
+    "fi": [],
+    "fr-CA": [],
+    "fr": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "nb": [],
+    "nl": [],
+    "pt-BR": [],
+    "sv": []
+  },
+  "localeKeyParity": true,
+  "forbiddenUIWords": [],
+  "catalogPhotos": 100,
+  "uniqueCatalogPhotos": 100,
+  "catalogPhotoCoverage": true,
+  "appCapabilities": {
+    "com.apple.security.application-groups": [
+      "group.com.smoothiebook.app"
+    ],
+    "aps-environment": "development"
+  },
+  "widgetCapabilities": {
+    "com.apple.security.application-groups": [
+      "group.com.smoothiebook.app"
+    ]
+  },
+  "passed": false
+}

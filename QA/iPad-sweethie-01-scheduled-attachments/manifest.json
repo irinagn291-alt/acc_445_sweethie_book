@@ -1,0 +1,44 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8B7C6551-BADB-415D-8C7A-550B2C76669A",
+        "deviceName" : "GF isolated manual-qa 933ed34778fa48e5b8584cb6cd37fb72 iPad Pro 13-inch (M5)",
+        "exportedFileName" : "898CF97A-5BF4-492F-8F6B-9BFCB0953324.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "sweethie-journal_0_B626228F-5923-4149-91A3-DAFD9FE24523.png",
+        "timestamp" : 1796161518.484
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8B7C6551-BADB-415D-8C7A-550B2C76669A",
+        "deviceName" : "GF isolated manual-qa 933ed34778fa48e5b8584cb6cd37fb72 iPad Pro 13-inch (M5)",
+        "exportedFileName" : "EDE309E9-E42F-4FB1-80F4-99E3277203ED.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "sweethie-swapped-amounts_0_3146AC00-C14B-4EE2-BF05-196D3E2022B1.png",
+        "timestamp" : 1796161508.148
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8B7C6551-BADB-415D-8C7A-550B2C76669A",
+        "deviceName" : "GF isolated manual-qa 933ed34778fa48e5b8584cb6cd37fb72 iPad Pro 13-inch (M5)",
+        "exportedFileName" : "CFDE8211-E291-4936-BA24-39D60CCBA03E.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "sweethie-comparison_0_50A18DB8-7B78-4DAC-97A2-CEA870A5807B.png",
+        "timestamp" : 1796161505.036
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8B7C6551-BADB-415D-8C7A-550B2C76669A",
+        "deviceName" : "GF isolated manual-qa 933ed34778fa48e5b8584cb6cd37fb72 iPad Pro 13-inch (M5)",
+        "exportedFileName" : "69D687F1-7407-4BA3-A93D-1D312DA0C303.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "sweethie-250ml_0_AAD9B12A-FC11-46D4-82FA-E38775B11E27.png",
+        "timestamp" : 1796161492.806
+      }
+    ],
+    "testIdentifier" : "QaK7/testPantryBlendAtTwoVolumesAndJournal()",
+    "testIdentifierURL" : "test://com.apple.xcode/SmoothieBook/OrchardChecks/QaK7/testPantryBlendAtTwoVolumesAndJournal"
+  }
+]

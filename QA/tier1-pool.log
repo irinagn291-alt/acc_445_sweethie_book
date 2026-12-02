@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/Users/belzephyrus/Documents/gambling_factory/gf/genesis/simulator_pool.py", line 93, in activity_slot
+    fcntl.flock(handle.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 35] Resource temporarily unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/belzephyrus/Documents/gambling_factory/gf/genesis/simulator_pool.py", line 434, in <module>
+    sys.exit(run_with_simulator(sys.argv[1:]))
+  File "/Users/belzephyrus/Documents/gambling_factory/gf/genesis/simulator_pool.py", line 418, in run_with_simulator
+    with activity_slot(), session("manual-qa") as owner:
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 117, in __enter__
+    return next(self.gen)
+  File "/Users/belzephyrus/Documents/gambling_factory/gf/genesis/simulator_pool.py", line 106, in activity_slot
+    time.sleep(.1)
+KeyboardInterrupt

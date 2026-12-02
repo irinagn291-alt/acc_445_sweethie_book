@@ -1,0 +1,358 @@
+{
+  "marketToResource": {
+    "en-US": "en",
+    "en-GB": "en",
+    "en-CA": "en",
+    "en-AU": "en",
+    "fr-CA": "fr-CA",
+    "de-DE": "de",
+    "fr-FR": "fr",
+    "it-IT": "it",
+    "nl-NL": "nl",
+    "ja-JP": "ja",
+    "ko-KR": "ko",
+    "sv-SE": "sv",
+    "da-DK": "da",
+    "nb-NO": "nb",
+    "fi-FI": "fi"
+  },
+  "fallback": "en-US",
+  "bundles": {
+    "OrchardLeaf.app": {
+      "bundleID": "com.smoothiebook.app",
+      "displayName": "Sweethie Book",
+      "developmentLanguage": "en",
+      "resources": {
+        "da": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "de": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "en": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "es": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "fi": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "fr": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "fr-CA": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "it": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "ja": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "ko": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "nb": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "nl": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "pt-BR": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "sv": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        }
+      },
+      "catalogs": {
+        "Drinks.json": {
+          "ids": 100,
+          "languages": [
+            "da",
+            "de",
+            "en",
+            "es",
+            "fi",
+            "fr",
+            "it",
+            "ja",
+            "ko",
+            "nb",
+            "nl",
+            "pt-BR",
+            "sv"
+          ],
+          "idSHA256": "d289c5ced0204101f71dc5c569416d9b59763da7fd95239040d2ca2e997d69c9"
+        },
+        "Pantry.json": {
+          "ids": 24,
+          "languages": [
+            "da",
+            "de",
+            "en",
+            "es",
+            "fi",
+            "fr",
+            "it",
+            "ja",
+            "ko",
+            "nb",
+            "nl",
+            "pt-BR",
+            "sv"
+          ],
+          "idSHA256": "36a07dbf6dfd1815b02d8779b84aed6313d0a33846dbe19e66e582ec5c844bd7"
+        }
+      }
+    },
+    "GlassNote.appex": {
+      "bundleID": "com.smoothiebook.app.glassnote",
+      "displayName": "Sweethie Book",
+      "developmentLanguage": "en",
+      "resources": {
+        "da": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "de": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "en": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "es": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "fi": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "fr": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "fr-CA": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "it": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "ja": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "ko": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "nb": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "nl": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "pt-BR": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        },
+        "sv": {
+          "interfaceKeys": 198,
+          "infoPlistKeys": [
+            "CFBundleDisplayName",
+            "NSRemindersFullAccessUsageDescription",
+            "NSRemindersUsageDescription"
+          ]
+        }
+      },
+      "catalogs": {
+        "Drinks.json": {
+          "ids": 100,
+          "languages": [
+            "da",
+            "de",
+            "en",
+            "es",
+            "fi",
+            "fr",
+            "it",
+            "ja",
+            "ko",
+            "nb",
+            "nl",
+            "pt-BR",
+            "sv"
+          ],
+          "idSHA256": "d289c5ced0204101f71dc5c569416d9b59763da7fd95239040d2ca2e997d69c9"
+        },
+        "Pantry.json": {
+          "ids": 24,
+          "languages": [
+            "da",
+            "de",
+            "en",
+            "es",
+            "fi",
+            "fr",
+            "it",
+            "ja",
+            "ko",
+            "nb",
+            "nl",
+            "pt-BR",
+            "sv"
+          ],
+          "idSHA256": "36a07dbf6dfd1815b02d8779b84aed6313d0a33846dbe19e66e582ec5c844bd7"
+        }
+      }
+    }
+  },
+  "compiledLaunchWordmark": "Sweethie Book",
+  "brandCodePoints": [
+    "U+0053",
+    "U+0077",
+    "U+0065",
+    "U+0065",
+    "U+0074",
+    "U+0068",
+    "U+0069",
+    "U+0065",
+    "U+0020",
+    "U+0042",
+    "U+006F",
+    "U+006F",
+    "U+006B"
+  ],
+  "embeddedWatchApp": false,
+  "passed": true
+}

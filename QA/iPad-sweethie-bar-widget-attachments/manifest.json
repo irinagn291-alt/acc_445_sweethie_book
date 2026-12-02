@@ -1,0 +1,26 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9D72B5A0-263F-4300-BCD7-4BB2FE682CF3",
+        "deviceName" : "GF isolated manual-qa 012b449f708b4d08bc0d62c001deea0b iPad Pro 13-inch (M5)",
+        "exportedFileName" : "B4D7159B-3A2E-4B2E-BB7E-B2630B0905AA.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "widget-context-menu_0_D1D109F2-BE16-4B05-9E22-BA7D6B8E7BD8.png",
+        "timestamp" : 1796168777.979
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9D72B5A0-263F-4300-BCD7-4BB2FE682CF3",
+        "deviceName" : "GF isolated manual-qa 012b449f708b4d08bc0d62c001deea0b iPad Pro 13-inch (M5)",
+        "exportedFileName" : "87E14CCF-B5CD-4CE0-9251-513BA698ACA8.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "widget-context-accessibility_0_C3F59A83-E3A8-4CF7-B564-A83C4AA02EBE.txt",
+        "timestamp" : 1796168777.769
+      }
+    ],
+    "testIdentifier" : "QaK7/testWidgetsInHomeGallery()",
+    "testIdentifierURL" : "test://com.apple.xcode/SmoothieBook/OrchardChecks/QaK7/testWidgetsInHomeGallery"
+  }
+]

@@ -1,0 +1,4 @@
+QA/iPad-sweethie-bar-brand-intro-raw.mp4 filter=lfs diff=lfs merge=lfs -text
+QA/iPad-sweethie-quality-retry2-intro-raw.mp4 filter=lfs diff=lfs merge=lfs -text
+QA/iPad-sweethie-bar-01-intro-raw.mp4 filter=lfs diff=lfs merge=lfs -text
+QA/iPad-sweethie-quality-intro-raw.mp4 filter=lfs diff=lfs merge=lfs -text

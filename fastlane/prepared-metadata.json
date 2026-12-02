@@ -1,0 +1,33 @@
+{
+  "version": "049b688175da4d4da5129720ed6ad86a",
+  "locales": [
+    "en-GB",
+    "en-US",
+    "zh-Hant",
+    "ar-SA"
+  ],
+  "files": {
+    "metadata/review_information/notes.txt": "6c4599461f00d3be460027216fbe2b76f632cd0416d61494fe9f104714a0b7dc",
+    "metadata/primary_category.txt": "06eeacb5e4d94f68585720337ef8b65d3a5458fb285e406105f2436fc07bacc9",
+    "metadata/en-GB/subtitle.txt": "18f45a83e3f5d472330bd8f059679c77cd1b575aab22a7db3d2d15784f496b95",
+    "metadata/en-GB/description.txt": "a73127a577073ae85a514106c7f7f36c09374c32b60fd7feecbfa27691cca9f0",
+    "metadata/en-GB/keywords.txt": "5c5d0fafa7c416a952a52bb263ebd8f0dde4d982d4281bf42089c8a43b8c8840",
+    "metadata/en-GB/promotional_text.txt": "b854a3f9f65aa0362bf6269ab724c6ec1fc96f7eba022b7901a2ac7b892c760e",
+    "metadata/en-GB/release_notes.txt": "50661000d555a4c18232a345f8ac2dafb8d2db1c605bd4ac42d3964e93690b31",
+    "metadata/en-US/subtitle.txt": "18f45a83e3f5d472330bd8f059679c77cd1b575aab22a7db3d2d15784f496b95",
+    "metadata/en-US/description.txt": "1268886806ebc37d6f57a9f749c2e3c0bc5ec8e9fb40ed2c10f2b054efd6a60f",
+    "metadata/en-US/keywords.txt": "b4afb9f8e48f8411f36db9e8d9d3106116ccbf0e29357b6f6ec292ebcaf33527",
+    "metadata/en-US/promotional_text.txt": "9edfe3419cfb1fd6d1051d1d9aa30f3335fda53ff4b66cf70965f49f5c8ee583",
+    "metadata/en-US/release_notes.txt": "72aac65293aa4df1fde75580f60609b5027bdd182661a3bddcc180dcf29a621c",
+    "metadata/zh-Hant/subtitle.txt": "027414984549f014e0a371c47963ec7cb2058c7a1d31e919f361f0783259c2c9",
+    "metadata/zh-Hant/description.txt": "ad78569c49cf4d71400274ece613ebb25f55f517cf4d0213b6c387e276fdf237",
+    "metadata/zh-Hant/keywords.txt": "21da665332f7fd46b042c6e08d7d42e46b30dbb255a93988f7e28a7a56cfba03",
+    "metadata/zh-Hant/promotional_text.txt": "08debc918112d5762e95fd340a8389adf8d3b9c71f155781c5171ef456bf40fe",
+    "metadata/zh-Hant/release_notes.txt": "4f68bff282cac645a00236ac0ebd8a451b4f0dacb1ebc4b69cb64568c79fa63f",
+    "metadata/ar-SA/subtitle.txt": "cb01f3dafd1e9ee9d13b73cfffc7fd186e0fe7fee6ec455a7b98ead34420eb62",
+    "metadata/ar-SA/description.txt": "49d6e42d33e883bc45c8d1e7cb077949c9f7df09f8e8b924d4440030cb173487",
+    "metadata/ar-SA/keywords.txt": "e3004150f4413088ea414cd983b58bfba7e038c7724a604b1d0284f49ca60ba3",
+    "metadata/ar-SA/promotional_text.txt": "e45b45615295b0ae16ee8ec9f56c461d73bceb2ed470273ba8d594f8eee94564",
+    "metadata/ar-SA/release_notes.txt": "3a2ccc830fe29bae4b942477e136337ec423ae486513a32e0195395dd287bbd1"
+  }
+}

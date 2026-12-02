@@ -1,0 +1,7 @@
+Test Suite 'QaK7' started at 2026-11-15 15:17:33.235.
+Test Case '-[LogicChecks.QaK7 testCatalogArithmeticAndCalendar]' started.
+Test Case '-[LogicChecks.QaK7 testCatalogArithmeticAndCalendar]' passed (0.086 seconds).
+Test Case '-[LogicChecks.QaK7 testMergePreservesNewerEditsAndDeletion]' started.
+Test Case '-[LogicChecks.QaK7 testMergePreservesNewerEditsAndDeletion]' passed (0.000 seconds).
+Test Suite 'QaK7' passed at 2026-11-15 15:17:33.323.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.086 (0.088) seconds

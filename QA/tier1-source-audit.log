@@ -1,0 +1,46 @@
+{
+  "concepts15nov/README.md": false,
+  "concepts15nov/03_slots/03_smoothie_book.md": true,
+  "swiftFiles": 6,
+  "swiftBudget": true,
+  "machinePathsInSource": [],
+  "otherProjectsCompared": 83,
+  "identityCollisions": [],
+  "missingLiteralLocalizations": {
+    "da": [],
+    "de": [],
+    "en": [],
+    "es": [],
+    "fi": [],
+    "fr-CA": [],
+    "fr": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "nb": [],
+    "nl": [],
+    "pt-BR": [],
+    "sv": []
+  },
+  "localeKeyParity": true,
+  "forbiddenUIWords": [],
+  "catalogPhotos": 100,
+  "uniqueCatalogPhotos": 100,
+  "catalogPhotoCoverage": true,
+  "appCapabilities": {
+    "com.apple.security.application-groups": [
+      "group.com.smoothiebook.app"
+    ],
+    "aps-environment": "development"
+  },
+  "widgetCapabilities": {
+    "com.apple.security.application-groups": [
+      "group.com.smoothiebook.app"
+    ]
+  },
+  "passed": false
+}
+Traceback (most recent call last):
+  File "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Tools/audit.py", line 121, in <module>
+    (P/'QA/source-audit.json').write_text(json.dumps(checks,ensure_ascii=False,indent=2)+'\n');print(json.dumps(checks,ensure_ascii=False,indent=2));assert checks['passed']
+AssertionError

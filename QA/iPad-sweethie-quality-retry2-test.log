@@ -1,0 +1,1180 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project SmoothieBook.xcodeproj -scheme SmoothieBook -configuration Debug -derivedDataPath Artifacts/QADerivedData -resultBundlePath QA/iPad-sweethie-quality-retry2.xcresult -destination id=E127AF05-3D0A-4EF7-9B5B-0C5B1923F011 -jobs 2 -parallel-testing-enabled NO -test-timeouts-enabled YES -default-test-execution-time-allowance 180 -maximum-test-execution-time-allowance 240 "-only-testing:OrchardChecks/QaK7/testIntroCarouselAndSkip" "-only-testing:OrchardChecks/QaK7/testMainJourneyAndRelaunch" "-only-testing:OrchardChecks/QaK7/testPantryBlendAtTwoVolumesAndJournal" "-only-testing:OrchardChecks/QaK7/testTier1VisualLanguages" CODE_SIGN_IDENTITY=- CODE_SIGNING_ALLOWED=YES test
+
+Build settings from command line:
+    CODE_SIGN_IDENTITY = -
+    CODE_SIGNING_ALLOWED = YES
+
+Writing result bundle at path:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/QA/iPad-sweethie-quality-retry2.xcresult
+
+Build Preparation
+Build task concurrency set to 2 via user default IDEBuildOperationMaxNumberOfConcurrentCompileTasks
+
+note: Using codesigning identity override: -
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (3 targets)
+    Target 'OrchardChecks' in project 'SmoothieBook'
+        ➜ Explicit dependency on target 'OrchardLeaf' in project 'SmoothieBook'
+    Target 'OrchardLeaf' in project 'SmoothieBook'
+        ➜ Explicit dependency on target 'GlassNote' in project 'SmoothieBook'
+    Target 'GlassNote' in project 'SmoothieBook' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/SmoothieBook.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -o /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+
+SwiftDriver OrchardChecks normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name OrchardChecks -Onone @/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target x86_64-apple-ios17.4-simulator -g -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -index-store-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -emit-localized-strings -emit-localized-strings-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64 -c -j18 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks_const_extract_protocols.json -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-generated-files.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-own-target-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-all-target-headers.hmap -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-project-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/DerivedSources-normal/x86_64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/DerivedSources/x86_64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks-Swift.h -working-directory /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver OrchardChecks normal arm64 com.apple.xcode.tools.swift.compiler (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name OrchardChecks -Onone @/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.4-simulator -g -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -index-store-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -emit-localized-strings -emit-localized-strings-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64 -c -j18 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks_const_extract_protocols.json -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-generated-files.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-own-target-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-all-target-headers.hmap -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-project-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/DerivedSources-normal/arm64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/DerivedSources/arm64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks-Swift.h -working-directory /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book -experimental-emit-module-separately -disable-cmo
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ OrchardChecks (in target 'OrchardChecks' from project 'SmoothieBook')
+
+SwiftCompile normal x86_64 (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ OrchardChecks (in target 'OrchardChecks' from project 'SmoothieBook')
+
+SwiftCompile normal arm64 (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    
+
+SwiftCompile normal x86_64 Compiling\ Checks.swift /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/QA/Checks.swift (in target 'OrchardChecks' from project 'SmoothieBook')
+
+SwiftCompile normal x86_64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/QA/Checks.swift (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    builtin-SwiftPerFileCompile Checks.swift
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for OrchardChecks (in target 'OrchardChecks' from project 'SmoothieBook')
+
+SwiftDriver\ Compilation\ Requirements OrchardChecks normal arm64 com.apple.xcode.tools.swift.compiler (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name OrchardChecks -Onone @/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.4-simulator -g -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -index-store-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -emit-localized-strings -emit-localized-strings-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64 -c -j18 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks_const_extract_protocols.json -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-generated-files.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-own-target-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-all-target-headers.hmap -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-project-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/DerivedSources-normal/arm64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/DerivedSources/arm64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks-Swift.h -working-directory /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book -experimental-emit-module-separately -disable-cmo
+
+SwiftCompile normal arm64 Compiling\ Checks.swift /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/QA/Checks.swift (in target 'OrchardChecks' from project 'SmoothieBook')
+
+SwiftCompile normal arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/QA/Checks.swift (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    builtin-SwiftPerFileCompile Checks.swift
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for OrchardChecks (in target 'OrchardChecks' from project 'SmoothieBook')
+
+SwiftDriver\ Compilation\ Requirements OrchardChecks normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name OrchardChecks -Onone @/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target x86_64-apple-ios17.4-simulator -g -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -index-store-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -emit-localized-strings -emit-localized-strings-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64 -c -j18 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks_const_extract_protocols.json -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-generated-files.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-own-target-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-all-target-headers.hmap -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-project-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/DerivedSources-normal/x86_64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/DerivedSources/x86_64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks-Swift.h -working-directory /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Checks.swift (in target 'OrchardChecks' from project 'SmoothieBook')
+
+Copy /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks.swiftsourceinfo (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks.swiftsourceinfo /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriver\ Compilation OrchardChecks normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name OrchardChecks -Onone @/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target x86_64-apple-ios17.4-simulator -g -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -index-store-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -emit-localized-strings -emit-localized-strings-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64 -c -j18 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks_const_extract_protocols.json -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-generated-files.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-own-target-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-all-target-headers.hmap -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-project-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/DerivedSources-normal/x86_64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/DerivedSources/x86_64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks-Swift.h -working-directory /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book -experimental-emit-module-separately -disable-cmo
+
+Copy /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks.swiftmodule/x86_64-apple-ios-simulator.abi.json /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks.abi.json (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks.abi.json /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks.abi.json (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks.abi.json /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks.swiftsourceinfo (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks.swiftsourceinfo /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+Ld /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/Binary/OrchardChecks normal x86_64 (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios17.4-simulator -bundle -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -Os -Xlinker -no_warn_duplicate_libraries -L/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator -L/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -filelist /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks_lto.o -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks.swiftmodule -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks.xctest-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks.xctest-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/Binary/OrchardChecks
+
+SwiftDriverJobDiscovery normal arm64 Compiling Checks.swift (in target 'OrchardChecks' from project 'SmoothieBook')
+
+SwiftDriver\ Compilation OrchardChecks normal arm64 com.apple.xcode.tools.swift.compiler (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name OrchardChecks -Onone @/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.4-simulator -g -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -index-store-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -emit-localized-strings -emit-localized-strings-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64 -c -j18 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks_const_extract_protocols.json -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-generated-files.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-own-target-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-all-target-headers.hmap -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks-project-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/DerivedSources-normal/arm64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/DerivedSources/arm64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks-Swift.h -working-directory /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/Binary/OrchardChecks normal arm64 (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.4-simulator -bundle -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -Os -Xlinker -no_warn_duplicate_libraries -L/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator -L/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -filelist /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks_lto.o -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks.swiftmodule -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks.xctest-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks.xctest-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/Binary/OrchardChecks
+
+CreateUniversalBinary /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks-Runner.app/PlugIns/OrchardChecks.xctest/OrchardChecks normal arm64\ x86_64 (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/Binary/OrchardChecks /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/Binary/OrchardChecks -output /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks-Runner.app/PlugIns/OrchardChecks.xctest/OrchardChecks
+
+CopySwiftLibs /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks-Runner.app/PlugIns/OrchardChecks.xctest (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks-Runner.app/PlugIns/OrchardChecks.xctest/OrchardChecks --scan-folder /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks-Runner.app/PlugIns/OrchardChecks.xctest/Frameworks --scan-folder /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks-Runner.app/PlugIns/OrchardChecks.xctest/PlugIns --scan-folder /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks-Runner.app/PlugIns/OrchardChecks.xctest/SystemExtensions --scan-folder /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks-Runner.app/PlugIns/OrchardChecks.xctest/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.L9KO4x/Metal.xctoolchain --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks-Runner.app/PlugIns/OrchardChecks.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.L9KO4x/Metal.xctoolchain --module-name OrchardChecks --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk --xcode-version 27B52 --platform-family iOS --deployment-target 17.4 --bundle-identifier com.smoothiebook.app.checks --output /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks-Runner.app/PlugIns/OrchardChecks.xctest --target-triple arm64-apple-ios17.4-simulator --target-triple x86_64-apple-ios17.4-simulator --binary-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks-Runner.app/PlugIns/OrchardChecks.xctest/OrchardChecks --dependency-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks_dependency_info.dat --dependency-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks_dependency_info.dat --stringsdata-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks.SwiftFileList --source-file-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks.SwiftFileList --metadata-file-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks.DependencyMetadataFileList --static-metadata-file-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/OrchardChecks.DependencyStaticMetadataFileList --swift-const-vals-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/arm64/OrchardChecks.SwiftConstValuesFileList --swift-const-vals-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SmoothieBook.build/Debug-iphonesimulator/OrchardChecks.build/Objects-normal/x86_64/OrchardChecks.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-12-02 05:40:58.499 appintentsmetadataprocessor[27855:50166414] Starting App Intents metadata extraction
+2026-12-02 05:40:58.501 appintentsmetadataprocessor[27855:50166414] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+
+CodeSign /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks-Runner.app/PlugIns/OrchardChecks.xctest (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks-Runner.app/PlugIns/OrchardChecks.xctest
+
+CodeSign /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks-Runner.app (in target 'OrchardChecks' from project 'SmoothieBook')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks-Runner.app
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Products/Debug-iphonesimulator/OrchardChecks-Runner.app: replacing existing signature
+
+PruneExplicitPrecompiledModules /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/Artifacts/QADerivedData/SDKExplicitPrecompiledModules
+
+2026-12-02 05:40:59.393802+0300 OrchardChecks-Runner[27858:50166636] [Default] Running tests...
+2026-12-02 05:40:59.433768+0300 OrchardChecks-Runner[27858:50166636] [UIKit App Config] Update the Info.plist: Launch screens will soon be required.
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-02 05:41:01.061.
+Test Suite 'OrchardChecks.xctest' started at 2026-12-02 05:41:01.062.
+Test Suite 'QaK7' started at 2026-12-02 05:41:01.062.
+Test Case '-[OrchardChecks.QaK7 testIntroCarouselAndSkip]' started.
+    t =     0.00s Start Test at 2026-12-02 05:41:01.063
+    t =     0.02s Set Up
+    t =     0.02s Open com.smoothiebook.app
+    t =     0.02s     Launch com.smoothiebook.app
+2026-12-02 05:41:01.127 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:41:01.127 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: no debugger version
+objc[27858]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1084e8310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10849c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     0.68s         Setting up automation session
+    t =     3.57s         Wait for com.smoothiebook.app to idle
+    t =     5.58s Waiting 15.0s for "intro-title" StaticText to exist
+    t =     6.61s     Checking `Expect predicate `existsNoRetry == 1` for object "intro-title" StaticText`
+    t =     6.62s         Checking existence of `"intro-title" StaticText`
+    t =     6.81s Find the "intro-title" StaticText
+    t =     6.88s Find the "intro-brand" StaticText
+    t =     6.94s Find the Target Application 'com.smoothiebook.app'
+    t =     7.16s Added attachment named 'intro-fruit'
+    t =     7.17s Press Target Application 'com.smoothiebook.app'[0.71, 0.39] for 0.1 seconds, then drag to Target Application 'com.smoothiebook.app'[0.29, 0.39] with velocity of 210.00 pixels per second, and then hold for 0.3 seconds 
+    t =     7.17s     Wait for com.smoothiebook.app to idle
+    t =     7.17s     Find the Target Application 'com.smoothiebook.app'
+    t =     7.21s     Check for interrupting elements affecting "Sweethie Book" Application
+    t =     7.25s         Wait for com.apple.springboard to idle
+    t =     7.27s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     7.27s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     7.27s     Synthesize event
+    t =     7.27s         Find the Target Application 'com.smoothiebook.app'
+    t =     7.31s         Find the Target Application 'com.smoothiebook.app'
+    t =     7.35s         Find the Target Application 'com.smoothiebook.app'
+    t =     7.38s         Find the Target Application 'com.smoothiebook.app'
+    t =     7.42s         Find the Target Application 'com.smoothiebook.app'
+    t =    10.20s     Wait for com.smoothiebook.app to idle
+    t =    10.20s Find the "intro-title" StaticText
+    t =    10.29s Find the Target Application 'com.smoothiebook.app'
+    t =    10.53s Added attachment named 'intro-swirl'
+    t =    10.53s Press Target Application 'com.smoothiebook.app'[0.29, 0.39] for 0.1 seconds, then drag to Target Application 'com.smoothiebook.app'[0.71, 0.39] with velocity of 160.00 pixels per second, and then hold for 0.3 seconds 
+    t =    10.53s     Wait for com.smoothiebook.app to idle
+    t =    10.53s     Find the Target Application 'com.smoothiebook.app'
+    t =    10.57s     Check for interrupting elements affecting "Sweethie Book" Application
+    t =    10.62s         Wait for com.apple.springboard to idle
+    t =    10.63s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    10.63s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    10.63s     Synthesize event
+    t =    10.64s         Find the Target Application 'com.smoothiebook.app'
+    t =    10.67s         Find the Target Application 'com.smoothiebook.app'
+    t =    10.71s         Find the Target Application 'com.smoothiebook.app'
+    t =    10.75s         Find the Target Application 'com.smoothiebook.app'
+    t =    10.79s         Find the Target Application 'com.smoothiebook.app'
+    t =    14.22s     Wait for com.smoothiebook.app to idle
+    t =    14.23s Find the "intro-title" StaticText
+    t =    14.32s Tap "intro-next" Button
+    t =    14.32s     Wait for com.smoothiebook.app to idle
+    t =    14.32s     Find the "intro-next" Button
+    t =    14.39s     Check for interrupting elements affecting "intro-next" Button
+    t =    14.44s         Wait for com.apple.springboard to idle
+    t =    14.45s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    14.45s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    14.45s     Synthesize event
+    t =    14.74s     Wait for com.smoothiebook.app to idle
+    t =    14.75s Find the "intro-title" StaticText
+    t =    14.82s Press Target Application 'com.smoothiebook.app'[0.71, 0.39] for 0.1 seconds, then drag to Target Application 'com.smoothiebook.app'[0.29, 0.39] with velocity of 210.00 pixels per second, and then hold for 0.2 seconds 
+    t =    14.82s     Wait for com.smoothiebook.app to idle
+    t =    14.82s     Find the Target Application 'com.smoothiebook.app'
+    t =    14.86s     Check for interrupting elements affecting "Sweethie Book" Application
+    t =    14.92s         Wait for com.apple.springboard to idle
+    t =    14.93s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    14.93s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    14.93s     Synthesize event
+    t =    14.93s         Find the Target Application 'com.smoothiebook.app'
+    t =    14.97s         Find the Target Application 'com.smoothiebook.app'
+    t =    15.01s         Find the Target Application 'com.smoothiebook.app'
+    t =    15.05s         Find the Target Application 'com.smoothiebook.app'
+    t =    15.09s         Find the Target Application 'com.smoothiebook.app'
+    t =    17.82s     Wait for com.smoothiebook.app to idle
+    t =    17.82s Find the "intro-title" StaticText
+    t =    17.90s Find the Target Application 'com.smoothiebook.app'
+    t =    18.14s Added attachment named 'intro-glass'
+    t =    18.14s Press Target Application 'com.smoothiebook.app'[0.29, 0.39] for 0.1 seconds, then drag to Target Application 'com.smoothiebook.app'[0.71, 0.39] with velocity of 160.00 pixels per second, and then hold for 0.3 seconds 
+    t =    18.14s     Wait for com.smoothiebook.app to idle
+    t =    18.14s     Find the Target Application 'com.smoothiebook.app'
+    t =    18.18s     Check for interrupting elements affecting "Sweethie Book" Application
+    t =    18.22s         Wait for com.apple.springboard to idle
+    t =    18.24s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    18.24s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    18.24s     Synthesize event
+    t =    18.24s         Find the Target Application 'com.smoothiebook.app'
+    t =    18.28s         Find the Target Application 'com.smoothiebook.app'
+    t =    18.31s         Find the Target Application 'com.smoothiebook.app'
+    t =    18.35s         Find the Target Application 'com.smoothiebook.app'
+    t =    18.39s         Find the Target Application 'com.smoothiebook.app'
+    t =    21.80s     Wait for com.smoothiebook.app to idle
+    t =    21.81s Find the "intro-title" StaticText
+    t =    21.89s Tap "intro-next" Button
+    t =    21.89s     Wait for com.smoothiebook.app to idle
+    t =    21.89s     Find the "intro-next" Button
+    t =    21.97s     Check for interrupting elements affecting "intro-next" Button
+    t =    22.03s         Wait for com.apple.springboard to idle
+    t =    22.04s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    22.04s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    22.04s     Synthesize event
+    t =    22.33s     Wait for com.smoothiebook.app to idle
+    t =    22.34s Find the "intro-title" StaticText
+    t =    22.42s Tap "intro-start" Button
+    t =    22.42s     Wait for com.smoothiebook.app to idle
+    t =    22.42s     Find the "intro-start" Button
+    t =    22.50s     Check for interrupting elements affecting "intro-start" Button
+    t =    22.55s         Wait for com.apple.springboard to idle
+    t =    22.56s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    22.56s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    22.57s     Synthesize event
+    t =    22.86s     Wait for com.smoothiebook.app to idle
+    t =    23.35s Waiting 8.0s for "750 ml" Button to exist
+    t =    24.39s     Checking `Expect predicate `existsNoRetry == 1` for object "750 ml" Button`
+    t =    24.39s         Checking existence of `"750 ml" Button`
+    t =    24.51s Tap "750 ml" Button
+    t =    24.51s     Wait for com.smoothiebook.app to idle
+    t =    24.51s     Find the "750 ml" Button
+    t =    24.59s     Check for interrupting elements affecting "750 ml" Button
+    t =    24.64s         Wait for com.apple.springboard to idle
+    t =    24.65s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    24.65s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    24.66s     Synthesize event
+    t =    24.95s     Wait for com.smoothiebook.app to idle
+    t =    24.95s Find the "amount-strawberry" StaticText
+    t =    25.03s Find the Target Application 'com.smoothiebook.app'
+    t =    25.19s Added attachment named 'intro-opens-working-recipe'
+    t =    25.19s Terminate com.smoothiebook.app:27880
+    t =    26.25s Open com.smoothiebook.app
+    t =    26.25s     Launch com.smoothiebook.app
+2026-12-02 05:41:27.310 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:41:27.310 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    26.46s         Setting up automation session
+    t =    28.13s         Wait for com.smoothiebook.app to idle
+    t =    30.10s Waiting 8.0s for "daily-card" Button to exist
+    t =    31.13s     Checking `Expect predicate `existsNoRetry == 1` for object "daily-card" Button`
+    t =    31.13s         Checking existence of `"daily-card" Button`
+    t =    31.31s Checking existence of `"intro-title" StaticText`
+    t =    31.37s Terminate com.smoothiebook.app:28071
+    t =    32.42s Open com.smoothiebook.app
+    t =    32.42s     Launch com.smoothiebook.app
+2026-12-02 05:41:33.485 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:41:33.485 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    32.63s         Setting up automation session
+    t =    34.13s         Wait for com.smoothiebook.app to idle
+    t =    36.23s Waiting 8.0s for "intro-skip" Button to exist
+    t =    37.26s     Checking `Expect predicate `existsNoRetry == 1` for object "intro-skip" Button`
+    t =    37.26s         Checking existence of `"intro-skip" Button`
+    t =    37.43s Tap "intro-skip" Button
+    t =    37.43s     Wait for com.smoothiebook.app to idle
+    t =    37.43s     Find the "intro-skip" Button
+    t =    37.50s     Check for interrupting elements affecting "intro-skip" Button
+    t =    37.55s         Wait for com.apple.springboard to idle
+    t =    37.56s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    37.57s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    37.57s     Synthesize event
+    t =    37.86s     Wait for com.smoothiebook.app to idle
+    t =    37.86s Waiting 8.0s for "daily-card" Button to exist
+    t =    38.89s     Checking `Expect predicate `existsNoRetry == 1` for object "daily-card" Button`
+    t =    38.89s         Checking existence of `"daily-card" Button`
+    t =    38.97s Terminate com.smoothiebook.app:28295
+    t =    40.02s Open com.smoothiebook.app
+    t =    40.02s     Launch com.smoothiebook.app
+2026-12-02 05:41:41.080 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:41:41.080 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    40.22s         Setting up automation session
+    t =    41.73s         Wait for com.smoothiebook.app to idle
+    t =    43.72s Waiting 8.0s for "daily-card" Button to exist
+    t =    44.74s     Checking `Expect predicate `existsNoRetry == 1` for object "daily-card" Button`
+    t =    44.75s         Checking existence of `"daily-card" Button`
+    t =    44.93s Checking existence of `"intro-title" StaticText`
+    t =    45.00s Tear Down
+Test Case '-[OrchardChecks.QaK7 testIntroCarouselAndSkip]' passed (45.393 seconds).
+Test Case '-[OrchardChecks.QaK7 testMainJourneyAndRelaunch]' started.
+    t =     0.00s Start Test at 2026-12-02 05:41:46.457
+    t =     0.01s Set Up
+    t =     0.01s Open com.smoothiebook.app
+    t =     0.01s     Launch com.smoothiebook.app
+    t =     0.01s         Terminate com.smoothiebook.app:28335
+2026-12-02 05:41:47.525 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:41:47.525 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.28s         Setting up automation session
+    t =     2.86s         Wait for com.smoothiebook.app to idle
+    t =     4.86s Waiting 15.0s for "daily-card" Button to exist
+    t =     5.89s     Checking `Expect predicate `existsNoRetry == 1` for object "daily-card" Button`
+    t =     5.89s         Checking existence of `"daily-card" Button`
+    t =     6.08s Find the Target Application 'com.smoothiebook.app'
+    t =     6.24s Added attachment named '01-recipes'
+    t =     6.24s Checking existence of `"recipe-strawberry" Button`
+    t =     6.30s Find the "recipe-strawberry" Button
+    t =     6.37s Waiting 5.0s for "recipe-strawberry" Button to exist
+    t =     7.39s     Checking `Expect predicate `existsNoRetry == 1` for object "recipe-strawberry" Button`
+    t =     7.39s         Checking existence of `"recipe-strawberry" Button`
+    t =     7.46s Tap "recipe-strawberry" Button
+    t =     7.46s     Wait for com.smoothiebook.app to idle
+    t =     7.46s     Find the "recipe-strawberry" Button
+    t =     7.54s     Check for interrupting elements affecting "recipe-strawberry" Button
+    t =     7.58s         Wait for com.apple.springboard to idle
+    t =     7.60s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     7.60s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     7.60s     Synthesize event
+    t =     7.90s     Wait for com.smoothiebook.app to idle
+    t =     7.91s Waiting 5.0s for "favorite-toggle" Button to exist
+    t =     8.95s     Checking `Expect predicate `existsNoRetry == 1` for object "favorite-toggle" Button`
+    t =     8.95s         Checking existence of `"favorite-toggle" Button`
+    t =     9.06s Tap "favorite-toggle" Button
+    t =     9.06s     Wait for com.smoothiebook.app to idle
+    t =     9.06s     Find the "favorite-toggle" Button
+    t =     9.15s     Check for interrupting elements affecting "favorite-toggle" Button
+    t =     9.22s         Wait for com.apple.springboard to idle
+    t =     9.23s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     9.23s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     9.23s     Synthesize event
+    t =     9.52s     Wait for com.smoothiebook.app to idle
+    t =    10.27s Find the Target Application 'com.smoothiebook.app'
+    t =    10.45s Added attachment named '02-recipe-detail'
+    t =    10.45s Checking existence of `"add-shopping" Button`
+    t =    10.53s Find the "add-shopping" Button
+    t =    10.62s Waiting 5.0s for "add-shopping" Button to exist
+    t =    11.65s     Checking `Expect predicate `existsNoRetry == 1` for object "add-shopping" Button`
+    t =    11.65s         Checking existence of `"add-shopping" Button`
+    t =    11.76s Tap "add-shopping" Button
+    t =    11.76s     Wait for com.smoothiebook.app to idle
+    t =    11.76s     Find the "add-shopping" Button
+    t =    11.84s     Check for interrupting elements affecting "add-shopping" Button
+    t =    11.90s         Wait for com.apple.springboard to idle
+    t =    11.91s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    11.91s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    11.92s     Synthesize event
+    t =    12.20s     Wait for com.smoothiebook.app to idle
+    t =    12.48s Tap "OK" Button
+    t =    12.48s     Wait for com.smoothiebook.app to idle
+    t =    12.48s     Find the "OK" Button
+    t =    12.60s     Check for interrupting elements affecting "OK" Button
+    t =    12.67s         Wait for com.apple.springboard to idle
+    t =    12.68s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    12.68s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    12.68s     Synthesize event
+    t =    12.98s     Wait for com.smoothiebook.app to idle
+<unknown>:0: warning: -[OrchardChecks.QaK7 testMainJourneyAndRelaunch] : Publishing changes from within view updates is not allowed, this will cause undefined behavior.
+    t =    13.29s Checking existence of `"add-plan" Button`
+    t =    13.38s Find the "add-plan" Button
+    t =    13.47s Tap "add-plan" Button
+    t =    13.47s     Wait for com.smoothiebook.app to idle
+    t =    13.47s     Find the "add-plan" Button
+    t =    13.56s     Check for interrupting elements affecting "add-plan" Button
+    t =    13.61s         Wait for com.apple.springboard to idle
+    t =    13.63s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    13.63s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    13.63s     Synthesize event
+    t =    13.92s     Wait for com.smoothiebook.app to idle
+    t =    14.38s Waiting 5.0s for "save-plan" Button to exist
+    t =    15.40s     Checking `Expect predicate `existsNoRetry == 1` for object "save-plan" Button`
+    t =    15.40s         Checking existence of `"save-plan" Button`
+    t =    15.53s Tap "save-plan" Button
+    t =    15.53s     Wait for com.smoothiebook.app to idle
+    t =    15.54s     Find the "save-plan" Button
+    t =    15.63s     Check for interrupting elements affecting "save-plan" Button
+    t =    15.70s         Wait for com.apple.springboard to idle
+    t =    15.72s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    15.72s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    15.72s     Synthesize event
+    t =    16.01s     Wait for com.smoothiebook.app to idle
+    t =    16.44s Tap "Done" Button
+    t =    16.44s     Wait for com.smoothiebook.app to idle
+    t =    16.45s     Find the "Done" Button
+    t =    16.47s     Check for interrupting elements affecting "Done" Button
+    t =    16.54s         Wait for com.apple.springboard to idle
+    t =    16.55s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    16.55s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    16.55s     Synthesize event
+    t =    16.84s     Wait for com.smoothiebook.app to idle
+    t =    17.55s Checking existence of `"Weekly plan" Button`
+    t =    17.65s Tap "Weekly plan" Button
+    t =    17.65s     Wait for com.smoothiebook.app to idle
+    t =    17.66s     Find the "Weekly plan" Button
+    t =    17.67s     Check for interrupting elements affecting "calendar" Button
+    t =    17.71s         Wait for com.apple.springboard to idle
+    t =    17.73s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    17.73s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    17.73s     Synthesize event
+    t =    18.02s     Wait for com.smoothiebook.app to idle
+    t =    19.37s Checking existence of `"Strawberry sunrise" StaticText`
+    t =    19.43s Find the "Strawberry sunrise" StaticText
+    t =    19.48s Find the Target Application 'com.smoothiebook.app'
+    t =    19.60s Added attachment named '03-plan'
+    t =    19.60s Checking existence of `"Strawberry sunrise" StaticText`
+    t =    19.64s Checking existence of `"Shopping list" Button`
+    t =    19.66s Tap "Shopping list" Button
+    t =    19.66s     Wait for com.smoothiebook.app to idle
+    t =    19.67s     Find the "Shopping list" Button
+    t =    19.68s     Check for interrupting elements affecting "basket.fill" Button
+    t =    19.70s         Wait for com.apple.springboard to idle
+    t =    19.71s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    19.71s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    19.72s     Synthesize event
+    t =    20.00s     Wait for com.smoothiebook.app to idle
+    t =    21.27s Waiting 5.0s for "shop-strawberry" Button to exist
+    t =    22.30s     Checking `Expect predicate `existsNoRetry == 1` for object "shop-strawberry" Button`
+    t =    22.30s         Checking existence of `"shop-strawberry" Button`
+    t =    22.34s Tap "shop-strawberry" Button
+    t =    22.34s     Wait for com.smoothiebook.app to idle
+    t =    22.35s     Find the "shop-strawberry" Button
+    t =    22.37s     Check for interrupting elements affecting "shop-strawberry" Button
+    t =    22.39s         Wait for com.apple.springboard to idle
+    t =    22.40s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    22.40s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    22.41s     Synthesize event
+    t =    22.70s     Wait for com.smoothiebook.app to idle
+    t =    22.70s Find the Target Application 'com.smoothiebook.app'
+    t =    22.84s Added attachment named '04-shopping'
+    t =    22.84s Checking existence of `"My fridge" Button`
+    t =    22.86s Tap "My fridge" Button
+    t =    22.86s     Wait for com.smoothiebook.app to idle
+    t =    22.86s     Find the "My fridge" Button
+    t =    22.87s     Check for interrupting elements affecting "carrot.fill" Button
+    t =    22.89s         Wait for com.apple.springboard to idle
+    t =    22.90s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    22.90s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    22.91s     Synthesize event
+    t =    23.20s     Wait for com.smoothiebook.app to idle
+    t =    24.49s Checking existence of `"ingredient-mango" Button`
+    t =    24.56s Find the "ingredient-mango" Button
+    t =    24.60s Checking existence of `"ingredient-mango" Button`
+    t =    24.63s Tap "ingredient-mango" Button
+    t =    24.63s     Wait for com.smoothiebook.app to idle
+    t =    24.63s     Find the "ingredient-mango" Button
+    t =    24.66s     Check for interrupting elements affecting "ingredient-mango" Button
+    t =    24.69s         Wait for com.apple.springboard to idle
+    t =    24.70s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    24.70s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    24.70s     Synthesize event
+    t =    24.99s     Wait for com.smoothiebook.app to idle
+    t =    24.99s Checking existence of `"ingredient-strawberry" Button`
+    t =    25.07s Find the "ingredient-strawberry" Button
+    t =    25.14s Checking existence of `"ingredient-strawberry" Button`
+    t =    25.20s Tap "ingredient-strawberry" Button
+    t =    25.20s     Wait for com.smoothiebook.app to idle
+    t =    25.20s     Find the "ingredient-strawberry" Button
+    t =    25.26s     Check for interrupting elements affecting "ingredient-strawberry" Button
+    t =    25.30s         Wait for com.apple.springboard to idle
+    t =    25.31s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    25.31s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    25.32s     Synthesize event
+    t =    25.61s     Wait for com.smoothiebook.app to idle
+    t =    25.61s Swipe up Target Application 'com.smoothiebook.app'
+    t =    25.61s     Wait for com.smoothiebook.app to idle
+    t =    25.61s     Find the Target Application 'com.smoothiebook.app'
+    t =    25.65s     Check for interrupting elements affecting "Sweethie Book" Application
+    t =    25.69s         Wait for com.apple.springboard to idle
+    t =    25.71s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    25.71s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    25.71s     Synthesize event
+    t =    26.13s     Wait for com.smoothiebook.app to idle
+    t =    28.23s Find the Target Application 'com.smoothiebook.app'
+    t =    28.39s Added attachment named '05-fridge'
+    t =    28.39s Checking existence of `"Favorites" Button`
+    t =    28.45s Tap "Favorites" Button
+    t =    28.45s     Wait for com.smoothiebook.app to idle
+    t =    28.45s     Find the "Favorites" Button
+    t =    28.47s     Check for interrupting elements affecting "heart.fill" Button
+    t =    28.51s         Wait for com.apple.springboard to idle
+    t =    28.52s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    28.52s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    28.53s     Synthesize event
+    t =    28.82s     Wait for com.smoothiebook.app to idle
+    t =    30.10s Waiting 5.0s for "Strawberry sunrise" StaticText to exist
+    t =    31.12s     Checking `Expect predicate `existsNoRetry == 1` for object "Strawberry sunrise" StaticText`
+    t =    31.12s         Checking existence of `"Strawberry sunrise" StaticText`
+    t =    31.14s Find the Target Application 'com.smoothiebook.app'
+    t =    31.26s Added attachment named '06-favorites'
+    t =    31.26s Terminate com.smoothiebook.app:28373
+    t =    32.33s Open com.smoothiebook.app
+    t =    32.33s     Launch com.smoothiebook.app
+2026-12-02 05:42:18.783 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:42:18.783 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    32.54s         Setting up automation session
+    t =    34.13s         Wait for com.smoothiebook.app to idle
+    t =    36.02s Checking existence of `"Favorites" Button`
+    t =    36.20s Tap "Favorites" Button
+    t =    36.20s     Wait for com.smoothiebook.app to idle
+    t =    36.20s     Find the "Favorites" Button
+    t =    36.21s     Check for interrupting elements affecting "heart.fill" Button
+    t =    36.26s         Wait for com.apple.springboard to idle
+    t =    36.28s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    36.28s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    36.28s     Synthesize event
+    t =    36.57s     Wait for com.smoothiebook.app to idle
+    t =    37.81s Waiting 5.0s for "Strawberry sunrise" StaticText to exist
+    t =    38.83s     Checking `Expect predicate `existsNoRetry == 1` for object "Strawberry sunrise" StaticText`
+    t =    38.83s         Checking existence of `"Strawberry sunrise" StaticText`
+    t =    38.87s Checking existence of `"Recipes" Button`
+    t =    38.89s Tap "Recipes" Button
+    t =    38.89s     Wait for com.smoothiebook.app to idle
+    t =    38.89s     Find the "Recipes" Button
+    t =    38.90s     Check for interrupting elements affecting "book.closed.fill" Button
+    t =    38.92s         Wait for com.apple.springboard to idle
+    t =    38.93s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    38.93s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    38.93s     Synthesize event
+    t =    39.22s     Wait for com.smoothiebook.app to idle
+    t =    40.80s Tap "Preferences" Button
+    t =    40.80s     Wait for com.smoothiebook.app to idle
+    t =    40.80s     Find the "Preferences" Button
+    t =    40.87s     Check for interrupting elements affecting "slider.horizontal.3" Button
+    t =    40.92s         Wait for com.apple.springboard to idle
+    t =    40.93s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    40.93s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    40.94s     Synthesize event
+    t =    41.23s     Wait for com.smoothiebook.app to idle
+    t =    41.72s Waiting 5.0s for "Allow reminders" Button to exist
+    t =    42.73s     Checking `Expect predicate `existsNoRetry == 1` for object "Allow reminders" Button`
+    t =    42.73s         Checking existence of `"Allow reminders" Button`
+    t =    42.88s Find the Target Application 'com.smoothiebook.app'
+    t =    43.09s Added attachment named '07-preferences'
+    t =    43.10s Swipe up Target Application 'com.smoothiebook.app'
+    t =    43.10s     Wait for com.smoothiebook.app to idle
+    t =    43.10s     Find the Target Application 'com.smoothiebook.app'
+    t =    43.15s     Check for interrupting elements affecting "Sweethie Book" Application
+    t =    43.22s         Wait for com.apple.springboard to idle
+    t =    43.23s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    43.23s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    43.24s     Synthesize event
+    t =    43.66s     Wait for com.smoothiebook.app to idle
+    t =    45.09s Tap "Preview widgets" Button
+    t =    45.09s     Wait for com.smoothiebook.app to idle
+    t =    45.10s     Find the "Preview widgets" Button
+    t =    45.19s     Check for interrupting elements affecting "Preview widgets" Button
+    t =    45.26s         Wait for com.apple.springboard to idle
+    t =    45.28s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    45.28s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    45.28s     Synthesize event
+    t =    45.58s     Wait for com.smoothiebook.app to idle
+    t =    45.95s Waiting 5.0s for "Today’s plan" StaticText to exist
+    t =    46.97s     Checking `Expect predicate `existsNoRetry == 1` for object "Today’s plan" StaticText`
+    t =    46.97s         Checking existence of `"Today’s plan" StaticText`
+    t =    47.04s Find the Target Application 'com.smoothiebook.app'
+    t =    47.24s Added attachment named '08-widget-previews'
+    t =    47.24s Swipe up Target Application 'com.smoothiebook.app'
+    t =    47.25s     Wait for com.smoothiebook.app to idle
+    t =    47.25s     Find the Target Application 'com.smoothiebook.app'
+    t =    47.32s     Check for interrupting elements affecting "Sweethie Book" Application
+    t =    47.41s         Wait for com.apple.springboard to idle
+    t =    47.42s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    47.42s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    47.43s     Synthesize event
+    t =    47.85s     Wait for com.smoothiebook.app to idle
+    t =    48.63s Find the Target Application 'com.smoothiebook.app'
+    t =    48.83s Added attachment named '09-widget-large-lock'
+    t =    48.83s Tear Down
+Test Case '-[OrchardChecks.QaK7 testMainJourneyAndRelaunch]' passed (49.144 seconds).
+Test Case '-[OrchardChecks.QaK7 testPantryBlendAtTwoVolumesAndJournal]' started.
+    t =     0.00s Start Test at 2026-12-02 05:42:35.601
+    t =     0.01s Set Up
+    t =     0.02s Open com.smoothiebook.app
+    t =     0.02s     Launch com.smoothiebook.app
+    t =     0.02s         Terminate com.smoothiebook.app:28571
+2026-12-02 05:42:36.652 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:42:36.652 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.26s         Setting up automation session
+    t =     2.75s         Wait for com.smoothiebook.app to idle
+    t =     4.57s Waiting 20.0s for "daily-card" Button to exist
+    t =     5.61s     Checking `Expect predicate `existsNoRetry == 1` for object "daily-card" Button`
+    t =     5.61s         Checking existence of `"daily-card" Button`
+    t =     5.78s Find the "bar-brand" StaticText
+    t =     5.84s Find the Target Application 'com.smoothiebook.app'
+    t =     6.01s Added attachment named 'bar-entry'
+    t =     6.01s Checking existence of `"My fridge" Button`
+    t =     6.07s Tap "My fridge" Button
+    t =     6.07s     Wait for com.smoothiebook.app to idle
+    t =     6.08s     Find the "My fridge" Button
+    t =     6.09s     Check for interrupting elements affecting "carrot.fill" Button
+    t =     6.14s         Wait for com.apple.springboard to idle
+    t =     6.15s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     6.15s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     6.15s     Synthesize event
+    t =     6.44s     Wait for com.smoothiebook.app to idle
+    t =     7.89s Checking existence of `"ingredient-mango" Button`
+    t =     7.94s Find the "ingredient-mango" Button
+    t =     7.97s Find the "ingredient-mango" Button
+    t =     8.01s Tap "ingredient-mango" Button
+    t =     8.01s     Wait for com.smoothiebook.app to idle
+    t =     8.01s     Find the "ingredient-mango" Button
+    t =     8.04s     Check for interrupting elements affecting "ingredient-mango" Button
+    t =     8.07s         Wait for com.apple.springboard to idle
+    t =     8.08s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     8.08s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     8.08s     Synthesize event
+    t =     8.37s     Wait for com.smoothiebook.app to idle
+    t =     8.37s Checking existence of `"ingredient-cherry" Button`
+    t =     8.44s Find the "ingredient-cherry" Button
+    t =     8.51s Find the "ingredient-cherry" Button
+    t =     8.58s Tap "ingredient-cherry" Button
+    t =     8.58s     Wait for com.smoothiebook.app to idle
+    t =     8.58s     Find the "ingredient-cherry" Button
+    t =     8.64s     Check for interrupting elements affecting "ingredient-cherry" Button
+    t =     8.69s         Wait for com.apple.springboard to idle
+    t =     8.71s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     8.71s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     8.71s     Synthesize event
+    t =     9.00s     Wait for com.smoothiebook.app to idle
+    t =     9.00s Checking existence of `"ingredient-yogurt" Button`
+    t =     9.07s Find the "ingredient-yogurt" Button
+    t =     9.14s Find the "ingredient-yogurt" Button
+    t =     9.23s Tap "ingredient-yogurt" Button
+    t =     9.23s     Wait for com.smoothiebook.app to idle
+    t =     9.23s     Find the "ingredient-yogurt" Button
+    t =     9.28s     Check for interrupting elements affecting "ingredient-yogurt" Button
+    t =     9.32s         Wait for com.apple.springboard to idle
+    t =     9.34s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     9.34s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     9.34s     Synthesize event
+    t =     9.63s     Wait for com.smoothiebook.app to idle
+    t =     9.64s Checking existence of `"ingredient-strawberry" Button`
+    t =     9.70s Find the "ingredient-strawberry" Button
+    t =     9.76s Find the "ingredient-strawberry" Button
+    t =     9.83s Tap "ingredient-strawberry" Button
+    t =     9.83s     Wait for com.smoothiebook.app to idle
+    t =     9.83s     Find the "ingredient-strawberry" Button
+    t =     9.90s     Check for interrupting elements affecting "ingredient-strawberry" Button
+    t =     9.94s         Wait for com.apple.springboard to idle
+    t =     9.95s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     9.95s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     9.96s     Synthesize event
+    t =    10.25s     Wait for com.smoothiebook.app to idle
+    t =    10.25s Checking existence of `"ingredient-water" Button`
+    t =    10.31s Find the "ingredient-water" Button
+    t =    10.37s Find the "ingredient-water" Button
+    t =    10.44s Tap "ingredient-water" Button
+    t =    10.44s     Wait for com.smoothiebook.app to idle
+    t =    10.44s     Find the "ingredient-water" Button
+    t =    10.50s     Check for interrupting elements affecting "ingredient-water" Button
+    t =    10.53s         Wait for com.apple.springboard to idle
+    t =    10.55s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    10.55s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    10.55s     Synthesize event
+    t =    10.84s     Wait for com.smoothiebook.app to idle
+    t =    10.84s Checking existence of `"exclusions" Any`
+    t =    10.90s Find the "exclusions" Any
+    t =    10.97s Find the "exclusions" Button
+    t =    11.05s Tap "exclusions" Button
+    t =    11.05s     Wait for com.smoothiebook.app to idle
+    t =    11.05s     Find the "exclusions" Button
+    t =    11.11s     Check for interrupting elements affecting "exclusions" Button
+    t =    11.16s         Wait for com.apple.springboard to idle
+    t =    11.17s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    11.17s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    11.19s     Synthesize event
+    t =    11.49s     Wait for com.smoothiebook.app to idle
+    t =    11.49s Checking existence of `"exclude-blueberry" Switch`
+    t =    11.56s Find the "exclude-blueberry" Switch
+    t =    11.63s Find the "exclude-blueberry" Switch
+    t =    11.71s Find the "exclude-blueberry" Switch
+    t =    11.78s Tap "exclude-blueberry" Switch
+    t =    11.78s     Wait for com.smoothiebook.app to idle
+    t =    11.78s     Find the "exclude-blueberry" Switch
+    t =    11.90s     Check for interrupting elements affecting "exclude-blueberry" Switch
+    t =    11.96s         Wait for com.apple.springboard to idle
+    t =    11.97s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    11.97s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    11.98s     Synthesize event
+    t =    12.27s     Wait for com.smoothiebook.app to idle
+    t =    13.57s Find the "exclude-blueberry" Switch
+    t =    13.64s Find the "exclude-blueberry" Switch
+    t =    13.72s Find the "exclusions" Button
+    t =    13.78s Find the "exclusions" Button
+    t =    13.84s Tap "exclusions" Button
+    t =    13.84s     Wait for com.smoothiebook.app to idle
+    t =    13.84s     Find the "exclusions" Button
+    t =    13.90s     Check for interrupting elements affecting "exclusions" Button
+    t =    13.95s         Wait for com.apple.springboard to idle
+    t =    13.96s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    13.96s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    14.05s     Synthesize event
+    t =    14.34s     Wait for com.smoothiebook.app to idle
+    t =    14.34s Find the "texture-filter" Button
+    t =    14.39s Find the "texture-filter" Button
+    t =    14.43s Tap "texture-filter" Button
+    t =    14.43s     Wait for com.smoothiebook.app to idle
+    t =    14.44s     Find the "texture-filter" Button
+    t =    14.47s     Check for interrupting elements affecting "texture-filter" Button
+    t =    14.52s         Wait for com.apple.springboard to idle
+    t =    14.53s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    14.53s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    14.54s     Synthesize event
+    t =    14.83s     Wait for com.smoothiebook.app to idle
+    t =    15.93s Tap "Creamy" Button
+    t =    15.93s     Wait for com.smoothiebook.app to idle
+    t =    15.94s     Find the "Creamy" Button
+    t =    15.97s     Check for interrupting elements affecting "Creamy" Button
+    t =    16.02s         Wait for com.apple.springboard to idle
+    t =    16.03s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    16.03s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    16.03s     Synthesize event
+    t =    16.32s     Wait for com.smoothiebook.app to idle
+    t =    17.76s Find the Target Application 'com.smoothiebook.app'
+    t =    17.92s Added attachment named 'bar-pantry'
+    t =    17.92s Checking existence of `"match-strawberry" Button`
+    t =    17.99s Find the "match-strawberry" Button
+    t =    18.06s Find the "match-strawberry" Button
+    t =    18.14s Tap "match-strawberry" Button
+    t =    18.14s     Wait for com.smoothiebook.app to idle
+    t =    18.15s     Find the "match-strawberry" Button
+    t =    18.21s     Check for interrupting elements affecting "match-strawberry" Button
+    t =    18.26s         Wait for com.apple.springboard to idle
+    t =    18.27s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    18.27s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    18.28s     Synthesize event
+    t =    18.57s     Wait for com.smoothiebook.app to idle
+    t =    19.07s Waiting 6.0s for "pour-gauge" Any to exist
+    t =    20.10s     Checking `Expect predicate `existsNoRetry == 1` for object "pour-gauge" Any`
+    t =    20.10s         Checking existence of `"pour-gauge" Any`
+    t =    20.18s Find the "pour-gauge" Any
+    t =    20.25s Find the Target Application 'com.smoothiebook.app'
+    t =    20.43s Added attachment named 'bar-250'
+    t =    20.43s Find the "amount-strawberry" StaticText
+    t =    20.51s Find the "750 ml" Button
+    t =    20.61s Tap "750 ml" Button
+    t =    20.61s     Wait for com.smoothiebook.app to idle
+    t =    20.62s     Find the "750 ml" Button
+    t =    20.72s     Check for interrupting elements affecting "750 ml" Button
+    t =    20.79s         Wait for com.apple.springboard to idle
+    t =    20.80s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    20.81s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    20.81s     Synthesize event
+    t =    21.10s     Wait for com.smoothiebook.app to idle
+    t =    21.11s Find the "pour-gauge" Other
+    t =    21.20s Find the "amount-strawberry" StaticText
+    t =    21.29s Find the Target Application 'com.smoothiebook.app'
+    t =    21.47s Added attachment named 'bar-750'
+    t =    21.47s Checking existence of `"swap-picker" Button`
+    t =    21.52s Find the "swap-picker" Button
+    t =    21.58s Find the "swap-picker" Button
+    t =    21.66s Tap "swap-picker" Button
+    t =    21.66s     Wait for com.smoothiebook.app to idle
+    t =    21.66s     Find the "swap-picker" Button
+    t =    21.73s     Check for interrupting elements affecting "swap-picker" Button
+    t =    21.79s         Wait for com.apple.springboard to idle
+    t =    21.81s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    21.81s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    21.81s     Synthesize event
+    t =    22.11s     Wait for com.smoothiebook.app to idle
+    t =    23.20s Checking existence of `"Strawberries → Blueberries" Button`
+    t =    23.29s Waiting 4.0s for "Strawberries → Pitted cherries" Button to exist
+    t =    24.30s     Checking `Expect predicate `existsNoRetry == 1` for object "Strawberries → Pitted cherries" Button`
+    t =    24.30s         Checking existence of `"Strawberries → Pitted cherries" Button`
+    t =    24.34s Tap "Strawberries → Pitted cherries" Button
+    t =    24.34s     Wait for com.smoothiebook.app to idle
+    t =    24.35s     Find the "Strawberries → Pitted cherries" Button
+    t =    24.39s     Check for interrupting elements affecting "Strawberries → Pitted cherries" Button
+    t =    24.46s         Wait for com.apple.springboard to idle
+    t =    24.48s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    24.48s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    24.48s     Synthesize event
+    t =    24.77s     Wait for com.smoothiebook.app to idle
+    t =    26.25s Checking existence of `"amount-strawberry" StaticText`
+    t =    26.34s Find the "amount-cherry" StaticText
+    t =    26.43s Checking existence of `"compare-versions" Switch`
+    t =    26.51s Find the "compare-versions" Switch
+    t =    26.60s Find the "compare-versions" Switch
+    t =    26.68s Tap "compare-versions" Switch
+    t =    26.69s     Wait for com.smoothiebook.app to idle
+    t =    26.69s     Find the "compare-versions" Switch
+    t =    26.77s     Check for interrupting elements affecting "compare-versions" Switch
+    t =    26.83s         Wait for com.apple.springboard to idle
+    t =    26.84s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    26.85s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    26.85s     Synthesize event
+    t =    27.14s     Wait for com.smoothiebook.app to idle
+    t =    27.41s Find the "compare-versions" Switch
+    t =    27.52s Find the "compare-versions" Switch
+    t =    27.60s Checking existence of `"With your swap" StaticText`
+    t =    27.68s Find the "amount-cherry" StaticText
+    t =    27.76s Checking existence of `"amount-blueberry" StaticText`
+    t =    27.85s Checking existence of `"With your swap" StaticText`
+    t =    27.95s Find the "With your swap" StaticText
+    t =    28.05s Find the "With your swap" StaticText
+    t =    28.15s Find the Target Application 'com.smoothiebook.app'
+    t =    28.21s Press Target Application 'com.smoothiebook.app'[0.50, 0.74] for 0.1 seconds, then drag to Target Application 'com.smoothiebook.app'[0.50, 0.50] with velocity of 460.00 pixels per second, and then hold for 0.1 seconds 
+    t =    28.21s     Wait for com.smoothiebook.app to idle
+    t =    28.21s     Find the Target Application 'com.smoothiebook.app'
+    t =    28.27s     Check for interrupting elements affecting "Sweethie Book" Application
+    t =    28.33s         Wait for com.apple.springboard to idle
+    t =    28.34s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    28.34s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    28.35s     Synthesize event
+    t =    28.35s         Find the Target Application 'com.smoothiebook.app'
+    t =    28.40s         Find the Target Application 'com.smoothiebook.app'
+    t =    28.46s         Find the Target Application 'com.smoothiebook.app'
+    t =    28.51s         Find the Target Application 'com.smoothiebook.app'
+    t =    28.58s         Find the Target Application 'com.smoothiebook.app'
+    t =    29.77s     Wait for com.smoothiebook.app to idle
+    t =    30.23s Find the Target Application 'com.smoothiebook.app'
+    t =    30.41s Added attachment named 'bar-comparison'
+    t =    30.41s Checking existence of `"log-blend" Button`
+    t =    30.50s Find the "log-blend" Button
+    t =    30.60s Find the "log-blend" Button
+    t =    30.69s Tap "log-blend" Button
+    t =    30.69s     Wait for com.smoothiebook.app to idle
+    t =    30.70s     Find the "log-blend" Button
+    t =    30.79s     Check for interrupting elements affecting "log-blend" Button
+    t =    30.86s         Wait for com.apple.springboard to idle
+    t =    30.88s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    30.88s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    30.88s     Synthesize event
+    t =    31.17s     Wait for com.smoothiebook.app to idle
+    t =    31.18s Find the "log-blend" Button
+    t =    31.30s Terminate com.smoothiebook.app:28734
+    t =    32.36s Open com.smoothiebook.app
+    t =    32.36s     Launch com.smoothiebook.app
+2026-12-02 05:43:07.959 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:43:07.959 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    32.57s         Setting up automation session
+    t =    34.68s         Wait for com.smoothiebook.app to idle
+    t =    36.82s Waiting 15.0s for "open-journal" Button to exist
+    t =    37.86s     Checking `Expect predicate `existsNoRetry == 1` for object "open-journal" Button`
+    t =    37.86s         Checking existence of `"open-journal" Button`
+    t =    38.09s Tap "open-journal" Button
+    t =    38.09s     Wait for com.smoothiebook.app to idle
+    t =    38.09s     Find the "open-journal" Button
+    t =    38.19s     Check for interrupting elements affecting "open-journal" Button
+    t =    38.25s         Wait for com.apple.springboard to idle
+    t =    38.27s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    38.28s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    38.28s     Synthesize event
+    t =    38.58s     Wait for com.smoothiebook.app to idle
+    t =    39.09s Waiting 5.0s for "Stock used" StaticText to exist
+    t =    40.10s     Checking `Expect predicate `existsNoRetry == 1` for object "Stock used" StaticText`
+    t =    40.10s         Checking existence of `"Stock used" StaticText`
+    t =    40.21s Checking existence of `"used-cherry" Any`
+    t =    40.31s Checking existence of `"Strawberry sunrise" StaticText`
+    t =    40.40s Find the Target Application 'com.smoothiebook.app'
+    t =    40.58s Added attachment named 'bar-journal'
+    t =    40.58s Tap "Seasonal" Button
+    t =    40.58s     Wait for com.smoothiebook.app to idle
+    t =    40.58s     Find the "Seasonal" Button
+    t =    40.67s     Check for interrupting elements affecting "Seasonal" Button
+    t =    40.73s         Wait for com.apple.springboard to idle
+    t =    40.74s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    40.74s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    40.75s     Synthesize event
+    t =    41.04s     Wait for com.smoothiebook.app to idle
+    t =    42.66s Checking existence of `"Ginger for the holidays" StaticText`
+    t =    42.77s Tap "Cards" Button
+    t =    42.77s     Wait for com.smoothiebook.app to idle
+    t =    42.77s     Find the "Cards" Button
+    t =    42.86s     Check for interrupting elements affecting "Cards" Button
+    t =    42.94s         Wait for com.apple.springboard to idle
+    t =    42.95s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    42.95s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    42.95s     Synthesize event
+    t =    43.24s     Wait for com.smoothiebook.app to idle
+    t =    44.89s Checking existence of `"Liquids first" StaticText`
+    t =    44.99s Tear Down
+Test Case '-[OrchardChecks.QaK7 testPantryBlendAtTwoVolumesAndJournal]' passed (45.282 seconds).
+Test Case '-[OrchardChecks.QaK7 testTier1VisualLanguages]' started.
+    t =     0.00s Start Test at 2026-12-02 05:43:20.885
+    t =     0.01s Set Up
+    t =     0.02s Open com.smoothiebook.app
+    t =     0.02s     Launch com.smoothiebook.app
+    t =     0.02s         Terminate com.smoothiebook.app:28857
+2026-12-02 05:43:21.950 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:43:21.950 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.28s         Setting up automation session
+    t =     3.26s         Wait for com.smoothiebook.app to idle
+    t =     5.39s Waiting 15.0s for "intro-title" StaticText to exist
+    t =     6.40s     Checking `Expect predicate `existsNoRetry == 1` for object "intro-title" StaticText`
+    t =     6.40s         Checking existence of `"intro-title" StaticText`
+    t =     6.59s Find the "intro-title" StaticText
+    t =     6.67s Find the "intro-brand" StaticText
+    t =     6.75s Find the Target Application 'com.smoothiebook.app'
+    t =     7.01s Added attachment named 'tier1-en-US-intro'
+    t =     7.01s Tap "intro-skip" Button
+    t =     7.01s     Wait for com.smoothiebook.app to idle
+    t =     7.01s     Find the "intro-skip" Button
+    t =     7.09s     Check for interrupting elements affecting "intro-skip" Button
+    t =     7.14s         Wait for com.apple.springboard to idle
+    t =     7.16s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     7.16s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     7.16s     Synthesize event
+    t =     7.46s     Wait for com.smoothiebook.app to idle
+    t =     7.46s Waiting 15.0s for "daily-card" Button to exist
+    t =     8.49s     Checking `Expect predicate `existsNoRetry == 1` for object "daily-card" Button`
+    t =     8.49s         Checking existence of `"daily-card" Button`
+    t =     8.57s Find the "bar-brand" StaticText
+    t =     8.64s Find the Target Application 'com.smoothiebook.app'
+    t =     8.82s Added attachment named 'tier1-en-US-catalog'
+    t =     8.82s Tap "daily-card" Button
+    t =     8.82s     Wait for com.smoothiebook.app to idle
+    t =     8.82s     Find the "daily-card" Button
+    t =     8.89s     Check for interrupting elements affecting "daily-card" Button
+    t =     8.93s         Wait for com.apple.springboard to idle
+    t =     8.94s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     8.94s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =     8.95s     Synthesize event
+    t =     9.24s     Wait for com.smoothiebook.app to idle
+    t =     9.75s Waiting 8.0s for "pour-gauge" Any to exist
+    t =    10.79s     Checking `Expect predicate `existsNoRetry == 1` for object "pour-gauge" Any`
+    t =    10.79s         Checking existence of `"pour-gauge" Any`
+    t =    10.86s Find the "pour-gauge" Any
+    t =    10.91s Checking existence of `"Strawberry sunrise" StaticText`
+    t =    10.94s Find the Target Application 'com.smoothiebook.app'
+    t =    11.10s Added attachment named 'tier1-en-US-recipe'
+    t =    11.10s Terminate com.smoothiebook.app:28894
+    t =    12.12s Open com.smoothiebook.app
+    t =    12.12s     Launch com.smoothiebook.app
+2026-12-02 05:43:33.009 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:43:33.009 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    12.33s         Setting up automation session
+    t =    13.77s         Wait for com.smoothiebook.app to idle
+    t =    15.90s Waiting 15.0s for "intro-title" StaticText to exist
+    t =    16.93s     Checking `Expect predicate `existsNoRetry == 1` for object "intro-title" StaticText`
+    t =    16.93s         Checking existence of `"intro-title" StaticText`
+    t =    17.14s Find the "intro-title" StaticText
+    t =    17.22s Find the "intro-brand" StaticText
+    t =    17.28s Find the Target Application 'com.smoothiebook.app'
+    t =    17.51s Added attachment named 'tier1-de-DE-intro'
+    t =    17.51s Tap "intro-skip" Button
+    t =    17.51s     Wait for com.smoothiebook.app to idle
+    t =    17.51s     Find the "intro-skip" Button
+    t =    17.59s     Check for interrupting elements affecting "intro-skip" Button
+    t =    17.63s         Wait for com.apple.springboard to idle
+    t =    17.65s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    17.65s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    17.65s     Synthesize event
+    t =    17.94s     Wait for com.smoothiebook.app to idle
+    t =    17.94s Waiting 15.0s for "daily-card" Button to exist
+    t =    18.97s     Checking `Expect predicate `existsNoRetry == 1` for object "daily-card" Button`
+    t =    18.97s         Checking existence of `"daily-card" Button`
+    t =    19.05s Find the "bar-brand" StaticText
+    t =    19.12s Find the Target Application 'com.smoothiebook.app'
+    t =    19.29s Added attachment named 'tier1-de-DE-catalog'
+    t =    19.29s Tap "daily-card" Button
+    t =    19.29s     Wait for com.smoothiebook.app to idle
+    t =    19.29s     Find the "daily-card" Button
+    t =    19.36s     Check for interrupting elements affecting "daily-card" Button
+    t =    19.41s         Wait for com.apple.springboard to idle
+    t =    19.42s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    19.42s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    19.42s     Synthesize event
+    t =    19.71s     Wait for com.smoothiebook.app to idle
+    t =    19.80s Waiting 8.0s for "pour-gauge" Any to exist
+    t =    20.83s     Checking `Expect predicate `existsNoRetry == 1` for object "pour-gauge" Any`
+    t =    20.83s         Checking existence of `"pour-gauge" Any`
+    t =    20.91s Find the "pour-gauge" Any
+    t =    20.96s Checking existence of `"Erdbeer-Sonnenaufgang" StaticText`
+    t =    20.99s Find the "amount-mango" StaticText
+    t =    21.08s Find the Target Application 'com.smoothiebook.app'
+    t =    21.25s Added attachment named 'tier1-de-DE-recipe'
+    t =    21.25s Terminate com.smoothiebook.app:28965
+    t =    22.29s Open com.smoothiebook.app
+    t =    22.29s     Launch com.smoothiebook.app
+2026-12-02 05:43:43.180 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:43:43.180 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    22.50s         Setting up automation session
+    t =    24.13s         Wait for com.smoothiebook.app to idle
+    t =    26.50s Waiting 15.0s for "intro-title" StaticText to exist
+    t =    27.51s     Checking `Expect predicate `existsNoRetry == 1` for object "intro-title" StaticText`
+    t =    27.52s         Checking existence of `"intro-title" StaticText`
+    t =    27.74s Find the "intro-title" StaticText
+    t =    27.81s Find the "intro-brand" StaticText
+    t =    27.89s Find the Target Application 'com.smoothiebook.app'
+    t =    28.12s Added attachment named 'tier1-ja-JP-intro'
+    t =    28.12s Tap "intro-skip" Button
+    t =    28.12s     Wait for com.smoothiebook.app to idle
+    t =    28.13s     Find the "intro-skip" Button
+    t =    28.20s     Check for interrupting elements affecting "intro-skip" Button
+    t =    28.25s         Wait for com.apple.springboard to idle
+    t =    28.27s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    28.27s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    28.27s     Synthesize event
+    t =    28.56s     Wait for com.smoothiebook.app to idle
+    t =    28.56s Waiting 15.0s for "daily-card" Button to exist
+    t =    29.57s     Checking `Expect predicate `existsNoRetry == 1` for object "daily-card" Button`
+    t =    29.57s         Checking existence of `"daily-card" Button`
+    t =    29.64s Find the "bar-brand" StaticText
+    t =    29.71s Find the Target Application 'com.smoothiebook.app'
+    t =    29.88s Added attachment named 'tier1-ja-JP-catalog'
+    t =    29.88s Tap "daily-card" Button
+    t =    29.88s     Wait for com.smoothiebook.app to idle
+    t =    29.88s     Find the "daily-card" Button
+    t =    29.95s     Check for interrupting elements affecting "daily-card" Button
+    t =    30.01s         Wait for com.apple.springboard to idle
+    t =    30.02s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    30.02s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    30.02s     Synthesize event
+    t =    30.32s     Wait for com.smoothiebook.app to idle
+    t =    30.58s Waiting 8.0s for "pour-gauge" Any to exist
+    t =    31.61s     Checking `Expect predicate `existsNoRetry == 1` for object "pour-gauge" Any`
+    t =    31.61s         Checking existence of `"pour-gauge" Any`
+    t =    31.69s Find the "pour-gauge" Any
+    t =    31.74s Checking existence of `"いちごの朝焼け" StaticText`
+    t =    31.77s Find the Target Application 'com.smoothiebook.app'
+    t =    31.93s Added attachment named 'tier1-ja-JP-recipe'
+    t =    31.93s Terminate com.smoothiebook.app:29004
+    t =    32.98s Open com.smoothiebook.app
+    t =    32.98s     Launch com.smoothiebook.app
+2026-12-02 05:43:53.863 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:43:53.863 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    33.18s         Setting up automation session
+    t =    34.89s         Wait for com.smoothiebook.app to idle
+    t =    36.88s Waiting 15.0s for "intro-title" StaticText to exist
+    t =    37.89s     Checking `Expect predicate `existsNoRetry == 1` for object "intro-title" StaticText`
+    t =    37.89s         Checking existence of `"intro-title" StaticText`
+    t =    38.10s Find the "intro-title" StaticText
+    t =    38.17s Find the "intro-brand" StaticText
+    t =    38.25s Find the Target Application 'com.smoothiebook.app'
+    t =    38.49s Added attachment named 'tier1-fr-CA-intro'
+    t =    38.49s Tap "intro-skip" Button
+    t =    38.49s     Wait for com.smoothiebook.app to idle
+    t =    38.50s     Find the "intro-skip" Button
+    t =    38.58s     Check for interrupting elements affecting "intro-skip" Button
+    t =    38.63s         Wait for com.apple.springboard to idle
+    t =    38.65s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    38.65s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    38.65s     Synthesize event
+    t =    38.94s     Wait for com.smoothiebook.app to idle
+    t =    38.94s Waiting 15.0s for "daily-card" Button to exist
+    t =    39.95s     Checking `Expect predicate `existsNoRetry == 1` for object "daily-card" Button`
+    t =    39.95s         Checking existence of `"daily-card" Button`
+    t =    40.02s Find the "bar-brand" StaticText
+    t =    40.08s Find the Target Application 'com.smoothiebook.app'
+    t =    40.24s Added attachment named 'tier1-fr-CA-catalog'
+    t =    40.24s Tap "daily-card" Button
+    t =    40.24s     Wait for com.smoothiebook.app to idle
+    t =    40.24s     Find the "daily-card" Button
+    t =    40.31s     Check for interrupting elements affecting "daily-card" Button
+    t =    40.35s         Wait for com.apple.springboard to idle
+    t =    40.36s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    40.36s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    40.37s     Synthesize event
+    t =    40.66s     Wait for com.smoothiebook.app to idle
+    t =    40.74s Waiting 8.0s for "pour-gauge" Any to exist
+    t =    41.75s     Checking `Expect predicate `existsNoRetry == 1` for object "pour-gauge" Any`
+    t =    41.75s         Checking existence of `"pour-gauge" Any`
+    t =    41.82s Find the "pour-gauge" Any
+    t =    41.87s Checking existence of `"Aurore de fraise" StaticText`
+    t =    41.89s Find the Target Application 'com.smoothiebook.app'
+    t =    42.05s Added attachment named 'tier1-fr-CA-recipe'
+    t =    42.06s Checking existence of `"add-shopping" Button`
+    t =    42.14s Find the "add-shopping" Button
+    t =    42.23s Find the "add-shopping" Button
+    t =    42.32s Find the "add-shopping" Button
+    t =    42.40s Terminate com.smoothiebook.app:29049
+    t =    43.44s Open com.smoothiebook.app
+    t =    43.44s     Launch com.smoothiebook.app
+2026-12-02 05:44:04.326 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:44:04.326 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    43.65s         Setting up automation session
+    t =    45.24s         Wait for com.smoothiebook.app to idle
+    t =    47.30s Waiting 15.0s for "intro-title" StaticText to exist
+    t =    48.30s     Checking `Expect predicate `existsNoRetry == 1` for object "intro-title" StaticText`
+    t =    48.30s         Checking existence of `"intro-title" StaticText`
+    t =    48.50s Find the "intro-title" StaticText
+    t =    48.57s Find the "intro-brand" StaticText
+    t =    48.64s Find the Target Application 'com.smoothiebook.app'
+    t =    48.87s Added attachment named 'tier1-ru-RU-intro'
+    t =    48.88s Tap "intro-skip" Button
+    t =    48.88s     Wait for com.smoothiebook.app to idle
+    t =    48.88s     Find the "intro-skip" Button
+    t =    48.95s     Check for interrupting elements affecting "intro-skip" Button
+    t =    49.00s         Wait for com.apple.springboard to idle
+    t =    49.01s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    49.01s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    49.01s     Synthesize event
+    t =    49.31s     Wait for com.smoothiebook.app to idle
+    t =    49.31s Waiting 15.0s for "daily-card" Button to exist
+    t =    50.32s     Checking `Expect predicate `existsNoRetry == 1` for object "daily-card" Button`
+    t =    50.32s         Checking existence of `"daily-card" Button`
+    t =    50.40s Find the "bar-brand" StaticText
+    t =    50.46s Find the Target Application 'com.smoothiebook.app'
+    t =    50.63s Added attachment named 'tier1-ru-RU-catalog'
+    t =    50.63s Tap "daily-card" Button
+    t =    50.63s     Wait for com.smoothiebook.app to idle
+    t =    50.63s     Find the "daily-card" Button
+    t =    50.70s     Check for interrupting elements affecting "daily-card" Button
+    t =    50.74s         Wait for com.apple.springboard to idle
+    t =    50.75s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    50.76s Ignoring failure to get hierarchy for remote element in process 26816 (Error getting main window kAXErrorServerNotFound)
+    t =    50.76s     Synthesize event
+    t =    51.05s     Wait for com.smoothiebook.app to idle
+    t =    51.55s Waiting 8.0s for "pour-gauge" Any to exist
+    t =    52.59s     Checking `Expect predicate `existsNoRetry == 1` for object "pour-gauge" Any`
+    t =    52.59s         Checking existence of `"pour-gauge" Any`
+    t =    52.67s Find the "pour-gauge" Any
+    t =    52.72s Checking existence of `"Strawberry sunrise" StaticText`
+    t =    52.75s Find the Target Application 'com.smoothiebook.app'
+    t =    52.92s Added attachment named 'tier1-ru-RU-recipe'
+    t =    52.92s Terminate com.smoothiebook.app:29090
+    t =    53.96s Open com.smoothiebook.app
+    t =    53.96s     Launch com.smoothiebook.app
+2026-12-02 05:44:14.849 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:44:14.849 xcodebuild[27788:50166033] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    54.17s         Setting up automation session
+    t =    55.63s         Wait for com.smoothiebook.app to idle
+    t =    57.64s Waiting 12.0s for "daily-card" Button to exist
+    t =    58.64s     Checking `Expect predicate `existsNoRetry == 1` for object "daily-card" Button`
+    t =    58.64s         Checking existence of `"daily-card" Button`
+    t =    58.83s Checking existence of `"intro-title" StaticText`
+    t =    58.89s Tear Down
+Test Case '-[OrchardChecks.QaK7 testTier1VisualLanguages]' passed (59.244 seconds).
+Test Suite 'QaK7' passed at 2026-12-02 05:44:20.129.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 199.063 (199.067) seconds
+Test Suite 'OrchardChecks.xctest' passed at 2026-12-02 05:44:20.129.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 199.063 (199.068) seconds
+Test Suite 'Selected tests' passed at 2026-12-02 05:44:20.130.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 199.063 (199.069) seconds
+2026-12-02 05:44:20.437 xcodebuild[27788:50167596]  IDETestOperationsObserverDebug: Failure collecting diagnostics from simulator: Process exited with error 72:
+ xcrun: error: unable to find utility "simctl", not a developer tool or in PATH
+
+2026-12-02 05:44:20.454 xcodebuild[27788:50166033] [MT] IDETestOperationsObserverDebug: 201.898 elapsed -- Testing started completed.
+2026-12-02 05:44:20.454 xcodebuild[27788:50166033] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-02 05:44:20.454 xcodebuild[27788:50166033] [MT] IDETestOperationsObserverDebug: 201.898 sec, +201.898 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/03_slots/03_smoothie_book/QA/iPad-sweethie-quality-retry2.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started

@@ -1,0 +1,19 @@
+Attributes: BannerNotification, 0x1087fd680, {{8.0, 58.7}, {386.0, 66.0}}, identifier: 'NotificationShortLookView', label: 'SWEETHIE BOOK, now, Recipe of the day, Pear oat whip'
+Element subtree:
+ →BannerNotification, 0x1087fd680, {{8.0, 58.7}, {386.0, 66.0}}, identifier: 'NotificationShortLookView', label: 'SWEETHIE BOOK, now, Recipe of the day, Pear oat whip'
+Path to element:
+ →BannerNotification, 0x1087fd680, {{8.0, 58.7}, {386.0, 66.0}}, identifier: 'NotificationShortLookView', label: 'SWEETHIE BOOK, now, Recipe of the day, Pear oat whip'
+Query chain:
+ →Find: Application 'com.apple.springboard'
+  Output: {
+    Application, 0x1089e9e00, pid: 55624, label: ' '
+  }
+  ↪︎Find: Descendants matching type BannerNotification
+    Output: {
+      BannerNotification, 0x108a56080, {{8.0, 58.7}, {386.0, 66.0}}
+      BannerNotification, 0x1089e8280, {{8.0, 58.7}, {386.0, 66.0}}, identifier: 'NotificationShortLookView', label: 'SWEETHIE BOOK, now, Recipe of the day, Pear oat whip'
+    }
+    ↪︎Find: Identity Binding
+      Output: {
+        BannerNotification, 0x108f8d400, {{8.0, 58.7}, {386.0, 66.0}}, identifier: 'NotificationShortLookView', label: 'SWEETHIE BOOK, now, Recipe of the day, Pear oat whip'
+      }

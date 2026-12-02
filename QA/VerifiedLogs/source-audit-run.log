@@ -1,0 +1,38 @@
+{
+  "concepts15nov/README.md": true,
+  "concepts15nov/03_slots/03_smoothie_book.md": true,
+  "swiftFiles": 6,
+  "swiftBudget": true,
+  "machinePathsInSource": [],
+  "otherProjectsCompared": 84,
+  "identityCollisions": [],
+  "missingLiteralLocalizations": {
+    "en": [],
+    "de": [],
+    "pt-BR": [],
+    "fr": [],
+    "es": [],
+    "it": []
+  },
+  "localeKeyParity": true,
+  "forbiddenUIWords": [],
+  "catalogPhotos": 12,
+  "appCapabilities": {
+    "com.apple.security.application-groups": [
+      "group.app.orchardledger.c53f81"
+    ],
+    "com.apple.developer.icloud-container-identifiers": [
+      "iCloud.app.orchardledger.c53f81"
+    ],
+    "aps-environment": "development",
+    "com.apple.developer.icloud-services": [
+      "CloudKit"
+    ]
+  },
+  "widgetCapabilities": {
+    "com.apple.security.application-groups": [
+      "group.app.orchardledger.c53f81"
+    ]
+  },
+  "passed": true
+}

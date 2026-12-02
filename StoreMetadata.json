@@ -1,0 +1,50 @@
+{
+  "en": {
+    "name": "Sweethie Book",
+    "keywords": "smoothie recipes,juice app,healthy drinks,meal planner,ingredients,shopping list",
+    "description": "Good days start with a blend. No advertising, analytics or tracking. Recipes are bundled with the app. No account is needed. Choose a file to open, or send a copy directly to someone. Changes stay on this device until you share again. The developer receives no personal data.",
+    "ageRating": "4+",
+    "price": "Free",
+    "subtitle": "Recipes · Weekly plan"
+  },
+  "de": {
+    "name": "Sweethie Book",
+    "keywords": "Smoothie Rezepte,Saft,gesunde Getränke,Wochenplan,Zutaten,Einkaufsliste",
+    "description": "Gute Tage beginnen mit einem Smoothie. Keine Werbung, Analyse oder Tracking. Rezepte sind in der App enthalten. Kein Konto nötig. Öffne eine Datei oder sende jemandem direkt eine Kopie. Änderungen bleiben bis zur nächsten Freigabe auf diesem Gerät. Der Entwickler erhält keine persönlichen Daten.",
+    "ageRating": "4+",
+    "price": "Free",
+    "subtitle": "Rezepte · Wochenplan"
+  },
+  "pt-BR": {
+    "name": "Sweethie Book",
+    "keywords": "receitas de smoothie,sucos,bebidas saudáveis,planejador,ingredientes,lista de compras",
+    "description": "Um bom dia começa com um smoothie. Sem anúncios, análises ou rastreamento. Receitas incluídas no app, sem conta obrigatória. A sincronização opcional envia favoritos e plano apenas à sua conta privada da Apple. O desenvolvedor não recebe dados pessoais.",
+    "ageRating": "4+",
+    "price": "Free",
+    "subtitle": "Receitas · Plano semanal"
+  },
+  "fr": {
+    "name": "Sweethie Book",
+    "keywords": "recettes smoothie,jus,boissons saines,menu,ingrédients,liste de courses",
+    "description": "Un bon jour commence par un smoothie. Sans publicité, analyse ni suivi. Les recettes sont intégrées, sans compte obligatoire. Ouvrez un fichier ou envoyez une copie directement à un proche. Les modifications restent sur cet appareil jusqu’au prochain partage. Le développeur ne reçoit aucune donnée personnelle.",
+    "ageRating": "4+",
+    "price": "Free",
+    "subtitle": "Recettes · Menu de la semaine"
+  },
+  "es": {
+    "name": "Sweethie Book",
+    "keywords": "recetas smoothie,zumos,bebidas saludables,plan semanal,ingredientes,lista de compra",
+    "description": "Un buen día empieza con un smoothie. Sin publicidad, analítica ni rastreo. Recetas incluidas y sin cuenta obligatoria. La sincronización opcional envía favoritos y plan solo a tu cuenta privada de Apple. El desarrollador no recibe datos personales.",
+    "ageRating": "4+",
+    "price": "Free",
+    "subtitle": "Recetas · Plan semanal"
+  },
+  "it": {
+    "name": "Sweethie Book",
+    "keywords": "ricette frullati,succhi,bevande sane,piano pasti,ingredienti,lista spesa",
+    "description": "Una bella giornata inizia con un frullato. Niente pubblicità, analisi o tracciamento. Ricette incluse, nessun account necessario. La sincronizzazione facoltativa invia preferiti e piano solo al tuo account Apple privato. Lo sviluppatore non riceve dati personali.",
+    "ageRating": "4+",
+    "price": "Free",
+    "subtitle": "Ricette · Piano settimanale"
+  }
+}
