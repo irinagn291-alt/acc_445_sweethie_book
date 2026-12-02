@@ -1,1 +1,14 @@
-{"images": [{"idiom": "universal", "platform": "ios", "size": "1024x1024", "filename": "Orchard.png"}], "info": {"author": "xcode", "version": 1}}
+{
+  "images": [
+    {
+      "filename": "smo_AppIcon.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "size": "1024x1024"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}
