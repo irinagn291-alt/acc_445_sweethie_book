@@ -1,4 +1,4 @@
-<!-- gf-brief source=89e2e1da9d8b4fe328ef44d6d47ddf270ae4f192bdb77f8bc6ea7093b26ae996 written=2026-12-03T00:06:10+03:00 -->
+<!-- gf-brief source=89e2e1da9d8b4fe328ef44d6d47ddf270ae4f192bdb77f8bc6ea7093b26ae996 written=2026-12-03T00:18:51+03:00 -->
 # Sweethie Book
 
 ## What it is
