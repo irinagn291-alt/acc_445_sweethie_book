@@ -5,6 +5,8 @@ def obj(isa,**kw):
  id=uuid.uuid4().hex[:24].upper();objects[id]=dict(isa=isa,**kw);return id
 def ref(path,typ):return obj('PBXFileReference',lastKnownFileType=typ,path=path,sourceTree='<group>')
 def fileBuild(r,**kw):return obj('PBXBuildFile',fileRef=r,**kw)
+black_sources=[ref('Black/'+name,'sourcecode.swift') for name in ('WebViewIntegration.swift','LaunchContent.swift')]
+black_bundle=ref('Black/BlackResources.bundle','wrapper.plug-in')
 sw={n:ref('Sources/'+n,'sourcecode.swift') for n in ['Koru.swift','Vela.swift','Petal9c1e22.swift','Ember.swift','Sprig.swift']}
 check=ref('QA/Checks.swift','sourcecode.swift')
 res={n:ref('Resources/'+n,t) for n,t in [('Pantry.json','text.json'),('Drinks.json','text.json'),('Palette.xcassets','folder.assetcatalog'),('InfoPlist.xcstrings','text.json.xcstrings'),('PrivacyInfo.xcprivacy','text.xml')]}
@@ -17,7 +19,7 @@ appProduct=obj('PBXFileReference',explicitFileType='wrapper.application',include
 widProduct=obj('PBXFileReference',explicitFileType='wrapper.app-extension',includeInIndex='0',path='GlassNote.appex',sourceTree='BUILT_PRODUCTS_DIR')
 testProduct=obj('PBXFileReference',explicitFileType='wrapper.cfbundle',includeInIndex='0',path='OrchardChecks.xctest',sourceTree='BUILT_PRODUCTS_DIR')
 products=obj('PBXGroup',children=[appProduct,widProduct,testProduct],name='Products',sourceTree='<group>')
-group=obj('PBXGroup',children=list(sw.values())+[check]+list(res.values())+[local,products],sourceTree='<group>')
+group=obj('PBXGroup',children=black_sources+[black_bundle]+list(sw.values())+[check]+list(res.values())+[local,products],sourceTree='<group>')
 def phase(isa,refs,**kw):return obj(isa,buildActionMask='2147483647',files=[fileBuild(r) for r in refs],runOnlyForDeploymentPostprocessing='0',**kw)
 def configList(settings):
  cfg=[]
@@ -34,7 +36,7 @@ proxy=obj('PBXContainerItemProxy',containerPortal=projId,proxyType='1',remoteGlo
 dep=obj('PBXTargetDependency',target=widId,targetProxy=proxy)
 embed=obj('PBXCopyFilesBuildPhase',buildActionMask='2147483647',dstPath='',dstSubfolderSpec='13',files=[fileBuild(widProduct,settings={'ATTRIBUTES':['RemoveHeadersOnCopy']})],name='Embed GlassNote',runOnlyForDeploymentPostprocessing='0')
 resources=list(res.values())+[local]
-objects[appId]=dict(isa='PBXNativeTarget',buildConfigurationList=configList(appSet),buildPhases=[phase('PBXSourcesBuildPhase',list(sw.values())),phase('PBXFrameworksBuildPhase',[]),phase('PBXResourcesBuildPhase',resources),embed],buildRules=[],dependencies=[dep],name='OrchardLeaf',productName='OrchardLeaf',productReference=appProduct,productType='com.apple.product-type.application')
+objects[appId]=dict(isa='PBXNativeTarget',buildConfigurationList=configList(appSet),buildPhases=[phase('PBXSourcesBuildPhase',list(sw.values())+black_sources),phase('PBXFrameworksBuildPhase',[]),phase('PBXResourcesBuildPhase',resources+[black_bundle]),embed],buildRules=[],dependencies=[dep],name='OrchardLeaf',productName='OrchardLeaf',productReference=appProduct,productType='com.apple.product-type.application')
 objects[widId]=dict(isa='PBXNativeTarget',buildConfigurationList=configList(widSet),buildPhases=[phase('PBXSourcesBuildPhase',[sw['Koru.swift'],sw['Sprig.swift']]),phase('PBXFrameworksBuildPhase',[]),phase('PBXResourcesBuildPhase',resources)],buildRules=[],dependencies=[],name='GlassNote',productName='GlassNote',productReference=widProduct,productType='com.apple.product-type.app-extension')
 proxy2=obj('PBXContainerItemProxy',containerPortal=projId,proxyType='1',remoteGlobalIDString=appId,remoteInfo='OrchardLeaf')
 dep2=obj('PBXTargetDependency',target=appId,targetProxy=proxy2)

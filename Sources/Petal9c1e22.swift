@@ -98,7 +98,7 @@ struct T1:View {
    .sheet(isPresented:$settings,onDismiss:{if let r=pR{pR=nil;selected=r}}){NavigationStack{C6()}.environmentObject(m)}
    .fullScreenCover(item:$selected,onDismiss: { fromFridge = false }){r in NavigationStack{U8(r: r, fromFridge: fromFridge)}.environmentObject(m)}
    .alert(qL("notice"),isPresented:Binding(get:{m.note != nil && selected == nil && !settings},set:{if !$0{m.note=nil}})){Button(qL("ok")){m.note=nil}}message:{Text(m.note ?? "")}
-   .onOpenURL{url in
+   .onNativeURL{url in
     #if DEBUG && targetEnvironment(simulator)
     guard CaptureScreen.current == nil else { return }
     #endif

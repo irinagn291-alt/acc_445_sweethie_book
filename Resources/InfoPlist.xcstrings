@@ -1,273 +1,321 @@
 {
-  "sourceLanguage": "en",
-  "version": "1.0",
-  "strings": {
-    "NSRemindersUsageDescription": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book can add the drinks you choose to Apple Reminders. Your recipe plan works without this access."
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book kann ausgewählte Getränke zu Apple Erinnerungen hinzufügen. Der Rezeptplan funktioniert auch ohne Zugriff."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "O Sweethie Book pode adicionar as bebidas escolhidas ao Lembretes. Seu plano funciona sem esse acesso."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book peut ajouter les boissons choisies à Rappels. Votre menu fonctionne sans cet accès."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book puede añadir las bebidas elegidas a Recordatorios. Tu plan funciona sin este acceso."
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book può aggiungere le bevande scelte a Promemoria. Il piano funziona anche senza questo accesso."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book"
           }
         },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book kan de drankjes die je kiest toevoegen aan Apple Herinneringen. Je weekplan werkt ook zonder deze toegang."
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Bookは、選んだドリンクをAppleのリマインダーに追加できます。アクセスを許可しなくてもレシピの予定は使えます。"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book에서 선택한 음료를 Apple 미리 알림에 추가할 수 있어요. 접근을 허용하지 않아도 레시피 계획을 사용할 수 있어요."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book kan lägga till de drycker du väljer i Apples Påminnelser. Din plan fungerar även utan åtkomst."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book"
           }
         },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book kan føje de drikke, du vælger, til Apples Påmindelser. Din plan fungerer også uden adgang."
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book"
           }
         },
-        "nb": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book kan legge til drikkene du velger i Apples Påminnelser. Planen din fungerer også uten tilgang."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book"
           }
         },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book voi lisätä valitsemasi juomat Applen Muistutuksiin. Juomasuunnitelma toimii myös ilman käyttöoikeutta."
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book"
           }
         },
-        "fr-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book peut ajouter à Rappels les boissons que vous choisissez. Votre menu fonctionne sans cet accès."
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book"
           }
         }
       }
     },
-    "NSRemindersFullAccessUsageDescription": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book can add the drinks you choose to Apple Reminders. Your recipe plan works without this access."
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book kann ausgewählte Getränke zu Apple Erinnerungen hinzufügen. Der Rezeptplan funktioniert auch ohne Zugriff."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "O Sweethie Book pode adicionar as bebidas escolhidas ao Lembretes. Seu plano funciona sem esse acesso."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book peut ajouter les boissons choisies à Rappels. Votre menu fonctionne sans cet accès."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book puede añadir las bebidas elegidas a Recordatorios. Tu plan funciona sin este acceso."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book può aggiungere le bevande scelte a Promemoria. Il piano funziona anche senza questo accesso."
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book kan de drankjes die je kiest toevoegen aan Apple Herinneringen. Je weekplan werkt ook zonder deze toegang."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Bookは、選んだドリンクをAppleのリマインダーに追加できます。アクセスを許可しなくてもレシピの予定は使えます。"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book에서 선택한 음료를 Apple 미리 알림에 추가할 수 있어요. 접근을 허용하지 않아도 레시피 계획을 사용할 수 있어요."
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book kan lägga till de drycker du väljer i Apples Påminnelser. Din plan fungerar även utan åtkomst."
-          }
-        },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book kan føje de drikke, du vælger, til Apples Påmindelser. Din plan fungerer også uden adgang."
-          }
-        },
-        "nb": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book kan legge til drikkene du velger i Apples Påminnelser. Planen din fungerer også uten tilgang."
-          }
-        },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book voi lisätä valitsemasi juomat Applen Muistutuksiin. Juomasuunnitelma toimii myös ilman käyttöoikeutta."
-          }
-        },
-        "fr-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book peut ajouter à Rappels les boissons que vous choisissez. Votre menu fonctionne sans cet accès."
+    "CFBundleName" : {
+      "comment" : "Bundle name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "GlassNote"
           }
         }
       }
     },
-    "CFBundleDisplayName": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book"
+    "NSCameraUsageDescription" : {
+      "comment" : "Privacy - Camera Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Use the camera to take a photo or video to attach to a form."
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription" : {
+      "comment" : "Privacy - Microphone Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Use the microphone to record sound in a video you attach to a form."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryUsageDescription" : {
+      "comment" : "Privacy - Photo Library Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Choose photos or videos from your library to attach to a form."
+          }
+        }
+      }
+    },
+    "NSRemindersFullAccessUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book kan føje de drikke, du vælger, til Apples Påmindelser. Din plan fungerer også uden adgang."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book kann ausgewählte Getränke zu Apple Erinnerungen hinzufügen. Der Rezeptplan funktioniert auch ohne Zugriff."
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book can add the drinks you choose to Apple Reminders. Your recipe plan works without this access."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book puede añadir las bebidas elegidas a Recordatorios. Tu plan funciona sin este acceso."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book"
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book voi lisätä valitsemasi juomat Applen Muistutuksiin. Juomasuunnitelma toimii myös ilman käyttöoikeutta."
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book peut ajouter les boissons choisies à Rappels. Votre menu fonctionne sans cet accès."
           }
         },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book"
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book peut ajouter à Rappels les boissons que vous choisissez. Votre menu fonctionne sans cet accès."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book può aggiungere le bevande scelte a Promemoria. Il piano funziona anche senza questo accesso."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Bookは、選んだドリンクをAppleのリマインダーに追加できます。アクセスを許可しなくてもレシピの予定は使えます。"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book에서 선택한 음료를 Apple 미리 알림에 추가할 수 있어요. 접근을 허용하지 않아도 레시피 계획을 사용할 수 있어요."
           }
         },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book"
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book kan legge til drikkene du velger i Apples Påminnelser. Planen din fungerer også uten tilgang."
           }
         },
-        "nb": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book kan de drankjes die je kiest toevoegen aan Apple Herinneringen. Je weekplan werkt ook zonder deze toegang."
           }
         },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O Sweethie Book pode adicionar as bebidas escolhidas ao Lembretes. Seu plano funciona sem esse acesso."
           }
         },
-        "fr-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweethie Book"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book kan lägga till de drycker du väljer i Apples Påminnelser. Din plan fungerar även utan åtkomst."
+          }
+        }
+      }
+    },
+    "NSRemindersUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book kan føje de drikke, du vælger, til Apples Påmindelser. Din plan fungerer også uden adgang."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book kann ausgewählte Getränke zu Apple Erinnerungen hinzufügen. Der Rezeptplan funktioniert auch ohne Zugriff."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book can add the drinks you choose to Apple Reminders. Your recipe plan works without this access."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book puede añadir las bebidas elegidas a Recordatorios. Tu plan funciona sin este acceso."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book voi lisätä valitsemasi juomat Applen Muistutuksiin. Juomasuunnitelma toimii myös ilman käyttöoikeutta."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book peut ajouter les boissons choisies à Rappels. Votre menu fonctionne sans cet accès."
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book peut ajouter à Rappels les boissons que vous choisissez. Votre menu fonctionne sans cet accès."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book può aggiungere le bevande scelte a Promemoria. Il piano funziona anche senza questo accesso."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Bookは、選んだドリンクをAppleのリマインダーに追加できます。アクセスを許可しなくてもレシピの予定は使えます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book에서 선택한 음료를 Apple 미리 알림에 추가할 수 있어요. 접근을 허용하지 않아도 레시피 계획을 사용할 수 있어요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book kan legge til drikkene du velger i Apples Påminnelser. Planen din fungerer også uten tilgang."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book kan de drankjes die je kiest toevoegen aan Apple Herinneringen. Je weekplan werkt ook zonder deze toegang."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O Sweethie Book pode adicionar as bebidas escolhidas ao Lembretes. Seu plano funciona sem esse acesso."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweethie Book kan lägga till de drycker du väljer i Apples Påminnelser. Din plan fungerar även utan åtkomst."
           }
         }
       }
     }
-  }
+  },
+  "version" : "1.0"
 }

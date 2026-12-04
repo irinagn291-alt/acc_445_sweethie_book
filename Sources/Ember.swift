@@ -44,21 +44,23 @@ final class L8:NSObject,UIApplicationDelegate,UNUserNotificationCenterDelegate {
  }
  var body:some Scene {
   WindowGroup {
-   #if DEBUG && targetEnvironment(simulator)
-   if CaptureScreen.current != nil {
+   LaunchContent {
+    #if DEBUG && targetEnvironment(simulator)
+    if CaptureScreen.current != nil {
+     T1().environmentObject(m)
+      .environment(\.locale, CaptureScreen.locale)
+      .environment(\.layoutDirection, .leftToRight)
+      .transaction {
+       $0.animation = nil
+       $0.disablesAnimations = true
+      }
+    } else {
+     T1().environmentObject(m)
+    }
+    #else
     T1().environmentObject(m)
-     .environment(\.locale, CaptureScreen.locale)
-     .environment(\.layoutDirection, .leftToRight)
-     .transaction {
-      $0.animation = nil
-      $0.disablesAnimations = true
-     }
-   } else {
-    T1().environmentObject(m)
+    #endif
    }
-   #else
-   T1().environmentObject(m)
-   #endif
   }
  }
 }
